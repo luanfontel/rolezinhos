@@ -210,6 +210,13 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .composer .send{width:44px;height:44px;border-radius:50%;background:var(--acai);color:#fff;display:grid;place-items:center;flex:none}
 .composer svg{width:22px;height:22px}
 .composer input{border-radius:22px;padding:10px 14px}
+.invbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:8px}.invbtn svg{width:20px;height:20px}
+.bub.inv,.bub.rem{max-width:88%}.remh{display:block;font-size:13px;font-weight:600;opacity:.9}
+.rst{margin:8px 0 0;font-size:13px;font-weight:600;opacity:.85}.rst.ok{opacity:1}
+.likes{display:flex;gap:8px;margin-top:10px}.lk{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:14px;padding:10px;font-size:20px;background:var(--card);border:2px solid var(--line)}.lk span{font-size:14px;font-weight:700}.lk.yes{border-color:#1f9d55;color:#1f9d55}.lk.no{border-color:#e03131;color:#e03131}
+.rbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;padding:9px 12px;margin-top:8px;font-size:13.5px;font-weight:700;background:var(--card);color:var(--hi);border:2px solid var(--line);text-decoration:none}.rbtn.yes{background:#176ff2;border-color:#176ff2;color:#fff}.me .rbtn{background:#fff;color:#176ff2;border-color:#fff}
+.remacts{display:flex;flex-wrap:wrap;gap:8px}.remacts .rbtn{flex:1}
+.remdl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:8px 0 0;font-size:13px;background:#ffffff1f;border-radius:12px;padding:8px 10px}.them .remdl{background:var(--soft)}.remdl dt{font-weight:700;opacity:.8}.remdl dd{margin:0;overflow-wrap:anywhere}
 .toast{position:absolute;left:16px;right:16px;bottom:100px;z-index:7;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14px;font-weight:500}
 .toast span{flex:1;overflow-wrap:anywhere}
 .toast button{font-weight:700;color:var(--tucupi)}
@@ -473,7 +480,7 @@ h3{font-size:18px;margin-top:30px}
 <div class="stage">
   <div class="aside">
     <h1>Rolezinhos</h1>
-    <p>Tudo que está rolando na cidade, com busca guiada, avaliações dos amigos e conversas para chamar a galera.</p>
+    <p>Tudo que está rolando na cidade, com busca guiada, avaliações dos amigos e convites para chamar a galera.</p>
     <p>Crie seu perfil, dê estrelas aos lugares que você foi e indique rolês direto no chat. Quem não é de Belém monta um roteiro no Buscar rolê.</p>
     <small>Protótipo navegável. Eventos, amigos e alguns lugares são exemplos; os dados ficam só neste navegador.</small>
     <small>Fotos: Wikimedia Commons, com crédito em cada rolê.</small>
@@ -511,10 +518,10 @@ h3{font-size:18px;margin-top:30px}
         </div>
       </section>
       <section class="screen" id="s-conv" hidden>
-        <h2>Conversas</h2>
-        <p class="date">Chame a galera e indique rolês</p>
+        <h2>Convites</h2>
+        <p class="date">Convide a galera pros rolês. Quem recebe responde com 👍 ou 👎.</p>
         <div class="friends" id="friends"></div>
-        <h3>Mensagens</h3>
+        <h3>Seus convites</h3>
         <div id="convs"></div>
       </section>
       <section class="screen" id="s-buscar" hidden><div id="busca"></div></section>
@@ -530,7 +537,7 @@ h3{font-size:18px;margin-top:30px}
     </div>
     <nav class="nav">
       <button data-go="inicio" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Início</button>
-      <button data-go="conv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Conversas<span class="badge" id="nbadge" hidden></span></button>
+      <button data-go="conv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Convites<span class="badge" id="nbadge" hidden></span></button>
       <button data-go="buscar" class="go"><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span>Buscar rolê</span></button>
       <button data-go="explorar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Explorar</button>
       <button data-go="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Meu perfil</button>
@@ -634,14 +641,15 @@ const CALM={"Oficina de artesanato":e=>e.cat==="oficina","Jogos e Pokémon TCG":
 const QF=[["perto","Lugares próximos","pin"],["acess","Acessíveis","acess"],["fechado","Ambiente fechado","roof"],["gratis","Entrada grátis","free"]];
 let pfs="todos",pall=false,dsel=0,step=0,ans={},qf=new Set(),cat=null,cur=null,editing=false,chatId=null,typing=null,tab="inicio",ptab="fav",pendPh;
 
-const DEF={fav:[2,7,12,15],profile:null,rev:{},checkins:{},unread:{bia:1,grupo:3},chats:{
-bia:[{f:"bia",t:"Luan, bora no carimbó hoje?",h:"17:02"},{f:"bia",ev:1,h:"17:02"}],
-rafa:[{f:"me",t:"Viu que tem rock amanhã?",h:"ontem"},{f:"rafa",t:"Vi! Tô dentro, chego 20h",h:"ontem"}],
-ju:[{f:"ju",ev:12,h:"seg"},{f:"ju",t:"Trilha cedinho no sábado, topa?",h:"seg"}],
-grupo:[{f:"rafa",t:"Sexta é Brega Night nas Docas",h:"10:15"},{f:"bia",t:"Eu vou!",h:"10:16"},{f:"ju",ev:3,h:"10:20"}]}};
+const DEF={fav:[2,7,12,15],profile:null,rev:{},checkins:{},unread:{bia:1,grupo:1},chats:{
+bia:[{f:"bia",evi:0,st:"pend",h:"17:02"}],
+rafa:[{f:"me",evi:3,st:"ok",h:"ontem"}],
+ju:[{f:"ju",evi:6,st:"pend",h:"seg"}],
+grupo:[{f:"rafa",evi:2,st:"pend",h:"10:15",resp:{bia:"ok",ju:"ok"}}]}};
 let ST=JSON.parse(JSON.stringify(DEF));
 try{const s=JSON.parse(localStorage.getItem("roles-v2")||"null");if(s&&s.chats)ST=Object.assign(ST,s)}catch(e){}
 ST.checkins=ST.checkins||{};ST.turista=false;
+if(ST.chatv!==3||!Object.values(ST.chats).every(L=>L.every(m=>!m.t))){ST.chats=JSON.parse(JSON.stringify(DEF.chats));ST.unread=Object.assign({},DEF.unread);ST.chatv=3}
 const fav=new Set(ST.fav);
 const save=()=>{ST.fav=[...fav];try{localStorage.setItem("roles-v2",JSON.stringify(ST));return true}catch(e){return false}};
 const fmt=ts=>new Date(ts).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às");
@@ -910,28 +918,59 @@ function favGrid(){
   const f=EV.filter(e=>fav.has(e.id));
   return f.length?f.map(e=>`<div class="gcard"><button data-open="${e.id}" style="display:block;width:100%;text-align:left">${art(e)}<strong>${esc(e.t)}</strong><span class="sub">${esc(e.dia)}, ${esc(e.hora)}</span></button>${heart(e)}</div>`).join(""):`<div class="empty" style="grid-column:1/-1"><b>Seus favoritos aparecem aqui</b>Toque no coração de um rolê para salvar.</div>`;
 }
-const lastLine=k=>{const m=ST.chats[k].at(-1);if(!m)return"";const w=m.f==="me"?"Você: ":k==="grupo"?first(m.f)+": ":"";return w+(m.ev?"indicou "+byId(m.ev).t:m.t)};
+const evOf=m=>m.ev!=null?byId(m.ev):(EV.length?EV[m.evi%EV.length]:SAMPLE[0]);
+const fixEv=m=>{if(m.ev==null){const e=evOf(m);if(e)m.ev=e.id}};
+const lastLine=k=>{const m=ST.chats[k].at(-1);if(!m)return"";const e=evOf(m),w=m.f==="me"?"Você: ":first(m.f)+": ";if(!e)return"";
+  if(m.rem)return (m.f==="me"?"Você enviou um lembrete":first(m.f)+" enviou um lembrete")+(m.st==="ok"?" ✓":"");
+  return m.st==="ok"?(m.f==="me"?(k==="grupo"?"Convite aceito 👍":first(k)+" aceitou 👍"):"Você aceitou 👍"):m.st==="no"?(m.f==="me"?first(k)+" recusou 👎":"Você recusou 👎"):w+"convite pra "+e.t};
 function renderConv(){
   $("friends").innerHTML=Object.keys(FR).map(k=>`<button data-chat="${k}">${av(k)}${esc(FR[k].n.split(" ")[0])}</button>`).join("");
   const ks=Object.keys(FR).sort((a,b)=>(ST.unread[b]||0)-(ST.unread[a]||0));
   $("convs").innerHTML=ks.map(k=>`<button class="conv" data-chat="${k}">${av(k)}<span class="txt"><strong>${esc(FR[k].n)}</strong><span class="sub">${esc(lastLine(k))}</span></span><time>${esc(ST.chats[k].at(-1)?.h||"")}${ST.unread[k]?`<i>${ST.unread[k]}</i>`:""}</time></button>`).join("");
   const u=Object.values(ST.unread).reduce((a,b)=>a+b,0);$("nbadge").hidden=!u;$("nbadge").textContent=u;
 }
+const evCard=(e,lab)=>`<button class="evmsg" data-open="${e.id}">${art(e,"thumb")}<span><b>${esc(e.t)}</b><span class="sub" style="color:inherit;opacity:.8;font-size:12px">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.lugar)}</span><em>${lab||"Ver rolê"}</em></span></button>`;
+const remInfo=e=>`<dl class="remdl"><dt>Rolê</dt><dd>${esc(e.t)}</dd><dt>Local</dt><dd>${esc([e.lugar,e.bairro].filter(Boolean).join(", "))}</dd><dt>Data</dt><dd>${esc(e.dia)}, ${esc(e.hora)}</dd><dt>Valor</dt><dd>${esc(e.preco)}</dd></dl>`;
 function renderChat(){
   const c=$("chat");if(!chatId){c.hidden=true;return}
-  const k=chatId,F=FR[k];
-  c.innerHTML=`<div class="chead"><button class="back" data-closechat aria-label="Voltar">←</button>${av(k)}<span><strong>${esc(F.n)}</strong><span class="sub">${esc(F.g||"online agora")}</span></span></div><div class="msgs" id="msgs">${ST.chats[k].map(m=>{const me=m.f==="me";const who=k==="grupo"&&!me?`<small class="who">${esc(first(m.f))}</small>`:"";
-    if(m.ev){const e=byId(m.ev);return `<div class="bub ${me?"me":"them"}">${who}${m.t?esc(m.t):me?"Indiquei esse rolê:":"Olha esse rolê:"}<button class="evmsg" data-open="${e.id}">${art(e,"thumb")}<span><b>${esc(e.t)}</b><span class="sub" style="color:inherit;opacity:.8;font-size:12px">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.lugar)}</span><em>Ver rolê</em></span></button><small>${esc(m.h)}</small></div>`}
-    return `<div class="bub ${me?"me":"them"}">${who}${esc(m.t)}<small>${esc(m.h)}</small></div>`}).join("")}${typing===k?`<span class="typing">${k==="grupo"?"Alguém":esc(first(k))} está digitando…</span>`:""}</div><form class="composer" id="composer"><button type="button" class="plus" data-pick aria-label="Indicar um rolê">${IC.pin}</button><input id="msgin" placeholder="Mensagem" autocomplete="off" aria-label="Mensagem"><button class="send" aria-label="Enviar">${IC.send}</button></form>`;
+  const k=chatId,F=FR[k],G=k==="grupo";
+  const body=ST.chats[k].map((m,i)=>{const me=m.f==="me",e=evOf(m);if(!e)return"";const who=G&&!me?`<small class="who">${esc(first(m.f))}</small>`:"";
+    if(m.rem){const head=me?`Você criou um lembrete no celular de ${esc(G?"todos":first(k))}`:`${esc(first(m.f))} quer criar um lembrete no seu celular`;
+      const act=me?(m.st==="ok"?`<p class="rst ok">Lembrete aceito ✓</p>`:`<p class="rst">Aguardando ${esc(G?"a galera":first(k))} aceitar…</p>`)
+        :m.st==="ok"?`<p class="rst ok">Lembrete salvo ✓</p><div class="remacts"><button class="rbtn" data-ics="${e.id}">${IC.cal||"📅"} Agenda do celular</button><a class="rbtn" href="${gcalUrl(e)}" target="_blank" rel="noopener">Google Agenda</a></div>`
+        :m.st==="no"?`<p class="rst">Lembrete recusado</p>`:`<div class="remacts"><button class="rbtn yes" data-remok="${i}">⏰ Aceitar lembrete</button><button class="rbtn" data-remno="${i}">Agora não</button></div>`;
+      return `<div class="bub rem ${me?"me":"them"}">${who}<span class="remh">⏰ ${head}</span>${remInfo(e)}${act}<small>${esc(m.h)}</small></div>`}
+    let st="";
+    if(me){if(G){const R=m.resp||{};st=`<p class="rst">${["bia","rafa","ju"].map(f=>`${esc(first(f))} ${R[f]==="ok"?"👍":R[f]==="no"?"👎":"…"}`).join(" · ")}</p>`;if(Object.values(R).includes("ok")&&!m.remSent)st+=`<button class="rbtn yes" data-remsend="${i}">⏰ Criar lembrete no celular de quem aceitou</button>`}
+      else st=m.st==="ok"?`<p class="rst ok">${esc(first(k))} aceitou 👍</p>${m.remSent?"":`<button class="rbtn yes" data-remsend="${i}">⏰ Criar lembrete no celular de ${esc(first(k))}</button>`}`:m.st==="no"?`<p class="rst">${esc(first(k))} recusou 👎</p>`:`<p class="rst">Aguardando resposta…</p>`}
+    else st=m.st==="ok"?`<p class="rst ok">Você aceitou 👍</p>`:m.st==="no"?`<p class="rst">Você recusou 👎</p>`:`<div class="likes"><button class="lk yes" data-invok="${i}" aria-label="Aceitar convite">👍<span>Aceito</span></button><button class="lk no" data-invno="${i}" aria-label="Recusar convite">👎<span>Recuso</span></button></div>`;
+    return `<div class="bub inv ${me?"me":"them"}">${who}<span class="remh">${me?"Você convidou pra esse rolê":"Bora nesse rolê?"}</span>${evCard(e)}${st}<small>${esc(m.h)}</small></div>`}).join("");
+  c.innerHTML=`<div class="chead"><button class="back" data-closechat aria-label="Voltar">←</button>${av(k)}<span><strong>${esc(F.n)}</strong><span class="sub">${esc(F.g||"Convites de rolê")}</span></span></div><div class="msgs" id="msgs">${body}${typing===k?`<span class="typing">${G?"A galera":esc(first(k))} está respondendo…</span>`:""}</div><div class="composer"><button type="button" class="btn main invbtn" data-pick>${IC.pin} Convidar pra um rolê</button></div>`;
   c.hidden=false;const ms=$("msgs");ms.scrollTop=ms.scrollHeight;
 }
+const bump=k=>{if(chatId!==k)ST.unread[k]=(ST.unread[k]||0)+1;save();renderConv();if(chatId===k)renderChat()};
 function sendMsg(k,m){
-  ST.chats[k].push(Object.assign({f:"me",h:now()},m));save();
+  const msg=Object.assign({f:"me",h:now(),st:"pend"},m);if(k==="grupo")msg.resp={};ST.chats[k].push(msg);save();
   typing=k;renderConv();if(chatId===k)renderChat();
-  setTimeout(()=>{const pool=k==="grupo"?["bia","rafa","ju"]:[k];const f=pool[Math.floor(Math.random()*pool.length)];
-    ST.chats[k].push({f,t:REPLIES[Math.floor(Math.random()*REPLIES.length)],h:now()});typing=null;
-    if(chatId!==k)ST.unread[k]=(ST.unread[k]||0)+1;save();renderConv();if(chatId===k){const v=$("msgin").value;renderChat();$("msgin").value=v}},1500);
+  setTimeout(()=>{typing=null;if(k==="grupo"){["bia","rafa","ju"].forEach(f=>msg.resp[f]=Math.random()<.75?"ok":"no");msg.st=Object.values(msg.resp).includes("ok")?"ok":"no"}else msg.st=Math.random()<.8?"ok":"no";bump(k)},1500);
 }
+function invAnswer(i,ok){const k=chatId,m=ST.chats[k][i];fixEv(m);m.st=ok?"ok":"no";save();renderChat();renderConv();
+  if(ok){typing=k;renderChat();setTimeout(()=>{typing=null;ST.chats[k].push({f:m.f,ev:m.ev,rem:1,st:"pend",h:now()});bump(k)},1300)}}
+function remSend(i){const k=chatId,m=ST.chats[k][i];fixEv(m);m.remSent=1;const r={f:"me",ev:m.ev,rem:1,st:"pend",h:now()};ST.chats[k].push(r);save();renderChat();renderConv();
+  setTimeout(()=>{r.st="ok";bump(k)},1500)}
+/* lembrete: arquivo de agenda (.ics) e link do Google Agenda */
+const evDate=e=>e.data&&/^\d{4}-\d{2}-\d{2}$/.test(e.data)?e.data:(d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`)(dayDate(e.off||0));
+const evHM=e=>{const m=String(e.hora||"").match(/(\d{1,2})\s*h\s*(\d{2})?/i);return m?[+m[1],+(m[2]||0)]:null};
+function evSpan(e){const d=evDate(e).replace(/-/g,""),hm=evHM(e);if(!hm){const n=new Date(evDate(e)+"T12:00:00");n.setDate(n.getDate()+1);const d2=`${n.getFullYear()}${String(n.getMonth()+1).padStart(2,"0")}${String(n.getDate()).padStart(2,"0")}`;return {allDay:true,a:d,b:d2}}
+  const p=v=>String(v).padStart(2,"0"),st=new Date(`${evDate(e)}T${p(hm[0])}:${p(hm[1])}:00`),en=new Date(st.getTime()+3*36e5),f=x=>`${x.getFullYear()}${p(x.getMonth()+1)}${p(x.getDate())}T${p(x.getHours())}${p(x.getMinutes())}00`;return {allDay:false,a:f(st),b:f(en)}}
+const evDesc=e=>[e.d,"Valor: "+e.preco,e.hora&&!evHM(e)?"Horário: "+e.hora:"",e.fonte?"Mais info: "+e.fonte:"","Convite pelo Rolêzinhos"].filter(Boolean).join("\n");
+const evLoc=e=>[e.lugar,e.bairro,"Belém - PA"].filter(Boolean).join(", ");
+const gcalUrl=e=>{const S=evSpan(e);return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(e.t)+"&dates="+S.a+"/"+S.b+"&details="+encodeURIComponent(evDesc(e))+"&location="+encodeURIComponent(evLoc(e))+(S.allDay?"":"&ctz=America/Belem")};
+function icsOf(e){const S=evSpan(e),x=t=>String(t).replace(/\\/g,"\\\\").replace(/;/g,"\;").replace(/,/g,"\\,").replace(/\n/g,"\\n"),st=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
+  return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Rolezinhos//PT-BR","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:role-"+e.id+"@rolezinhos","DTSTAMP:"+st,S.allDay?"DTSTART;VALUE=DATE:"+S.a:"DTSTART;TZID=America/Belem:"+S.a,S.allDay?"DTEND;VALUE=DATE:"+S.b:"DTEND;TZID=America/Belem:"+S.b,"SUMMARY:"+x(e.t),"LOCATION:"+x(evLoc(e)),"DESCRIPTION:"+x(evDesc(e)),"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+x(e.t),"TRIGGER:-PT2H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n")}
+async function saveIcs(e){const data=icsOf(e),name=("role-"+nrm(e.t).replace(/[^a-z0-9]+/g,"-").slice(0,40)+".ics").replace(/-+\.ics$/,".ics");
+  try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:name,data:new Blob([data],{type:"text/calendar"})});toast("Lembrete salvo. Abra o arquivo pra adicionar à agenda.");return}}catch(err){if(err&&/declin|cancel|dismiss/i.test(String(err.code||err.message)))return}
+  const u=URL.createObjectURL(new Blob([data],{type:"text/calendar;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast("Abrindo na agenda do celular…")}
 function openChat(k){chatId=k;ST.unread[k]=0;save();renderConv();renderChat();$("sheet").hidden=true}
 const BAIRROS={"Belém": ["Aeroporto", "Agulha", "Antônio Lemos", "Ariramba", "Aurá", "Barreiro", "Batista Campos", "Baía do Sol", "Benguí", "Bonfim", "Brasília", "Cabanagem", "Campina", "Campina de Icoaraci", "Canudos", "Carananduba", "Caruará", "Castanheira", "Chapéu Virado", "Cidade Velha", "Condor", "Coqueiro", "Cremação", "Cruzeiro", "Curió-Utinga", "Farol", "Fátima", "Guamá", "Guanabara", "Itaiteua", "Jurunas", "Mangueiras", "Mangueirão", "Maracacuera", "Maracajá", "Maracangalha", "Marahú", "Marambaia", "Marco", "Miramar", "Murubira", "Natal do Murubira", "Nazaré", "Paracuri", "Paraíso", "Parque Guajará", "Parque Verde", "Pedreira", "Ponta Grossa", "Porto Arthur", "Praia Grande", "Pratinha", "Reduto", "Sacramenta", "Souza", "Sucurijuquara", "São Brás", "São Clemente", "São Francisco", "São João do Outeiro", "Tapanã", "Telégrafo", "Tenoné", "Terra Firme", "Umarizal", "Una", "Universitário", "Val-de-Cans", "Vila", "Água Boa", "Águas Lindas", "Águas Negras"], "Ananindeua": ["40 Horas", "Atalaia", "Aurá", "Centro", "Cidade Nova", "Coqueiro", "Curuçambá", "Distrito Industrial", "Dom Bosco", "Guanabara", "Heliolândia", "Icuí-Guajará", "Icuí-Laranjeira", "Jaderlândia", "Jiboia Branca", "Júlia Sefer", "Maguari", "PAAR", "Providência", "Águas Brancas", "Águas Lindas"]};
 const FB_CONFIG=null; // cole aqui o firebaseConfig do seu projeto Firebase para ativar o login (Google + email e senha)
@@ -1025,14 +1064,14 @@ function open(id){
 function picker(mode,id){
   const sh=$("sheet");
   if(mode==="friend"){const e=byId(id);
-    sh.innerHTML=`<div class="panel"><div class="body"><h4>Compartilhar com amigo</h4><p class="sub">${esc(e.t)}</p><div class="field"><label for="shmsg">Mensagem (opcional)</label><input id="shmsg" maxlength="120" placeholder="Bora nesse?"></div><div style="margin-top:8px">${Object.keys(FR).map(k=>`<button class="pick" data-sendto="${k}">${av(k)}<span class="txt"><strong>${esc(FR[k].n)}</strong><span class="sub">${esc(FR[k].g||"Amigo")}</span></span><em>Enviar</em></button>`).join("")}</div><div class="acts" style="margin-top:14px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener" style="display:flex;gap:6px;justify-content:center;color:#1f9d55">${IC.wa.replace("<svg","<svg width=20 height=20")}WhatsApp</a><button class="btn" data-copy="${e.id}">Copiar link</button><button class="btn" data-reopen>Voltar</button></div></div></div>`;
+    sh.innerHTML=`<div class="panel"><div class="body"><h4>Convidar pra esse rolê</h4><p class="sub">${esc(e.t)}</p><div style="margin-top:8px">${Object.keys(FR).map(k=>`<button class="pick" data-sendto="${k}">${av(k)}<span class="txt"><strong>${esc(FR[k].n)}</strong><span class="sub">${esc(FR[k].g||"Amigo")}</span></span><em>Enviar</em></button>`).join("")}</div><div class="acts" style="margin-top:14px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener" style="display:flex;gap:6px;justify-content:center;color:#1f9d55">${IC.wa.replace("<svg","<svg width=20 height=20")}WhatsApp</a><button class="btn" data-copy="${e.id}">Copiar link</button><button class="btn" data-reopen>Voltar</button></div></div></div>`;
   }else{
-    sh.innerHTML=`<div class="panel"><div class="body"><h4>Indicar um rolê</h4><p class="sub">Para ${esc(FR[chatId].n)}</p>${EV.map(e=>`<button class="pick" data-sendev="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.lugar)}</span></span><em>Indicar</em></button>`).join("")}<button class="btn" data-close style="width:100%;margin-top:14px">Cancelar</button></div></div>`;
+    sh.innerHTML=`<div class="panel"><div class="body"><h4>Convidar pra um rolê</h4><p class="sub">Para ${esc(FR[chatId].n)}</p>${EV.map(e=>`<button class="pick" data-sendev="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.lugar)}</span></span><em>Convidar</em></button>`).join("")}<button class="btn" data-close style="width:100%;margin-top:14px">Cancelar</button></div></div>`;
   }
   sh.hidden=false;sh.firstElementChild.scrollTop=0;
 }
 let tt;
-function toast(msg,action){const t=$("toast");t.innerHTML=`<span>${esc(msg)}</span>${action?`<button data-chat="${action}">Ver conversa</button>`:""}`;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3500)}
+function toast(msg,action){const t=$("toast");t.innerHTML=`<span>${esc(msg)}</span>${action?`<button data-chat="${action}">Ver convite</button>`:""}`;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3500)}
 function copy(id){const txt=shareText(byId(id));
   const fail=()=>toast("Copie o link: "+mapsUrl(byId(id)));
   try{navigator.clipboard.writeText(txt).then(()=>toast("Link copiado. É só colar onde quiser."),fail)}catch(e){fail()}}
@@ -1190,7 +1229,7 @@ function renderExplorar(){
   $("xdots").innerHTML=cards.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
   renderHoje();
 }
-const KEYS=["glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour"];
+const KEYS=["invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour"];
 $("phone").addEventListener("click",ev=>{
   const t=ev.target.closest(KEYS.map(k=>`[data-${k}]`).join(","))||(ev.target.id==="sheet"?ev.target:null);
   if(!t)return;
@@ -1245,10 +1284,16 @@ $("phone").addEventListener("click",ev=>{
   if(D.chat){$("toast").hidden=true;return openChat(D.chat)}
   if(has("closechat")){chatId=null;return renderChat()}
   if(has("pick"))return picker("ev");
+  if(D.invok!==undefined)return invAnswer(+D.invok,true);
+  if(D.invno!==undefined)return invAnswer(+D.invno,false);
+  if(D.remsend!==undefined)return remSend(+D.remsend);
+  if(D.remok!==undefined){const m=ST.chats[chatId][+D.remok];m.st="ok";save();renderChat();renderConv();const e=evOf(m);if(e)saveIcs(e);return}
+  if(D.remno!==undefined){ST.chats[chatId][+D.remno].st="no";save();renderChat();renderConv();return}
+  if(D.ics){const e=byId(+D.ics);if(e)saveIcs(e);return}
   if(D.sendev){$("sheet").hidden=true;return sendMsg(chatId,{ev:+D.sendev})}
   if(D.share)return picker("friend",+D.share);
   if(has("reopen"))return open(cur);
-  if(D.sendto){const k=D.sendto,txt=$("shmsg").value.trim();sendMsg(k,txt?{ev:cur,t:txt}:{ev:cur});$("sheet").hidden=true;return toast(`Enviado para ${FR[k].n}`,k)}
+  if(D.sendto){const k=D.sendto;sendMsg(k,{ev:cur});$("sheet").hidden=true;return toast(`Convite enviado para ${FR[k].n}`,k)}
   if(D.copy)return copy(+D.copy);
   if(D.star){const e=byId(cur),r=ST.rev[e.lugar]||{c:""};r.s=+D.star;r.d=Date.now();ST.rev[e.lugar]=r;save();renderPerfil();open(cur);return}
   if(has("editc")){editing="c";pendPh=undefined;return open(cur)}
