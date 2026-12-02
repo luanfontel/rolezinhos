@@ -55,6 +55,8 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .big strong{font:600 16px/1.2 Montserrat,sans-serif;display:block;margin-bottom:4px}
 .sub{color:var(--mute);font-size:14px;display:block}
 .list{display:grid;gap:10px}
+.dayh{display:flex;align-items:baseline;gap:8px;margin:22px 0 10px;font:800 17px/1.2 Montserrat,sans-serif}.dayh small{font-size:13px;font-weight:700;color:var(--mute)}.dayh:first-child{margin-top:4px}
+.nodia{background:var(--soft);border-radius:18px;padding:14px 16px;margin:4px 0 6px;font-size:14px;line-height:1.35}.nodia b{display:block;font:800 16px/1.2 Montserrat,sans-serif;margin-bottom:3px}
 .item{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;text-align:left;width:100%}
 .thumb{width:62px;height:62px;border-radius:50%;flex:none;overflow:hidden;position:relative;background:var(--c)}
 .item.sq .thumb{border-radius:14px}
@@ -702,11 +704,15 @@ function nearEv(L,W,offs,tx){let base=L.filter(e=>W.every(w=>tx(e).includes(w)))
   const nx=base.filter(e=>e.off>=mn).sort((a,c)=>a.off-c.off),list=nx.length?nx:base;
   if(list.length)note=`Não tem ${W.length?"“"+esc(W.join(" "))+"” ":"rolê "}${offs.size>1?"nesses dias":DTXT(mn)}. O mais próximo é ${esc(list[0].dia.toLowerCase())}:`;
   return {list,note}}
+const DLONG=o=>o===0?"Hoje":o===1?"Amanhã":(()=>{const d=dayDate(o);return ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"][d.getDay()]+", "+ddmm(d)})();
+function byDay(xs,get,render,warn){const G=[];for(const x of xs){const o=get(x).off,g=G[G.length-1];if(g&&g.o===o)g.L.push(x);else G.push({o,L:[x]})}
+  let h="";if(warn&&G.length&&G[0].o>0)h+=`<div class="nodia"><b>Não tem rolê hoje</b>${G[0].o===1?"Mas veja os que acontecem amanhã:":`O próximo é ${esc(DLONG(G[0].o).toLowerCase())}:`}</div>`;
+  return h+G.map(g=>`<h4 class="dayh">${esc(DLONG(g.o))}<small>${g.L.length} ${g.L.length===1?"rolê":"rolês"}</small></h4><div class="list">${g.L.map(render).join("")}</div>`).join("")}
 function renderQ(){const inp=$("qin");if(!inp)return;const raw=inp.value.trim(),q=nrm(raw);$("qx").hidden=!q;$("qres").hidden=!q;$("homebody").hidden=!!q;if(!q){$("qres").innerHTML="";return}
   const PQ=parseQ(q),W=PQ.w,hit=t=>W.every(w=>t.includes(w)),etx=e=>nrm([e.t,e.g,e.lugar,e.bairro,e.d,CATS[e.cat]&&CATS[e.cat].n,e.mus,e.preco].join(" "));
   const NR=nearEv(PQ.tur?EV.filter(e=>e.tur===PQ.tur):EV,W,PQ.offs,etx),E=NR.list;
   const P=W.length?PL.filter(p=>hit(nrm([p.n,p.b,TIPO[p.tipo],p.d,(p.tags||[]).join(" ")].join(" ")))):[];
-  $("qres").innerHTML=`<h3>Rolês <small>${E.length}</small></h3>`+(NR.note?`<p class="note" style="margin:-4px 0 10px">${NR.note}</p>`:"")+(E.length?`<div class="list">${E.slice(0,40).map(item).join("")}</div>`:`<p class="note">Nenhum rolê na agenda com “${esc(raw)}”.</p>`)
+  $("qres").innerHTML=`<h3>Rolês <small>${E.length}</small></h3>`+(NR.note?`<p class="note" style="margin:-4px 0 10px">${NR.note}</p>`:"")+(E.length?byDay(E.slice(0,40).sort((a,c)=>a.off-c.off),e=>e,item,!NR.note&&!PQ.offs):`<p class="note">Nenhum rolê na agenda com “${esc(raw)}”.</p>`)
     +`<h3>Lugares <small>${P.length}</small></h3>`+(P.length?`<div class="list">${P.slice(0,20).map(p=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong>${esc(p.n)}</strong><span class="sub">${esc(p.b)} · ${esc(TIPO[p.tipo])}</span><span class="when">${esc(p.preco)}</span></span></button>`).join("")}</div>`:`<p class="note">Nenhum lugar com “${esc(raw)}”.</p>`)
     +(()=>{const LL=!W.length?[]:LOC.filter(l=>LSHOW(l)&&hit(nrm([l.nome,l.bairro,l.cidade,l.categoria_principal,l.descricao,l.tipos_de_role.join(" ")].join(" "))));return LL.length?`<h3>Espaços <small>${LL.length}</small></h3><div class="list">${LL.slice(0,12).map(lItem).join("")}</div>`:""})()
     +`<button class="btn" data-go="buscar" style="width:100%;margin-top:16px">Não achou? Use o Buscar rolê guiado</button>`}
@@ -876,7 +882,7 @@ function renderSearch(){
   }
   const I=ans.int,cv=e=>custo(e.preco);
   const r=EV.filter(e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat)).map(e=>({e,v:cv(e)}));
-  let R=r.filter(x=>budOk(x.v)).sort((a,c)=>freeFirst(a,c)||(a.e.off-c.e.off)),near="";
+  let R=r.filter(x=>budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c)),near="";
   if(!R.length){const base=e=>[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat),steps=[["sit",e=>(!I||INTE[I](e))&&turOk(e)&&base(e),1],["tur",e=>(!I||INTE[I](e))&&base(e),1],["gasto",e=>(!I||INTE[I](e))&&base(e),0],["int",e=>base(e),0]];
     for(const [k,f,b] of steps){const c=EV.filter(f).map(e=>({e,v:cv(e)})).filter(x=>!b||budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c));if(c.length){R=c.slice(0,12);near={sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",gasto:"Dentro desse valor não tem. Os mais próximos:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
   const U=ans.gasto&&ans.gasto!=="Tanto faz"?r.filter(x=>x.v==null):[];
@@ -889,7 +895,7 @@ function renderSearch(){
   const plI=x=>x.p?`<button class="item tour" data-pl="${x.p.id}">${plArt(x.p,"thumb")}<span class="txt"><strong>${esc(x.p.n)}</strong><span class="sub">${esc(x.p.b)} · ${esc(TIPO[x.p.tipo])}</span><span class="when">${esc(x.p.h)}</span><span class="badges">${cost(x.v)}${x.v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}</span></span></button>`:lItem(x.l);
   const got=QS.map(q=>ans[q.k]).filter(Boolean);
   b.innerHTML=`<h2>Rolês pra você</h2><div class="ans">${got.length?got.map(a=>`<span>${esc(a)}</span>`).join(""):"<span>Sem preferências</span>"}</div><button class="redo" data-redo>Refazer perguntas</button>
-  <h3>${near?"Mais próximos do que você pediu":R.length+" "+(R.length===1?"rolê com data":"rolês com data")}</h3>${near?`<p class="note" style="margin:-4px 0 10px">${near}</p>`:""}<div class="list">${R.length?R.map(evI).join(""):`<div class="empty"><b>Nenhum rolê na agenda com essas respostas</b>Tente outro horário, valor ou tire um filtro.${qf.size?`<br><br><button class="btn" data-clearqf>Limpar filtro rápido</button>`:""}</div>`}</div>
+  <h3>${near?"Mais próximos do que você pediu":R.length+" "+(R.length===1?"rolê com data":"rolês com data")}</h3>${near?`<p class="note" style="margin:-4px 0 10px">${near}</p>`:""}${R.length?byDay(R,x=>x.e,evI,!near):`<div class="list"><div class="empty"><b>Nenhum rolê na agenda com essas respostas</b>Tente outro horário, valor ou tire um filtro.${qf.size?`<br><br><button class="btn" data-clearqf>Limpar filtro rápido</button>`:""}</div></div>`}
   ${P.length?`<h3>Lugares pra ir <small>${P.length}</small></h3><div class="list">${P.slice(0,12).map(plI).join("")}</div>`:""}
   ${U.length?`<h3>Valor a confirmar <small>${U.length}</small></h3><p class="note" style="margin:-4px 0 10px">Combinam com você, mas o preço ainda não foi divulgado.</p><div class="list">${U.slice(0,8).map(evI).join("")}</div>`:""}
   <h3 style="margin-top:28px">Filtro rápido</h3><div class="chips">${QF.map(([k,l,i])=>`<button class="chip${qf.has(k)?" on":""}" data-qf="${k}">${IC[i]}${l}</button>`).join("")}</div><h3>Categoria</h3><div class="chips">${catChips("cat")}</div><p class="note" style="margin:14px 0 0">Valor médio = entrada + ${brl(CONSUMO)} de consumo. Entrada franca aparece primeiro.</p>`;
