@@ -210,6 +210,7 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .composer .send{width:44px;height:44px;border-radius:50%;background:var(--acai);color:#fff;display:grid;place-items:center;flex:none}
 .composer svg{width:22px;height:22px}
 .composer input{border-radius:22px;padding:10px 14px}
+.pksearch{display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:16px;padding:11px 14px;margin:12px 0 8px;position:sticky;top:0;z-index:2;box-shadow:0 6px 12px -10px #0003}.pksearch input{flex:1;border:0;background:none;font:16px Montserrat;outline:0;color:var(--ink);min-width:0}.pick[hidden]{display:none!important}
 .invbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:8px}.invbtn svg{width:20px;height:20px}
 .bub.inv,.bub.rem{max-width:88%}.remh{display:block;font-size:13px;font-weight:600;opacity:.9}
 .rst{margin:8px 0 0;font-size:13px;font-weight:600;opacity:.85}.rst.ok{opacity:1}
@@ -1066,9 +1067,10 @@ function picker(mode,id){
   if(mode==="friend"){const e=byId(id);
     sh.innerHTML=`<div class="panel"><div class="body"><h4>Convidar pra esse rolê</h4><p class="sub">${esc(e.t)}</p><div style="margin-top:8px">${Object.keys(FR).map(k=>`<button class="pick" data-sendto="${k}">${av(k)}<span class="txt"><strong>${esc(FR[k].n)}</strong><span class="sub">${esc(FR[k].g||"Amigo")}</span></span><em>Enviar</em></button>`).join("")}</div><div class="acts" style="margin-top:14px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener" style="display:flex;gap:6px;justify-content:center;color:#1f9d55">${IC.wa.replace("<svg","<svg width=20 height=20")}WhatsApp</a><button class="btn" data-copy="${e.id}">Copiar link</button><button class="btn" data-reopen>Voltar</button></div></div></div>`;
   }else{
-    sh.innerHTML=`<div class="panel"><div class="body"><h4>Convidar pra um rolê</h4><p class="sub">Para ${esc(FR[chatId].n)}</p>${EV.map(e=>`<button class="pick" data-sendev="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.lugar)}</span></span><em>Convidar</em></button>`).join("")}<button class="btn" data-close style="width:100%;margin-top:14px">Cancelar</button></div></div>`;
+    sh.innerHTML=`<div class="panel"><div class="body"><h4>Convidar pra um rolê</h4><p class="sub">Para ${esc(FR[chatId].n)}</p><label class="search pksearch"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="pkq" type="search" placeholder="Busque por nome, lugar, bairro ou dia" aria-label="Buscar rolê pra convidar" autocomplete="off"></label><p class="note" id="pkempty" hidden style="margin:12px 0">Nenhum rolê com esse nome.</p>${EV.map(e=>`<button class="pick" data-sendev="${e.id}" data-pq="${esc(nrm([e.t,e.g,e.lugar,e.bairro,e.dia,CATS[e.cat]&&CATS[e.cat].n].join(" ")))}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.lugar)}</span></span><em>Convidar</em></button>`).join("")}<button class="btn" data-close style="width:100%;margin-top:14px">Cancelar</button></div></div>`;
   }
   sh.hidden=false;sh.firstElementChild.scrollTop=0;
+  const pq=$("pkq");if(pq)pq.addEventListener("input",()=>{const W=nrm(pq.value).split(/\s+/).filter(Boolean);let n=0;sh.querySelectorAll(".pick[data-pq]").forEach(b=>{const ok=W.every(w=>b.dataset.pq.includes(w));b.hidden=!ok;if(ok)n++});$("pkempty").hidden=n>0});
 }
 let tt;
 function toast(msg,action){const t=$("toast");t.innerHTML=`<span>${esc(msg)}</span>${action?`<button data-chat="${action}">Ver convite</button>`:""}`;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3500)}
