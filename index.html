@@ -265,6 +265,9 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .hoje .gcs{margin-top:10px}
 .hoje .hq{font-size:13px;font-weight:700;color:var(--mute);margin:12px 0 0}
 .hoje .list{margin-top:12px}
+.tier{font-weight:800;letter-spacing:.02em}.tier.t1{background:#1f9d55!important;color:#fff!important}.tier.t2{background:#ffd43b!important;color:#3d2e00!important}.tier.t3{background:#f76707!important;color:#fff!important}.tier.t4{background:#111!important;color:#fff!important}.tier.t5{background:linear-gradient(135deg,#a5f3fc,#7048e8 55%,#d6336c)!important;color:#fff!important;box-shadow:0 0 0 1px #ffffff55 inset,0 4px 12px -4px #7048e8}
+.tierleg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.tierleg span{font-size:11.5px;padding:4px 9px;border-radius:999px}
+.hoje h5{font:800 14px/1.2 Montserrat,sans-serif;margin:18px 0 0}.hoje h5+p{margin:2px 0 0}
 .mini{font-size:13px;font-weight:700;color:var(--jambu);background:none;padding:4px 0}
 .rgtag{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:800;border-radius:6px;padding:2px 7px;background:color-mix(in srgb,#1f9d55 18%,transparent);color:#1f9d55}
 .sw.on::after{left:23px}
@@ -1090,6 +1093,10 @@ function recomenda(ints,o){
   return out;
 }
 function lugares(ints,n){const used=new Set(),B=ints.filter(k=>PMt[k]).map(k=>PL.filter(p=>PMt[k](p)).map(p=>({p,k})));const out=[];let i=0;while(out.length<n&&B.some(b=>b.length)){const b=B[i++%B.length];while(b.length){const x=b.shift();if(!used.has(x.p.id)){used.add(x.p.id);out.push(x);break}}}return out}
+const TIERS=[[30,"$","t1","Até R$ 30"],[60,"$$","t2","Até R$ 60"],[120,"$$$","t3","Até R$ 120"],[250,"$$$$","t4","Até R$ 250"],[1/0,"💎 Exclusivo","t5","Acima de R$ 250"]];
+const tierOf=v=>v==null?null:TIERS.find(t=>v<=t[0]);
+const tierB=v=>{const t=tierOf(v);return t?`<span class="tier ${t[2]}" title="${t[3]}">${t[1]}</span>`:`<span>Valor a confirmar</span>`};
+const recItemP=({e,k,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${tierB(v)}${v===0?"<span>Entrada franca</span>":v!=null?`<span>${brl(v)} de entrada</span>`:""}</span></span>${heart(e)}</button>`;
 const recItem=({e,k,why})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)} · ${esc(e.preco)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)}</span><span class="why">${why||(INTm[k]?"Porque você curte "+INTm[k][1]+" "+INTm[k][2].toLowerCase():"")}</span></span>${heart(e)}</button>`;
 const plItem=({p,k})=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong>${esc(p.n)}</strong><span class="sub">${esc(p.b)} · ${esc(p.preco)}</span><span class="why">${INTm[k][1]} ${esc(INTm[k][2])}</span></span></button>`;
 /* pessoas de exemplo com gostos (o app ainda não tem outros usuários) */
@@ -1130,13 +1137,13 @@ function gostosBody(){
 }
 /* ---------- Rolê de hoje (tela inicial) ---------- */
 const HQ=[["bar","🍻","Quero tomar uma!",["bar"]],["jogo","🃏","Quero jogar!",["tcg","tab","vid"]],["nat","🌿","Quero natureza!",["iga","tri"]],["exe","🏃","Quero me exercitar!",["esp","tri"]],["com","🍔","Quero comer bem!",["res","caf","fei"]],["fes","🎉","Quero uma festa!",["fes","sho"]],["tra","📚","Programa tranquilo",["tra","ler","cin","mus","caf"]],["via","🏝️","Viajar pelas ilhas",["via","iga"]],["dif","🎲","Algo diferente",null],["sur","🤷","Me surpreenda!",null]];
-const HQ2=[{k:"com",h:"Vai com quem?",o:[["Sozinho","🙋"],["Com amigos","👯"],["Com meu amor","💑"],["Quero conhecer gente","🤝"],["Tanto faz!","🤷"]]},{k:"gasto",h:"Quanto quer gastar hoje?",o:[["De graça!","🆓"],["Até R$ 30","💸"],["Até R$ 60","💵"],["Até R$ 100","💰"],["Até R$ 200","💳"],["Sem limite","🤑"]]},{k:"quando",h:"Quando quer sair?",o:[["Agora!","⚡"],["Hoje","📅"],["Amanhã","🌤️"],["Final de semana","🥳"],["Estou planejando","🗓️"]]}];
+const HQ2=[{k:"gasto",h:"Quanto quer gastar hoje?",o:[["De graça!","🆓"],["Até R$ 30","💸"],["Até R$ 60","💵"],["Até R$ 100","💰"],["Até R$ 200","💳"],["Sem limite","🤑"]]},{k:"quando",h:"Quando quer sair?",o:[["Agora!","⚡"],["Hoje","📅"],["Amanhã","🌤️"],["Final de semana","🥳"],["Estou planejando","🗓️"]]}];
 const todayKey=()=>new Date().toDateString();
 function hojeState(){if(!ST.hoje||ST.hoje.day!==todayKey())ST.hoje={day:todayKey()};return ST.hoje}
 function renderHoje(){
   const H=hojeState(),el=$("hojebox");if(!el)return;
   const ch=(k,[v,em,lab])=>`<button class="gc${H[k]===v?" on":""}" data-hq="${k}|${esc(v)}" aria-pressed="${H[k]===v}"><span class="em">${em}</span>${esc(lab||v)}</button>`;
-  if(!H.quer){el.innerHTML=`<div class="hoje"><h4>E aí, bora fazer o quê hoje?</h4><p class="note" style="margin:0">Toque e a gente acha o rolê.</p><div class="gcs">${HQ.map(([k,em,l])=>ch("quer",[k,em,l])).join("")}</div></div>`;return}
+  if(!H.quer){el.innerHTML=`<div class="hoje"><h4>Explore a cidade</h4><p class="note" style="margin:0">Toque e a gente acha o rolê pra ti.</p><div class="gcs">${HQ.map(([k,em,l])=>ch("quer",[k,em,l])).join("")}</div></div>`;return}
   const q=HQ.find(x=>x[0]===H.quer),next=HQ2.find(x=>!(x.k in H));
   const head=`<div style="display:flex;justify-content:space-between;align-items:center"><h4>${q[1]} ${esc(q[2])}</h4><button class="mini" data-hredo>Trocar</button></div>`;
   if(next){el.innerHTML=`<div class="hoje">${head}<p class="hq">${next.h}</p><div class="gcs">${next.o.map(o=>ch(next.k,o)).join("")}</div><button class="mini" data-hq="${next.k}|" style="margin-top:8px">Pular</button></div>`;return}
@@ -1146,11 +1153,19 @@ function renderHoje(){
   const max={"De graça!":0,"Até R$ 30":30,"Até R$ 60":60,"Até R$ 100":100,"Até R$ 200":200}[H.gasto]??null;
   const now=new Date().getHours(),offs={"Agora!":[0],"Hoje":[0],"Amanhã":[1],"Final de semana":[0,1,2,3,4,5,6].filter(o=>[0,6].includes(dayDate(o).getDay())||(dayDate(o).getDay()===5&&o>0))}[H.quando]||null;
   const bonus=e=>(mine.some(k=>EM[k]&&EM[k](e))?1:0)+(H.com==="Quero conhecer gente"&&e.vibe==="b"?1:0)+(H.com==="Com meu amor"&&(e.vibe==="c"||e.cat==="gastro")?1:0);
-  let R=recomenda(ints,{max,offs,n:6,bonus,dist:ST.gostos?DMAX[ST.gostos.dist]??null:null});
+  let R=recomenda(ints,{max:null,offs,n:60,bonus,dist:ST.gostos?DMAX[ST.gostos.dist]??null:null});
   if(H.quer==="via")R=R.filter(x=>/\bilha|barco|travessia|cotijuba|combu|mosqueiro|outeiro|on[çc]as|soure/i.test(tx(x.e)));
   if(H.quando==="Agora!")R=R.filter(x=>{const h=parseInt(x.e.hora);return isNaN(h)||h>=now-2});
+  R=R.map(x=>({...x,v:entrada(x.e.preco)}));
+  const IN=R.filter(x=>x.v!=null&&(max==null||x.v<=max)).sort((a,c)=>a.v-c.v||offOf(a.e)-offOf(c.e)),UP=max==null?[]:R.filter(x=>x.v!=null&&x.v>max).sort((a,c)=>a.v-c.v),NV=R.filter(x=>x.v==null);
   const P=H.quer==="via"?PL.filter(p=>p.tipo==="ilha").map(p=>({p,k:"via"})):(H.quando==="Agora!"||H.quando==="Hoje"||!H.quando)?lugares(ints,2):[];
-  el.innerHTML=`<div class="hoje">${head}<div class="ans">${["com","gasto","quando"].filter(k=>H[k]).map(k=>`<span>${esc(H[k])}</span>`).join("")}</div>${H.quer==="via"?`<p class="note" style="margin:6px 0 0">Passeios de barco e viagens pras ilhas ao redor de Belém. Toque pra ver como chegar, valor e dicas.</p>`:""}${R.length||P.length?`<div class="list">${H.quer==="via"?P.map(plItem).join("")+R.map(recItem).join(""):R.map(recItem).join("")+P.map(plItem).join("")}</div>`:`<div class="empty" style="padding:18px 6px"><b>Nada assim na agenda real</b>Tente outro orçamento ou dia.</div>`}<button class="mini" data-hredo style="margin-top:8px">Recomeçar</button></div>`;
+  const lim=max==null?"":max===0?"de graça":"até "+brl(max);
+  const leg=`<div class="tierleg">${TIERS.map(t=>`<span class="tier ${t[2]}">${t[1]} <small style="font-weight:600;opacity:.85">${t[3].replace("Até ","até ").replace("Acima de ","+")}</small></span>`).join("")}</div>`;
+  const inH=IN.length?`<div class="list">${IN.slice(0,10).map(recItemP).join("")}</div>`:(max!=null?`<div class="nodia" style="margin-top:12px"><b>Nada ${esc(lim)} na agenda</b>Olha os mais em conta logo abaixo.</div>`:"");
+  const upH=UP.length?`<h5>Passando um pouco do seu limite</h5><p class="note">Do mais barato pro mais caro</p><div class="list">${UP.slice(0,10).map(recItemP).join("")}</div>`:"";
+  const nvH=NV.length?`<h5>Valor a confirmar</h5><p class="note">O preço ainda não foi divulgado</p><div class="list">${NV.slice(0,6).map(recItemP).join("")}</div>`:"";
+  const plH=P.length?`<h5>Lugares pra ir</h5><div class="list">${P.map(plItem).join("")}</div>`:"";
+  el.innerHTML=`<div class="hoje">${head}<div class="ans">${["gasto","quando"].filter(k=>H[k]).map(k=>`<span>${esc(H[k])}</span>`).join("")}</div>${leg}${H.quer==="via"?`<p class="note" style="margin:6px 0 0">Passeios de barco e viagens pras ilhas ao redor de Belém. Toque pra ver como chegar, valor e dicas.</p>`+plH:""}${IN.length||UP.length||NV.length||P.length?inH+upH+nvH+(H.quer==="via"?"":plH):`<div class="empty" style="padding:18px 6px"><b>Nada assim na agenda real</b>Tente outro dia.</div>`}<button class="mini" data-hredo style="margin-top:8px">Recomeçar</button></div>`;
 }
 
 /* ---------- Explorar: rolês fora da bolha ---------- */
