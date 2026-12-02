@@ -316,7 +316,7 @@ h3 small{font:600 13px Montserrat;color:var(--hi)}
 .chip.on{background:var(--soft);color:var(--hi);font-weight:800}
 .hero{gap:16px}
 .hero .big{flex:0 0 78%;position:relative;border:0;border-radius:26px;background:#000;box-shadow:var(--sh)}
-.hero .art{height:300px}
+.hero .art{height:210px}
 .hero .big .meta{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:18px;background:#1d1d1db3;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff}
 .hero .big strong{font:700 16px/1.2 Montserrat,sans-serif;color:#fff}
 .hero .big .sub,.hero .big .why{color:#ffffffd0;font-size:12.5px}
@@ -373,12 +373,12 @@ h3 small{font:600 13px Montserrat;color:var(--hi)}
 .btn.maps{background:#176ff2;border-radius:16px}
 .turbtn{padding-left:8px;gap:6px}.turbtn .ti{width:24px;height:24px;flex:none;transition:transform .25s}.turbtn .ti-bag,.turbtn.on .ti-loc{display:none}.turbtn.on .ti-bag{display:block;animation:tipop .35s ease}.turbtn:not(.on) .ti-loc{animation:tipop .35s ease}@keyframes tipop{0%{transform:scale(.4) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:none}}@media(prefers-reduced-motion:reduce){.turbtn .ti{animation:none!important}}
 .top{display:grid;gap:10px;margin:4px 0 6px}
-.brand{text-align:center;font:800 38px/1 Montserrat,sans-serif;letter-spacing:-.04em;margin:8px 0 6px}
-.trow{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:10px}
+.brand{text-align:center;font:800 38px/1 Montserrat,sans-serif;letter-spacing:-.04em;margin:8px 0 6px}.brand img{display:block;height:64px;width:auto;margin:0 auto}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}.infop{padding-inline:12px}.trow>.turbtn{height:100%}
 .infop{background:var(--soft);border-radius:24px;padding:12px 14px;display:grid;gap:3px;align-content:center}
-.infop .loc{white-space:normal;font-size:13px;line-height:1.2;margin:0;align-items:flex-start}
+.infop .loc{white-space:nowrap;font-size:13px;line-height:1.2;margin:0;align-items:flex-start}
 .infop .loc svg{margin-top:1px}
-.infop .dt{font-size:12.5px;font-weight:600;color:var(--mute)}
+.infop .dt{font-size:11.5px;font-weight:600;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
 .turbtn.modep{margin:0;width:100%;overflow:hidden;border-radius:24px;padding:10px 8px;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;gap:4px 6px;align-items:center;justify-items:start;text-align:left;background:var(--soft)}
 .modep .ti{grid-row:1;grid-column:1;width:24px;height:24px}
 .modep .ti-bag{width:30px;height:30px;margin:-3px}
@@ -401,14 +401,14 @@ h3 small{font:600 13px Montserrat;color:var(--hi)}
 .knob .ti{width:26px;height:26px;grid-area:1/1}
 .knob .ti-bag{width:30px;height:30px;margin:0}
 .modep #tml{display:none}
-.trow{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.trow{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
 /* modo viagem: borda azul-clara em lugares culturais e turísticos */
 .travel .tour{box-shadow:0 0 0 3px #8fd3ff,0 12px 26px -14px #3aa8ff;transition:box-shadow .3s}
 .travel .hero .big.tour{box-shadow:0 0 0 4px #8fd3ff,0 14px 30px -14px #3aa8ff}
 .travel .infop{background:#e3f4ff}
 .trow{align-items:stretch}
 .turbtn.modep,.turbtn.modep.on{align-self:stretch;justify-content:stretch;gap:0}
-.tsw{height:auto;flex:1;width:104px;min-height:52px;border-radius:24px}
+.tsw{height:auto;flex:1;width:100%;min-height:52px;border-radius:24px}
 .knob{top:50%;left:6px;width:44px;height:44px;border-radius:50%;transform:translateY(-50%)}
 .on .knob{left:calc(100% - 50px)}
 .knob .ti{width:28px;height:28px}.knob .ti-bag{width:32px;height:32px}
@@ -423,7 +423,7 @@ body{background:var(--bg)}
 .screens{margin-left:248px;padding:36px max(40px,calc((100% - 1160px)/2)) 64px;scrollbar-width:auto}
 .screens::-webkit-scrollbar{display:block;width:10px}.screens::-webkit-scrollbar-thumb{background:var(--line);border-radius:5px}
 .nav{top:0;bottom:0;right:auto;width:248px;height:auto;display:flex;flex-direction:column;align-items:stretch;gap:4px;padding:28px 16px;border-radius:0;border-right:1px solid var(--line);box-shadow:none}
-.nav::before{order:-2;content:"Rolezinhos";font:800 26px/1 Montserrat,sans-serif;letter-spacing:-.03em;color:var(--hi);padding:0 14px 26px}
+.nav::before{order:-2;content:"";display:block;height:58px;margin:0 14px 26px;background:url(img/logo.webp) left center/contain no-repeat}
 .nav button,.nav .go{flex-direction:row;justify-content:flex-start;gap:14px;padding:12px 14px;border-radius:14px;font-size:15px;font-weight:600;transform:none}
 .nav button:hover{background:var(--soft)}
 .nav button.on{background:var(--soft)}
@@ -440,7 +440,7 @@ body{background:var(--bg)}
 .chips.row{margin-inline:0;padding-inline:0;flex-wrap:wrap}
 .hero{margin-inline:0;padding-inline:0;gap:18px}
 .hero .big{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}
-.hero .art{height:230px}
+.hero .art{height:180px}
 .list{grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
 .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
 .gcard .art{height:160px}
@@ -466,9 +466,9 @@ h3{font-size:18px;margin-top:30px}
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
         <header class="top">
-          <h2 class="brand">Rolezinhos</h2>
+          <h2 class="brand"><img src="img/logo.webp" alt="Rolezinhos" width="900" height="277"></h2>
           <div class="trow">
-            <div class="infop"><span class="loc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Região Metropolitana de Belém</span><span class="dt" id="hoje"></span></div>
+            <div class="infop"><span class="loc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Belém e região</span><span class="dt" id="hoje"></span></div>
             <button class="turbtn modep" id="turbtn" data-turista role="switch" aria-checked="false" aria-label="Modo viagem"><span class="tsw"><span class="knob"><svg class="ti ti-loc" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="58" rx="11" ry="3" fill="#23232333"/><path d="M32 5C21.5 5 13 13 13 23.5 13 37 32 57 32 57s19-20 19-33.5C51 13 42.5 5 32 5z" fill="#1683d8" stroke="#232323" stroke-width="3.5" stroke-linejoin="round"/><path d="M22 16a12 12 0 0 1 8-5" fill="none" stroke="#7cc0f5" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="24" r="7.5" fill="#fff" stroke="#232323" stroke-width="3.5"/></svg><svg class="ti ti-bag" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-14 32 34)" stroke="#232323" stroke-width="3.5" stroke-linejoin="round"><path d="M24 20v-6a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v6" fill="none" stroke-width="9" stroke-linecap="round"/><path d="M24 20v-6a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v6" fill="none" stroke="#4b505a" stroke-width="3.5" stroke-linecap="round"/><rect x="21" y="17" width="6" height="5" rx="1" fill="#f3d873" stroke-width="2.5"/><rect x="37" y="17" width="6" height="5" rx="1" fill="#f3d873" stroke-width="2.5"/><rect x="6" y="21" width="52" height="34" rx="7" fill="#d4957f"/><rect x="15" y="21" width="7" height="34" fill="#f6ead2" stroke-width="2.5"/><rect x="42" y="21" width="7" height="34" fill="#f6ead2" stroke-width="2.5"/><path d="M6 30v-2a7 7 0 0 1 7-7h2v9z" fill="#f2bd7f" stroke-width="2.5"/><path d="M58 30v-2a7 7 0 0 0-7-7h-2v9z" fill="#f2bd7f" stroke-width="2.5"/><path d="M6 46v2a7 7 0 0 0 7 7h2v-9z" fill="#f2bd7f" stroke-width="2.5"/><path d="M58 46v2a7 7 0 0 1-7 7h-2v-9z" fill="#f2bd7f" stroke-width="2.5"/><rect x="26" y="27" width="11" height="6" rx="2" fill="#f3d873" stroke-width="2.5"/><circle cx="32" cy="43" r="5" fill="#6a9fdb" stroke-width="2.5"/><rect x="25" y="47" width="0" height="0"/></g></svg></span></span><b id="tml">Sou local</b></button>
           </div>
           <div class="sbox"><b>Descubra os melhores rolês</b><label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="qin" type="search" enterkeyhint="search" autocomplete="off" placeholder="Ex.: brega, pizza, museu, ilha" aria-label="Buscar rolês e lugares"><button type="button" class="qx" id="qx" hidden aria-label="Limpar busca">×</button></label></div>
@@ -844,7 +844,7 @@ function renderSearch(){
   if(tour.on)return renderTour();
   if(step<QQ.length){
     const Q=QQ[step];
-    b.innerHTML=`${step===0?tcard():""}<div class="quiz"><div class="prog">${QQ.map((_,i)=>`<b class="${i<=step?"on":""}"></b>`).join("")}</div><span class="step">Pergunta ${step+1} de ${QQ.length}</span><h2>${Q.q}</h2>${Q.sub?`<p class="date">${Q.sub}</p>`:""}<div class="opts${Q.o.length>3?" two":""}">${Q.o.map(o=>`<button class="opt${ans[Q.k]===o[0]?" sel":""}" data-ans="${o[0]}" style="--c:${o[3]}"><span class="ic">${IC[o[2]]}</span><span>${o[0]}${o[1]?`<small>${o[1]}</small>`:""}</span></button>`).join("")}</div><div class="qnav"><button class="link" data-back${step?"":" style=\"visibility:hidden\""}>← Voltar</button><button class="link" data-skip>Pular pergunta</button></div>${step===0?`<h3 style="margin-top:26px">Ou vá direto por categoria</h3><div class="chips">${catChips("catgo")}</div>`:""}</div>`;
+    b.innerHTML=`${step===0?tcard():""}<div class="quiz"><div class="prog">${QQ.map((_,i)=>`<b class="${i<=step?"on":""}"></b>`).join("")}</div><span class="step">Pergunta ${step+1} de ${QQ.length}</span><h2>${Q.q}</h2>${Q.sub?`<p class="date">${Q.sub}</p>`:""}<div class="opts">${Q.o.map(o=>`<button class="opt${ans[Q.k]===o[0]?" sel":""}" data-ans="${o[0]}" style="--c:${o[3]}"><span class="ic">${IC[o[2]]}</span><span>${o[0]}${o[1]?`<small>${o[1]}</small>`:""}</span></button>`).join("")}</div><div class="qnav"><button class="link" data-back${step?"":" style=\"visibility:hidden\""}>← Voltar</button><button class="link" data-skip>Pular pergunta</button></div>${step===0?`<h3 style="margin-top:26px">Ou vá direto por categoria</h3><div class="chips">${catChips("catgo")}</div>`:""}</div>`;
     return;
   }
   const I=ans.int,cv=e=>custo(e.preco);
