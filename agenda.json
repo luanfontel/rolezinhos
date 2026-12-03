@@ -1280,6 +1280,23 @@
    "t": "Cosplay Con (2ª edição)",
    "vibe": "b",
    "img": "ev/ig_De9FkXLvQRc.jpg"
+  },
+  {
+   "id": "lightrun-20261205",
+   "bairro": "Umarizal",
+   "cat": "manha",
+   "d": "Corrida noturna de 7 km com largada e chegada no estacionamento da Academia Companhia Belém (Rua Municipalidade, perto da Doca). Depois da prova, set do DJ Gui Boratto. Inscrição pelo app TFSports.",
+   "data": "2026-12-05",
+   "fechado": true,
+   "fonte": "https://diariodopara.com.br/cotidiano/light-run-corrida-noturna-de-7-km-promete-movimentar-belem-em-dezembro/",
+   "fonteNome": "Diário do Pará",
+   "g": "Corrida",
+   "hora": "23h",
+   "lugar": "Rua Municipalidade, perto da Doca",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Light Run",
+   "vibe": "c"
   }
  ],
  "meta": {
