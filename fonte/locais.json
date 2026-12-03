@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-03",
- "total": 68,
+ "total": 110,
  "locais": [
   {
    "id": "loc01",
@@ -3642,6 +3642,2077 @@
     "telefone",
     "bairro",
     "verificar perfil no Instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc69",
+   "nome": "Balneário Isaac",
+   "descricao": "Balneário no Icuí aberto ao público em 2021, com entrada a preço acessível.",
+   "cidade": "Ananindeua",
+   "bairro": "Icuí",
+   "endereco": "Passagem Paulo Assunção, 5636",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Isaac+Ananindeua+PA",
+   "telefone": "(91) 98511-7399",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento diário, das 9h às 17h. Entrada informada: R$ 15 a partir de 9 anos; R$ 5 para idosos (60+) e crianças de 5 a 8 anos; grátis até 4 anos. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc70",
+   "nome": "Balneário Paraíso da Família",
+   "descricao": "Balneário com natureza e piscinas, tratado como destino de lazer em família.",
+   "cidade": "Ananindeua",
+   "bairro": "Maguari",
+   "endereco": "Rua Olho d'Água (as fontes divergem: nº 108, Curuçambá, ou Maguari)",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Para%C3%ADso+da+Fam%C3%ADlia+Ananindeua+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Uma matéria citou ingresso de R$ 15, que pode estar desatualizado. O bairro varia entre as fontes (Maguari ou Curuçambá). Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar bairro e número",
+    "instagram oficial",
+    "coordenadas",
+    "confirmar valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc71",
+   "nome": "Parque Seringal",
+   "descricao": "Parque no Coqueiro, citado em lista de pontos turísticos de Ananindeua.",
+   "cidade": "Ananindeua",
+   "bairro": "Coqueiro",
+   "endereco": "Tv. We Trinta e Seis, 527-649",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Caminhada"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+Seringal+Ananindeua+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Outra fonte (Foursquare) cita o Museu Parque Seringal na R. SN 1, Conjunto Cidade Nova 8: não está confirmado que seja o mesmo local. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar endereço",
+    "horário",
+    "valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc72",
+   "nome": "Revis Metrópole da Amazônia",
+   "descricao": "Refúgio de Vida Silvestre com trilhas, lagos e ruínas históricas. Abrange partes de Ananindeua, Marituba, Benevides e Santa Izabel do Pará.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Caminhada",
+    "Cultura"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Revis+Metr%C3%B3pole+da+Amaz%C3%B4nia+Ananindeua+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "Entrada gratuita, mas exige solicitação prévia por e-mail ao órgão gestor. Unidade de conservação que ocupa 6,3% da área dos quatro municípios. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "canal oficial de agendamento",
+    "endereço de acesso",
+    "regras de visita"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc73",
+   "nome": "Parque dos Igarapés",
+   "descricao": "Parque aquático e balneário no Coqueiro, citado entre as opções de parques aquáticos da região metropolitana.",
+   "cidade": "Belém",
+   "bairro": "Coqueiro",
+   "endereco": "Travessa WE 12, nº 1000, Conjunto Satélite",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+dos+Igarap%C3%A9s+Bel%C3%A9m+PA",
+   "telefone": "(91) 3347-3659",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Segundo a fonte, também atende em (91) 98394-8597. Valor de entrada não encontrado. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "valor da entrada",
+    "horário",
+    "instagram oficial"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc74",
+   "nome": "Chácara Pedacinho do Céu (Balneário do Leal)",
+   "descricao": "Chácara com igarapé de água verde, que atrai visitantes de vários lugares do estado.",
+   "cidade": "Marituba",
+   "bairro": "Canaã",
+   "endereco": "BR-316, km 20",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia",
+    "Chácara"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1cara+Pedacinho+do+C%C3%A9u+%28Balne%C3%A1rio+do+Leal%29+Marituba+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: todos os dias, das 8h às 17h. Dica de frequentadores: de manhã é mais tranquilo, à tarde costuma encher. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc75",
+   "nome": "Marituba Tropical",
+   "descricao": "Igarapé para banho com stand up paddle, canoagem e pesca esportiva.",
+   "cidade": "Marituba",
+   "bairro": null,
+   "endereco": "Passagem Beira Mar, nº 22 (perto da Usina da Paz Nova União)",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia",
+    "Passeio de barco",
+    "Esporte"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marituba+Tropical+Marituba+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Atividades citadas: stand up paddle, canoagem e pesca esportiva. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc76",
+   "nome": "Floresta Park Balneário e Restaurante",
+   "descricao": "Balneário com piscina de água natural e restaurante com pratos da culinária paraense.",
+   "cidade": "Marituba",
+   "bairro": null,
+   "endereco": "Estrada do Uriboca",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Floresta+Park+Balne%C3%A1rio+e+Restaurante+Marituba+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: sábados, domingos, segundas e feriados, das 8h às 18h. Ingresso informado: de R$ 5 a R$ 10. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc77",
+   "nome": "Paraíso das Pedras",
+   "descricao": "Balneário citado entre as opções para passar o dia em família perto de Belém.",
+   "cidade": "Marituba",
+   "bairro": "Santa Lúcia II",
+   "endereco": "Rua das Ameixeiras, nº 05",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Para%C3%ADso+das+Pedras+Marituba+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: sábado a segunda e feriados, das 8h às 18h. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc78",
+   "nome": "Balneário Paraíso do Vale",
+   "descricao": "Balneário com bar, restaurante e piscinas.",
+   "cidade": "Benevides",
+   "bairro": "Canutama 2",
+   "endereco": "Rua São Benedito, 181-B",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Para%C3%ADso+do+Vale+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc79",
+   "nome": "Balneário do Groselha",
+   "descricao": "Balneário com restaurante.",
+   "cidade": "Benevides",
+   "bairro": null,
+   "endereco": "Av. Martinho Monteiro, nº 11",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+do+Groselha+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: quinta a segunda, das 9h às 17h. Entrada informada: R$ 5 por pessoa. Uma das fontes situa o Groselha em Santa Bárbara do Pará; o endereço acima é o da lista do Diário do Pará para Benevides. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar município",
+    "instagram oficial",
+    "coordenadas"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc80",
+   "nome": "Balneário Alvorada",
+   "descricao": "Balneário na rodovia Augusto Meira Filho.",
+   "cidade": "Benevides",
+   "bairro": null,
+   "endereco": "Rod. Augusto Meira Filho, km 08",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Alvorada+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Diretório Balneários da Amazônia, dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc81",
+   "nome": "Balneário Ideias",
+   "descricao": "Balneário com parquinho para crianças e comida bem avaliada por visitantes.",
+   "cidade": "Benevides",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Ideias+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "instagram oficial",
+    "horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc82",
+   "nome": "Chácara Laqua Bianca",
+   "descricao": "Chácara citada em listas de balneários e destinos de Benevides.",
+   "cidade": "Benevides",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia",
+    "Chácara"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1cara+Laqua+Bianca+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "instagram oficial",
+    "horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc83",
+   "nome": "Parque Águas Claras",
+   "descricao": "Parque citado entre os destinos mais indicados de Benevides.",
+   "cidade": "Benevides",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+%C3%81guas+Claras+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "o que oferece",
+    "horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc84",
+   "nome": "Orla de Benfica",
+   "descricao": "Orla citada entre os destinos de Benevides.",
+   "cidade": "Benevides",
+   "bairro": "Benfica",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Orla+de+Benfica+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "o que oferece",
+    "horário"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc85",
+   "nome": "AmazonThay Park Temático",
+   "descricao": "Parque temático citado entre os destinos de Benevides.",
+   "cidade": "Benevides",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Passeio"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AmazonThay+Park+Tem%C3%A1tico+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "atrações",
+    "horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc86",
+   "nome": "Praça Central de Murinin",
+   "descricao": "Praça central do distrito do Murinin (Murinim), em Benevides.",
+   "cidade": "Benevides",
+   "bairro": "Murinin",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais",
+    "Passeio"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Central+de+Murinin+Benevides+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "O Murinin é distrito de Benevides (não de Marituba) e recebeu linha alimentadora do BRT Metropolitano em 25/11/2025. Não encontrei balneário ou trilha no distrito. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar o que há ao redor",
+    "eventos locais"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc87",
+   "nome": "Balneário Fazendinha",
+   "descricao": "Balneário logo após o pórtico de entrada da cidade, com bar e restaurante que servem petiscos.",
+   "cidade": "Santa Bárbara do Pará",
+   "bairro": null,
+   "endereco": "PA-391, logo após o pórtico de entrada",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Fazendinha+Santa+B%C3%A1rbara+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: diário. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc88",
+   "nome": "Balneário Lagoinha",
+   "descricao": "Balneário de igarapé na zona de Araci.",
+   "cidade": "Santa Bárbara do Pará",
+   "bairro": "Araci",
+   "endereco": "Estrada da Lagoinha, s/n",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Lagoinha+Santa+B%C3%A1rbara+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: quinta a segunda e feriados, das 8h às 17h. Outra matéria dá acesso pela PA-391. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc89",
+   "nome": "Balneário Meu Xodó",
+   "descricao": "Balneário na região de Genipauba.",
+   "cidade": "Santa Bárbara do Pará",
+   "bairro": "Genipauba",
+   "endereco": "Genipauba, km 12",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Meu+Xod%C3%B3+Santa+B%C3%A1rbara+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Entrada de R$ 5 segundo uma matéria de cerca de cinco anos atrás: valor provavelmente defasado. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar se funciona",
+    "valor atual",
+    "instagram oficial"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc90",
+   "nome": "Balneário Caraparu",
+   "descricao": "Refúgio amazônico no rio Caraparu. Não tem hospedagem própria: hotéis e pousadas ficam na área urbana.",
+   "cidade": "Santa Izabel do Pará",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Caraparu+Santa+Izabel+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc91",
+   "nome": "Balneário Porto de Minas",
+   "descricao": "Balneário citado entre os principais pontos de Santa Izabel.",
+   "cidade": "Santa Izabel do Pará",
+   "bairro": null,
+   "endereco": "PA-140",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Porto+de+Minas+Santa+Izabel+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Diretório Balneários da Amazônia, dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc92",
+   "nome": "Eco Park Ouro Branco",
+   "descricao": "Balneário e parque ecológico de Santa Izabel.",
+   "cidade": "Santa Izabel do Pará",
+   "bairro": null,
+   "endereco": "Ramal Galho Grande, 285",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia",
+    "Natureza"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eco+Park+Ouro+Branco+Santa+Izabel+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Diretório Balneários da Amazônia, dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc93",
+   "nome": "Guará Acqua Park",
+   "descricao": "Parque aquático com piscina infantil, toboáguas, piscina de praia, bar molhado e restaurante.",
+   "cidade": "Santa Izabel do Pará",
+   "bairro": null,
+   "endereco": "BR-316, km 52",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque aquático",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Piscina",
+    "Gastronomia",
+    "Diversão em família"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Guar%C3%A1+Acqua+Park+Santa+Izabel+do+Par%C3%A1+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: todos os dias, exceto terças. Fica em Santa Izabel do Pará, não em Castanhal. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc94",
+   "nome": "Balneário do Hirley e Piscicultura Estrela Dalva",
+   "descricao": "Balneário com piscicultura na zona do Cenóbio, a cerca de 8 km do centro.",
+   "cidade": "Castanhal",
+   "bairro": "Cenóbio",
+   "endereco": "Rodovia PA-136",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+do+Hirley+e+Piscicultura+Estrela+Dalva+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento informado: todos os dias, das 7h às 17h. Outra fonte dá o km 12 e cita só sábados e domingos. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc95",
+   "nome": "Balneário Jamaica",
+   "descricao": "Balneário na zona rural de Castanhal, com acesso pela PA-136.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": "Zona rural, acesso pela PA-136",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Jamaica+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Entrada informada: R$ 10 por pessoa; crianças não pagam. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc96",
+   "nome": "Balneário Encontro das Águas",
+   "descricao": "Balneário avaliado em 4,4 de 5 (102 avaliações no Buser).",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": "Tv. Augusto Montenegro",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Encontro+das+%C3%81guas+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Buser, dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc97",
+   "nome": "Sítio Odnumiar",
+   "descricao": "Sítio com balneário citado em lista do Diário do Pará.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia",
+    "Chácara"
+   ],
+   "instagram_url": "https://www.instagram.com/sitio_odnumiar/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=S%C3%ADtio+Odnumiar+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "O Instagram @sitio_odnumiar vem da lista da matéria e não foi aberto pelo app. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "verificar perfil no Instagram",
+    "horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc98",
+   "nome": "Vila do Apeú",
+   "descricao": "Localidade de Castanhal conhecida pelos balneários e banhos de igarapé.",
+   "cidade": "Castanhal",
+   "bairro": "Apeú",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vila+do+Ape%C3%BA+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "balneários específicos",
+    "horários e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc99",
+   "nome": "Praça do Cristo Redentor",
+   "descricao": "Praça com imagem do Cristo Redentor de 24 m de altura, um dos símbolos da cidade.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Passeio",
+    "Encontros sociais"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+do+Cristo+Redentor+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "horário"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc100",
+   "nome": "Club Náutico Castanhal",
+   "descricao": "Clube náutico na Vila Macapazinho.",
+   "cidade": "Castanhal",
+   "bairro": "Vila Macapazinho",
+   "endereco": "km 7",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Banho de igarapé",
+    "Piscina",
+    "Gastronomia",
+    "Passeio de barco"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Club+N%C3%A1utico+Castanhal+Castanhal+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço completo",
+    "regras de acesso",
+    "valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc101",
+   "nome": "Praia do Farol (Ilha do Amor)",
+   "descricao": "Uma das praias mais movimentadas de Mosqueiro, com restaurantes na orla.",
+   "cidade": "Mosqueiro",
+   "bairro": "Farol",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+do+Farol+%28Ilha+do+Amor%29+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc102",
+   "nome": "Praia do Chapéu Virado",
+   "descricao": "Praia movimentada, boa para quem gosta de agito, com restaurantes na orla. Acesso pela rodovia Augusto Meira Filho.",
+   "cidade": "Mosqueiro",
+   "bairro": "Chapéu Virado",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+do+Chap%C3%A9u+Virado+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc103",
+   "nome": "Praia do Murubira",
+   "descricao": "Uma das praias mais frequentadas da ilha, com restaurantes na orla.",
+   "cidade": "Mosqueiro",
+   "bairro": "Murubira",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+do+Murubira+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc104",
+   "nome": "Praia do Marahú",
+   "descricao": "Praia mais tranquila, conhecida pelo pôr do sol.",
+   "cidade": "Mosqueiro",
+   "bairro": "Marahú",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+do+Marah%C3%BA+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc105",
+   "nome": "Praia do Paraíso",
+   "descricao": "Uma das praias mais distantes do centro urbano da ilha, com boa faixa de areia e ondas maiores pela influência da baía do Marajó.",
+   "cidade": "Mosqueiro",
+   "bairro": "Paraíso",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+do+Para%C3%ADso+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc106",
+   "nome": "Praia do Ariramba",
+   "descricao": "Praia de destaque na ilha.",
+   "cidade": "Mosqueiro",
+   "bairro": "Ariramba",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+do+Ariramba+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc107",
+   "nome": "Praia de Carananduba",
+   "descricao": "Praia de grande movimentação em feriados e fins de semana.",
+   "cidade": "Mosqueiro",
+   "bairro": "Carananduba",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+de+Carananduba+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc108",
+   "nome": "Praia de Porto Arthur",
+   "descricao": "Entre as praias de maior fluxo turístico do lado oeste da ilha, segundo estudo da UFPA.",
+   "cidade": "Mosqueiro",
+   "bairro": "Porto Arthur",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+de+Porto+Arthur+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc109",
+   "nome": "Praia da Baía do Sol",
+   "descricao": "Praia de Mosqueiro citada em guias de turismo.",
+   "cidade": "Mosqueiro",
+   "bairro": "Baía do Sol",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Praia",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Praia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praia+da+Ba%C3%ADa+do+Sol+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": " Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "coordenadas",
+    "confirmar horário e valor"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc110",
+   "nome": "Vila de Mosqueiro",
+   "descricao": "Núcleo urbano da ilha de Mosqueiro, citado em guias como lugar para tomar café e passear.",
+   "cidade": "Mosqueiro",
+   "bairro": "Vila",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço turístico",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Passeio",
+    "Gastronomia",
+    "Cultura"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vila+de+Mosqueiro+Mosqueiro+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/horário/valores",
+     "origem": "Guias e matérias de turismo (Diário do Pará, O Liberal, DOL, Portal Amazônia), dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "A ilha fica a cerca de 70 km de Belém e é ligada ao continente por ponte. Barco a partir do Terminal Hidroviário de Belém, saída às 7h30, com tarifa de R$ 10 em dias úteis e R$ 20 aos fins de semana, segundo guia: confirme. Dados de matérias e guias de turismo, não verificados pelo app: confirme funcionamento, horário e valor antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "roteiro a pé",
+    "horários do barco"
    ],
    "correcoes": []
   }

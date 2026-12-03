@@ -25,6 +25,11 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - O `build.py` injeta no `index.html` as tags do manifesto, o registro do service worker e o convite "Instalar". Isso não vai pro artifact do claude.ai.
 - Agenda e páginas: rede primeiro, cache como reserva offline. Imagens: cache primeiro. Login e Firestore (outros domínios) nunca passam pelo cache.
 
+## Cidades
+- Cobertura: Belém, Mosqueiro, Ananindeua, Marituba, Benevides (inclui o distrito do Murinin), Santa Bárbara do Pará, Santa Izabel do Pará e Castanhal. Lista em `CIDADES` (código) e campo `cidade` de cada local.
+- O app pede a localização na primeira abertura (ou a pessoa escolhe a cidade) e filtra eventos e locais. Fica em `ST.cidade`/`ST.geo`, só no aparelho. O evento herda a cidade do local de mesmo nome; sem local cadastrado vale Belém.
+- Os locais embutidos no app vêm de `locais.json` (o build regenera a linha `const LOC=`). Locais de balneário/praia sem coordenadas: dados de matérias, marcados como não verificados.
+
 ## Detalhes do código
 - **Estado:** fica no localStorage `roles-v2` (objeto `ST`, padrões em `DEF`).
 - **Funções úteis:**
