@@ -3956,7 +3956,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/parquedosigarapes/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+dos+Igarap%C3%A9s+Bel%C3%A9m+PA",
    "telefone": "(91) 3347-3659",
@@ -3968,6 +3968,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -3984,8 +3988,7 @@
    "foto": null,
    "pendencias": [
     "valor da entrada",
-    "horário",
-    "instagram oficial"
+    "horário"
    ],
    "correcoes": []
   },
@@ -4059,7 +4062,7 @@
     "Passeio de barco",
     "Esporte"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/marituba.tropical/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marituba+Tropical+Marituba+PA",
    "telefone": null,
@@ -4071,6 +4074,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4086,7 +4093,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4159,7 +4165,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balnearioparaisodaspedras/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Para%C3%ADso+das+Pedras+Marituba+PA",
    "telefone": null,
@@ -4171,6 +4177,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4186,7 +4196,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4259,7 +4268,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balneario_groselha/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+do+Groselha+Benevides+PA",
    "telefone": null,
@@ -4271,6 +4280,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4287,7 +4300,6 @@
    "foto": null,
    "pendencias": [
     "confirmar município",
-    "instagram oficial",
     "coordenadas"
    ],
    "correcoes": []
@@ -4309,7 +4321,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balnearioalvorada/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Alvorada+Benevides+PA",
    "telefone": null,
@@ -4321,6 +4333,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4336,7 +4352,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4359,7 +4374,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balnearioideias/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Ideias+Benevides+PA",
    "telefone": null,
@@ -4371,6 +4386,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4387,7 +4406,6 @@
    "foto": null,
    "pendencias": [
     "endereço",
-    "instagram oficial",
     "horário e valor"
    ],
    "correcoes": []
@@ -4410,7 +4428,7 @@
     "Gastronomia",
     "Chácara"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/chacaralaquabianca/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1cara+Laqua+Bianca+Benevides+PA",
    "telefone": null,
@@ -4422,6 +4440,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4438,7 +4460,6 @@
    "foto": null,
    "pendencias": [
     "endereço",
-    "instagram oficial",
     "horário e valor"
    ],
    "correcoes": []
@@ -4457,7 +4478,7 @@
    "tipos_de_role": [
     "Natureza"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/aguasclarasparque/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+%C3%81guas+Claras+Benevides+PA",
    "telefone": null,
@@ -4469,6 +4490,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4551,7 +4576,7 @@
    "tipos_de_role": [
     "Passeio"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/amazonthay/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AmazonThay+Park+Tem%C3%A1tico+Benevides+PA",
    "telefone": null,
@@ -4563,6 +4588,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4648,7 +4677,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balneario_fazendinha/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Fazendinha+Santa+B%C3%A1rbara+do+Par%C3%A1+PA",
    "telefone": null,
@@ -4660,6 +4689,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4675,7 +4708,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4698,7 +4730,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balneario_lagoinha/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Lagoinha+Santa+B%C3%A1rbara+do+Par%C3%A1+PA",
    "telefone": null,
@@ -4710,6 +4742,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4725,7 +4761,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4798,7 +4833,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balneariocaraparu/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Caraparu+Santa+Izabel+do+Par%C3%A1+PA",
    "telefone": null,
@@ -4810,6 +4845,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4825,7 +4864,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4848,7 +4886,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/porto.deminas/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Porto+de+Minas+Santa+Izabel+do+Par%C3%A1+PA",
    "telefone": null,
@@ -4860,6 +4898,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4875,7 +4917,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4899,7 +4940,7 @@
     "Gastronomia",
     "Natureza"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balneario_ourobranco/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eco+Park+Ouro+Branco+Santa+Izabel+do+Par%C3%A1+PA",
    "telefone": null,
@@ -4911,6 +4952,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4926,7 +4971,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4948,7 +4992,7 @@
     "Gastronomia",
     "Diversão em família"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/guarapark/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Guar%C3%A1+Acqua+Park+Santa+Izabel+do+Par%C3%A1+PA",
    "telefone": null,
@@ -4960,6 +5004,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4975,7 +5023,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4998,7 +5045,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balneariodohirley.piscicultura/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+do+Hirley+e+Piscicultura+Estrela+Dalva+Castanhal+PA",
    "telefone": null,
@@ -5010,6 +5057,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -5025,7 +5076,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -5296,7 +5346,7 @@
     "Gastronomia",
     "Passeio de barco"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/clubenauticocastanhal/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Club+N%C3%A1utico+Castanhal+Castanhal+PA",
    "telefone": null,
@@ -5308,6 +5358,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
