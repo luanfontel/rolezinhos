@@ -379,7 +379,8 @@ h3 small{font:600 13px Montserrat;color:var(--hi)}
 .tur{background:linear-gradient(135deg,#176ff2,#0b8a9e)}
 .tur .tgo{color:#176ff2}
 .field small.opt{font-weight:500;color:var(--muted,#6f5876);font-size:11px;margin-left:4px}
-.rtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px}.rtabs button{background:#ffffff26;color:#fff;border-radius:14px;padding:9px 4px;font-family:inherit;font-weight:700;font-size:12.5px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:3px}.rtabs button span{font-size:20px}.rtabs button.on{background:#fff;color:#176ff2}
+.distc{display:block;margin-top:2px;font:700 12.5px/1.3 Montserrat,sans-serif;color:var(--jambu)}
+.rtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:4px}.rtabs button{background:#ffffff26;color:#fff;border-radius:14px;padding:9px 2px;font-family:inherit;font-weight:700;font-size:11.5px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:3px}.rtabs button span{font-size:20px}.rtabs button.on{background:#fff;color:#176ff2}
 .rotb{margin:12px 0 4px}.rotint{margin:0 0 12px;font-size:13.5px;color:var(--muted,#6f5876)}.rh{margin:18px 0 2px;font:700 15px/1.25 Montserrat,sans-serif}.rs{margin:0 0 10px;font-size:13px;color:var(--muted,#6f5876)}
 .item.spot{text-decoration:none;color:inherit;align-items:flex-start}.item .rank{flex:none;width:44px;height:44px;border-radius:12px;background:#176ff2;color:#fff;display:grid;place-items:center;font:800 16px/1 Montserrat,sans-serif}.item .rank.rk2{background:#f3e8ff;font-size:22px}.item .stars{display:block;color:#e0a000;font-weight:700;font-size:13.5px;margin:2px 0}.item .stars small{color:var(--muted,#6f5876);font-weight:500;font-size:12px}
 .stopn{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#176ff2;color:#fff;font-size:11px;margin-right:6px;vertical-align:1px}.rbtn{width:100%;margin:10px 0 4px;justify-content:center;gap:6px}.rbtn svg{width:16px;height:16px}
@@ -1194,11 +1195,29 @@ function rotNoite(){nqAuto();const Q=NQ.filter(q=>!(q.k==="cena"&&nq.auto));
   ${LL.length?`<h4 class="rh">Bares e casas com essa vibe</h4><div class="list">${LL.map(lItem).join("")}</div>`:""}
   ${P.length?`<h4 class="rh">Clássicos da noite paraense</h4><div class="list">${P.map(p=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong>${esc(p.n)}</strong><span class="sub">${esc(p.b)}</span><span class="when">${esc(p.h)}</span></span></button>`).join("")}</div>`:""}
   <p class="note">À noite, volte de app de corrida. Horários e festas mudam: confira no perfil oficial.</p>`}
+/* Arredores: atrações das cidades ao redor de Belém. km = distância aproximada de carro a partir de Belém. */
+const ARR=[
+ {c:"Ananindeua",km:15},{c:"Marituba",km:20},{c:"Benevides",km:30},{c:"Santa Bárbara do Pará",km:40},{c:"Santa Izabel do Pará",km:50},{c:"Castanhal",km:70},{c:"Mosqueiro",km:70,s:"Distrito de Belém, na ilha. Praias de água doce e sossego."},
+ {c:"Bragança",km:210,s:"Litoral bragantino. Pra ir com calma, de preferência num fim de semana.",x:[
+  {n:"Marujada de São Benedito",tipo:"Festividade",d:"Festa tradicional de Bragança, em dezembro. Na edição passada foi de 18 a 26/12. Confira as datas deste ano."},
+  {n:"Praia de Ajuruteua",tipo:"Praia",d:"Praia do litoral de Bragança. Confira a programação da temporada."}]},
+ {c:"Salinópolis",km:220,s:"A praia mais famosa do Pará. Pra ir com calma, de preferência num fim de semana.",x:[
+  {n:"Praia do Atalaia",tipo:"Praia",d:"Principal praia de Salinópolis. Junto com a da Corvina, foi reconhecida como patrimônio do Pará."},
+  {n:"Praia da Corvina",tipo:"Praia",d:"Reconhecida como patrimônio do Pará, junto com o Atalaia."},
+  {n:"Orla do Maçarico",tipo:"Orla",d:"Orla de Salinópolis que recebeu o show da virada, gratuito, na edição passada."}]}];
+const ARRCAT=new Set(["Praia","Balneário","Espaço turístico","Passeio","Parque público","Parque aquático","Jardim e espaço verde"]);
+const distB=km=>`<span class="m">📍 ~${km} km de Belém</span>`;
+const spotX=(x,c,km)=>`<a class="item spot" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.n+", "+c+" - PA")}" target="_blank" rel="noopener"><span class="rank rk2">🏖️</span><span class="txt"><strong>${esc(x.n)}</strong><span class="sub">${esc(c)} · ${esc(x.tipo)}</span><span class="when">${esc(x.d)}</span><span class="badges">${distB(km)}<span>Abrir no Google Maps</span></span></span></a>`;
+function rotArr(){
+  return `<p class="rotint">Vai esticar a viagem? Atrações das cidades ao redor de Belém, da mais perto à mais longe. A distância é aproximada, de carro, saindo de Belém.</p>`+ARR.map(a=>{
+    const LL=LOC.filter(l=>l.cidade===a.c&&LSHOW(l)&&l.uso==="visita"&&(ARRCAT.has(l.categoria_principal)||/balne[aá]rio/i.test(l.nome))),nEv=EVALL.filter(e=>evCidade(e)===a.c&&offOf(e)>=0).length;
+    const item=l=>lItem(l).replace('<span class="badges">','<span class="badges">'+distB(a.km));
+    return `<h4 class="rh">${esc(a.c)} <span class="distc">📍 ~${a.km} km de Belém</span></h4><p class="rs">${a.s?esc(a.s)+" ":""}${nEv?`${nEv} ${nEv===1?"rolê":"rolês"} na agenda.`:"Nenhum rolê na agenda por enquanto."}</p><div class="list">${(a.x||[]).map(x=>spotX(x,a.c,a.km)).join("")}${LL.map(item).join("")}${!LL.length&&!a.x?`<p class="note">Ainda sem atrações cadastradas aqui.</p>`:""}</div>${nEv?`<button class="btn sm" data-gcid="${esc(a.c)}" style="margin-top:8px">Ver os rolês de ${esc(a.c)}</button>`:""}`}).join("")+`<p class="note">Distâncias aproximadas. Confira horários e se o lugar está aberto antes de ir. Em Bragança e Salinópolis, veja a data dos eventos antes de viajar.</p>`}
 function renderTur(){
   const on=isTur(),b=$("turbtn");b.classList.toggle("on",on);b.setAttribute("aria-checked",on);$("tml").textContent=on?"Estou em viagem":"Sou local";$("tswl").textContent=on?"Ativar modo local":"Ativar modo viagem";b.setAttribute("aria-label",on?"Estou em viagem (modo viagem ligado)":"Sou local (modo viagem desligado)");b.title=on?"Estou em viagem":"Sou local";$("phone").classList.toggle("travel",on);
-  const R=[["gastro","🍲","Gastronômico"],["hist","🏛️","Histórico"],["noite","🌙","Noite paraense"]];
+  const R=[["gastro","🍲","Gastronômico"],["hist","🏛️","Histórico"],["noite","🌙","Noite paraense"],["arr","🧭","Arredores"]];
   $("turbox").innerHTML=on?`<div class="tur"><b class="tt">Primeira vez em Belém?</b><p>Escolha um roteiro e a gente te leva pro melhor da cidade.</p><div class="rtabs" role="tablist">${R.map(([k,i,l])=>`<button role="tab" aria-selected="${rot===k}" class="${rot===k?"on":""}" data-rot="${k}"><span>${i}</span>${l}</button>`).join("")}</div></div>
-  <div class="rotb">${rot==="gastro"?rotGastro():rot==="hist"?rotHist():rotNoite()}</div>
+  <div class="rotb">${rot==="gastro"?rotGastro():rot==="hist"?rotHist():rot==="arr"?rotArr():rotNoite()}</div>
   <button class="tgo" data-turtour>Montar meu roteiro turístico</button>`:"";
 }
 
