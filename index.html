@@ -1001,7 +1001,8 @@ function contaForm(P){
   <div class="acts" style="margin-top:18px"><button class="btn main">${P?"Salvar":"Criar perfil"}</button>${P?`<button type="button" class="btn" data-canceledit>Cancelar</button>`:""}</div></form>
   ${P?"":`<button class="authsw" data-authmode="entrar">Já tenho conta · Entrar</button>`}${fbOn()?"":`<p class="note" style="margin-top:14px">Por enquanto o perfil fica salvo só neste aparelho e a senha não é guardada. O login com Google e senha liga quando a conta do app for conectada.</p>`}`}
 const AERR={"auth/email-already-in-use":"Esse email já tem conta. Toque em Entrar.","auth/invalid-email":"Email inválido.","auth/weak-password":"Senha fraca: use pelo menos 6 caracteres.","auth/invalid-credential":"Email ou senha incorretos.","auth/wrong-password":"Email ou senha incorretos.","auth/user-not-found":"Não achamos conta com esse email.","auth/popup-closed-by-user":"Login com Google cancelado.","auth/too-many-requests":"Muitas tentativas. Espere um pouco."};
-const aerr=e=>toast(AERR[e&&e.code]||"Não deu pra entrar agora. Tente de novo.");
+AERR["auth/popup-blocked"]="O navegador bloqueou a janela do Google. Libere pop-ups para este site e tente de novo.";AERR["auth/cancelled-popup-request"]="Login com Google cancelado.";AERR["auth/network-request-failed"]="Sem conexão com o login. Verifique a internet.";AERR["auth/unauthorized-domain"]="Este endereço não está autorizado para login.";
+const aerr=e=>{console.warn("login:",e&&e.code||e);toast(AERR[e&&e.code]||"Não deu pra entrar agora"+(e&&e.code?" ("+e.code+")":"")+". Tente de novo.")};
 async function googleLogin(){const F=await fbAuth().catch(()=>null);if(!F){toast("O login com Google ainda não está ativado neste app.");return}
   try{const r=await F.A.signInWithPopup(F.a,new F.A.GoogleAuthProvider()),u=r.user,parts=(u.displayName||"").trim().split(/\s+/);
     if(ST.profile&&ST.profile.uid===u.uid){renderPerfil();return}
