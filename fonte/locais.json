@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-03",
- "total": 467,
+ "total": 532,
  "locais": [
   {
    "id": "loc01",
@@ -4010,7 +4010,7 @@
     "Gastronomia",
     "Chácara"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/chacara_pedacinhodoceu/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1cara+Pedacinho+do+C%C3%A9u+%28Balne%C3%A1rio+do+Leal%29+Marituba+PA",
    "telefone": null,
@@ -4022,6 +4022,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4037,7 +4041,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -4115,7 +4118,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balnearioflorestapark_/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Floresta+Park+Balne%C3%A1rio+e+Restaurante+Marituba+PA",
    "telefone": null,
@@ -4127,6 +4130,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -4142,7 +4149,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],
@@ -8603,7 +8609,7 @@
     "Encontros sociais",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/bar.da.ruth/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.3754%2C-48.32384",
    "telefone": null,
@@ -8611,6 +8617,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"bares em Marituba\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -8626,7 +8636,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -9609,7 +9618,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/terradomeio/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.39139%2C-48.34836",
    "telefone": null,
@@ -9617,6 +9626,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Marituba\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -9632,7 +9645,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -9653,7 +9665,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/churrascariamarituba/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.36634%2C-48.33206",
    "telefone": null,
@@ -9661,6 +9673,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Marituba\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -9676,7 +9692,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -15455,7 +15470,7 @@
     "Encontros sociais",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/confragastropub/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.29111%2C-47.92619",
    "telefone": null,
@@ -15463,6 +15478,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"bares em Castanhal\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -15478,7 +15497,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -15587,7 +15605,7 @@
     "Encontros sociais",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/bardoalirio/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.28516%2C-47.92996",
    "telefone": null,
@@ -15595,6 +15613,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"bares em Castanhal\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -15610,7 +15632,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -16363,7 +16384,7 @@
     "Caminhada",
     "Trilha"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/parkdasaguas/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.30162%2C-47.88883",
    "telefone": null,
@@ -16371,6 +16392,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"trilha ecoturismo em Castanhal\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -16386,7 +16411,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -17286,7 +17310,7 @@
     "Shows",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/_bistro1973/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.29266%2C-47.93095",
    "telefone": null,
@@ -17294,6 +17318,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"casa de show balada em Castanhal\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -17309,7 +17337,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -18050,7 +18077,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/casamoqueio/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.09794%2C-48.42067",
    "telefone": null,
@@ -18058,6 +18085,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Mosqueiro Belém\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -18073,7 +18104,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -18134,7 +18164,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/jurubebamosqueiro/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.1165%2C-48.43513",
    "telefone": null,
@@ -18142,6 +18172,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Mosqueiro Belém\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -18157,7 +18191,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -18388,7 +18421,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/restaurantepaulolima/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.13429%2C-48.46552",
    "telefone": null,
@@ -18396,6 +18429,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Mosqueiro Belém\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -18411,7 +18448,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -21640,6 +21676,2768 @@
    "possui_programacao_recorrente": null,
    "entrada_gratuita": null,
    "observacoes": "O perfil informado é o da rede (@mcdonalds_br), não da unidade. Sem endereço e sem coordenadas no cadastro.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc468",
+   "nome": "Choperia Brahma N°1",
+   "descricao": "Bar em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/choperian1castanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc469",
+   "nome": "Café Samba House",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/cafesambahouse/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc470",
+   "nome": "Casa Bistrô",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/casabistro/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc471",
+   "nome": "Restaurante Mangaba",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/restaurantemangaba/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc472",
+   "nome": "Churrascaria e Pizzaria Boi Bravo",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/boibravocastanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc473",
+   "nome": "Kampai Sushi e Temakeria",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/kmpaisushi_temakeria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc474",
+   "nome": "Hey Cafeteria",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/heycafeteria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc475",
+   "nome": "Café Maria Lili",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/cafe_marialili/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc476",
+   "nome": "Delícias du Pará",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/deliciasdupara_castanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc477",
+   "nome": "Restaurante O Paraense",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/restauranteoparaense/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc478",
+   "nome": "Restaurante Tempero do Sítio",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/resto_temperodositio/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc479",
+   "nome": "República Rural",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/republica.rural/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc480",
+   "nome": "Casa de Doces Lembranças",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/doceslembrancas01/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc481",
+   "nome": "Dona Val Doceria e Cafeteria",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/donavaldoceria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc482",
+   "nome": "A Tapioca",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/atapioca.pa/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc483",
+   "nome": "Tati Coxinhas",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/taticoxinhasoficial/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc484",
+   "nome": "King Tropical Sorvetes",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/kingtropicalsorvetes/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc485",
+   "nome": "Ula Ula Açaí e Sorvetes",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ulaulacastanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc486",
+   "nome": "Ice Pop Sorveteria",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/sorveteria_icepop/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc487",
+   "nome": "Minis Coxinhas e Salgados",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/miniscoxinhascastanhaloficial/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc488",
+   "nome": "Minis Salgados",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/miniscastanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc489",
+   "nome": "Seven Comidas Típicas",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/sevencomidastipicas001/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc490",
+   "nome": "Hits Burgers",
+   "descricao": "Restaurante em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/hitsburgers/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc491",
+   "nome": "Balneário A Lagoa Azul",
+   "descricao": "Balneário ou espaço de natureza em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/balnearioalagoaazul/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc492",
+   "nome": "Balneário Kikuchi",
+   "descricao": "Balneário ou espaço de natureza em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/balneario_kikuchi/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc493",
+   "nome": "Arte Fazenda Renascer",
+   "descricao": "Balneário ou espaço de natureza em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/artefazendarenascer/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc494",
+   "nome": "Luxo Eventos",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/cerluxoeventos/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc495",
+   "nome": "Stela Eventos",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/stelaeventos/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc496",
+   "nome": "Star Eventos",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/star_eventos_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc497",
+   "nome": "Empório na Mata",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/emporiodamataproducoes/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc498",
+   "nome": "Garden Recepções",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/garden_recepcoes_castanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc499",
+   "nome": "Maison Domane",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/maisondomane/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc500",
+   "nome": "Espaço Coutinho",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/espacocoutinho/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc501",
+   "nome": "Memphis Recepções",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/memphisrecepcoes/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc502",
+   "nome": "Diversão e Cia",
+   "descricao": "Espaço de eventos em Castanhal, listado em levantamento de perfis do Instagram.",
+   "cidade": "Castanhal",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/diversaoeciacastanhal/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc503",
+   "nome": "Churrascaria Júnior",
+   "descricao": "Restaurante em Marituba, listado em levantamento de perfis do Instagram.",
+   "cidade": "Marituba",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/churrascariajunior/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc504",
+   "nome": "Rustic Burger",
+   "descricao": "Restaurante em Marituba, listado em levantamento de perfis do Instagram.",
+   "cidade": "Marituba",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/rusticburger_marituba/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc505",
+   "nome": "Alça Grill Churrascaria",
+   "descricao": "Restaurante em Marituba, listado em levantamento de perfis do Instagram.",
+   "cidade": "Marituba",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/alcagrillchurrascaria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc506",
+   "nome": "Casa da Dika Restô e Eventos",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/casadadika/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc507",
+   "nome": "BM Burger",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/bmburgerbraganca/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc508",
+   "nome": "Na Maloka Pizzaria",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/namalokapizzaria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc509",
+   "nome": "Casa da Vila Beach Bar & Restaurante",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/casadavilaa/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc510",
+   "nome": "Cantina Gourmet",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/cantina_gourmetbr/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc511",
+   "nome": "Restaurante Benquerênça",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/benquerenca.orla/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc512",
+   "nome": "Delicaldos",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/delicaldoscaldos/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc513",
+   "nome": "Mazurka Churrascaria, Pizzaria e Eventos",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/mazurka.oficial/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc514",
+   "nome": "Farinha D'água Espetaria",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/farinhadaguaespetaria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc515",
+   "nome": "Toca do Urubu - Balneário e Restaurante",
+   "descricao": "Restaurante em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/tocadourubuoficial/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc516",
+   "nome": "Recanto do Trilho",
+   "descricao": "Balneário ou espaço de natureza em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/recanto_do_trilho/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc517",
+   "nome": "Sítio Caraú",
+   "descricao": "Balneário ou espaço de natureza em Bragança, listado em levantamento de perfis do Instagram.",
+   "cidade": "Bragança",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/sitiocarau/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc518",
+   "nome": "Forno da Ilha Pizzaria",
+   "descricao": "Restaurante em Mosqueiro, listado em levantamento de perfis do Instagram.",
+   "cidade": "Mosqueiro",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/fornodailhapizzaria/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc519",
+   "nome": "Aconchego Mosqueiro - Restaurante e Pousada",
+   "descricao": "Restaurante em Mosqueiro, listado em levantamento de perfis do Instagram.",
+   "cidade": "Mosqueiro",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/aconchego_mosqueiro/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc520",
+   "nome": "Restaurante El Shaday",
+   "descricao": "Restaurante em Mosqueiro, listado em levantamento de perfis do Instagram.",
+   "cidade": "Mosqueiro",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/restauranteelshadaymosqueiro/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc521",
+   "nome": "Açaí do Junior",
+   "descricao": "Restaurante em Mosqueiro, listado em levantamento de perfis do Instagram.",
+   "cidade": "Mosqueiro",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/_acaidojunior/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc522",
+   "nome": "Marujos Salinas",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/marujos.salinas/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc523",
+   "nome": "Casa na Areia - Marujos Salinas",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/casanaareia.marujos/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc524",
+   "nome": "Copacabana Beach",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/copacabana.beach_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc525",
+   "nome": "Menina da Praia",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/meninadapraiarestaurante/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc526",
+   "nome": "Delícias do Mar",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/rdeliciasdomar1/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc527",
+   "nome": "Barraca Pampulha",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/salinas_pampulha/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc528",
+   "nome": "Bar Pizzaria e Lanchonete Dom Carlos",
+   "descricao": "Restaurante em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/domcarlossalinas/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc529",
+   "nome": "Reserva Solar / Hotel Solar",
+   "descricao": "Espaço de eventos em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/hotelsolar/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc530",
+   "nome": "Midas Beach Club",
+   "descricao": "Espaço de eventos em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/midasbeachclub/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc531",
+   "nome": "A Casa Azul Shows e Eventos",
+   "descricao": "Espaço de eventos em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Casa de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Festas",
+    "Shows",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/acasazuleventos/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc532",
+   "nome": "Rancho Cuiarana",
+   "descricao": "Balneário ou espaço de natureza em Salinópolis, listado em levantamento de perfis do Instagram.",
+   "cidade": "Salinópolis",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Balneário",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/ranchocuiarana/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
    "data_da_ultima_verificacao": "2026-12-03",
    "acesso": "privado",
    "uso": "visita",

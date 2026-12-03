@@ -1,4 +1,4 @@
-Locais sem Instagram conferido (351). Cole o @ ao lado do nome e me mande.
+Locais sem Instagram conferido (319). Cole o @ ao lado do nome e me mande.
 
 
 == Ananindeua ==
@@ -15,8 +15,6 @@ loc131 | Virtus Academia | Academia | @
 loc111 | Alternativa Pub | Bar | @
 loc117 | Bar e Restaurante O Pátio | Bar | @
 loc113 | Estatus conveniência | Bar | @
-loc115 | Hoppy Pig Ananindeua | Bar | @
-loc116 | Sertanejo Bar | Bar | @
 loc151 | Balada City | Casa de eventos | @
 loc152 | Bougainville Eventos - Ananindeua | Casa de eventos | @
 loc153 | Casa Bella Recepções e Eventos | Casa de eventos | @
@@ -37,7 +35,6 @@ loc166 | arca cultural esportiva do estado do pará | Espaço cultural | @
 loc118 | CYBER SERVIÇOS ONLINE | Espaço de jogos | @
 loc120 | Ever GameHouse | Espaço de jogos | @
 loc123 | GAMA Serviços Digitais | Espaço de jogos | @
-loc119 | Happy Games | Espaço de jogos | @
 loc128 | Jix Cards | Espaço de jogos | @
 loc127 | Loja Domínio Nerd | Espaço de jogos | @
 loc125 | Ls Variedades | Espaço de jogos | @
@@ -56,7 +53,6 @@ loc149 | Restaurante Yamaga | Restaurante | @
 loc150 | TIPITI Peixaria & Restaurante | Ananindeua | Restaurante | @
 
 == Belém ==
-loc73 | Parque dos Igarapés | Balneário | @
 loc37 | Canto do Zé | Bar | @
 loc49 | Coreto Gastrobar | Bar | @
 loc36 | NaBêra Gastronomia e Cultura | Bar | @
@@ -90,11 +86,7 @@ loc230 | BenFit Academia | Academia | @
 loc235 | Body Health Benevides | Academia | @
 loc237 | Box top shape | Academia | @
 loc233 | CT Olimpo Fitness | Academia | @
-loc80 | Balneário Alvorada | Balneário | @
-loc81 | Balneário Ideias | Balneário | @
 loc78 | Balneário Paraíso do Vale | Balneário | @
-loc79 | Balneário do Groselha | Balneário | @
-loc82 | Chácara Laqua Bianca | Balneário | @
 loc214 | Alex Bar | Bar | @
 loc217 | Aquino's Bar | Bar | @
 loc222 | BOTECO DO PÉ DE PANO | Bar | @
@@ -120,10 +112,8 @@ loc227 | Banca Duas Irmas | Espaço de jogos | @
 loc224 | Cyber Joy | Espaço de jogos | @
 loc225 | Cyber da Paula | Espaço de jogos | @
 loc226 | Nethouse Internet Cafe | Espaço de jogos | @
-loc85 | AmazonThay Park Temático | Parque público | @
 loc229 | Eco - Sítio dos Pinheiros | Parque público | @
 loc84 | Orla de Benfica | Parque público | @
-loc83 | Parque Águas Claras | Parque público | @
 loc86 | Praça Central de Murinin | Parque público | @
 loc228 | TAI-ECOTUR | Parque público | @
 loc240 | Churrascaria Bella Florença Benevides | Restaurante | @
@@ -149,19 +139,14 @@ loc349 | Megafit | Academia | @
 loc353 | POWER GYM | Academia | @
 loc96 | Balneário Encontro das Águas | Balneário | @
 loc95 | Balneário Jamaica | Balneário | @
-loc94 | Balneário do Hirley e Piscicultura Estrela Dalva | Balneário | @
-loc100 | Club Náutico Castanhal | Balneário | @
 loc98 | Vila do Apeú | Balneário | @
-loc329 | Bar Do Alirio | Bar | @
 loc331 | Bar Do Cowboy | Bar | @
 loc330 | Boteco Junto Misturado Oficial | Bar | @
 loc325 | Boteco Matapi | Bar | @
 loc328 | Boteco do Zé Carlos | Bar | @
-loc326 | Confra Gastro Pub | Bar | @
 loc332 | Locomotiva Beer | Bar | @
 loc333 | MANO'S BAR | Bar | @
 loc327 | Novos Baianos | Bar | @
-loc367 | Bistrô 1973 | Casa de eventos | @
 loc370 | Casa De Shows E Eventos Paraíso | Casa de eventos | @
 loc372 | Casa de Eventos Belíssima | Casa de eventos | @
 loc373 | DIWALLI EXCLUSIVE CLUB | Casa de eventos | @
@@ -186,7 +171,6 @@ loc340 | Lucí Mix | Espaço de jogos | @
 loc335 | Play Games | Espaço de jogos | @
 loc337 | RS CYBER | Espaço de jogos | @
 loc342 | TRYB@L Serviços Digitais | Espaço de jogos | @
-loc346 | Parque das Águas Castanhal | Parque público | @
 loc99 | Praça do Cristo Redentor | Parque público | @
 loc345 | Agência Narmy Viagens e Turismo | Passeio | @
 loc361 | Carne De Sol Nosso Nordeste | Restaurante | @
@@ -211,15 +195,10 @@ loc188 | CITTÁ FIT ACADEMIA | Academia | @
 loc187 | Centro de Treinamento Exclusive | Academia | @
 loc189 | LaBum Fit | Academia | @
 loc185 | SkyFit Academia | Academia | @
-loc74 | Chácara Pedacinho do Céu (Balneário do Leal) | Balneário | @
-loc76 | Floresta Park Balneário e Restaurante | Balneário | @
-loc75 | Marituba Tropical | Balneário | @
-loc77 | Paraíso das Pedras | Balneário | @
 loc170 | Arena Fest Show | Bar | @
 loc173 | Bar Dos Bragantinos | Bar | @
 loc175 | Bar Sertanejo | Bar | @
 loc168 | Bar cabeça fria | Bar | @
-loc171 | Bar da Ruth | Bar | @
 loc167 | Bar. POINT DA PRAÇA | Bar | @
 loc169 | Barracão da saudade em Marituba | Bar | @
 loc174 | Rota Club | Bar | @
@@ -244,14 +223,12 @@ loc177 | KW Serviços/ filial | Espaço de jogos | @
 loc179 | cyber do moises | Espaço de jogos | @
 loc192 | AMAZON COMPANY CHURRASCARIA | Restaurante | @
 loc196 | Churrascaria Espaço Verde | Restaurante | @
-loc195 | Churrascaria Marituba | Restaurante | @
 loc190 | Churrascaria do Nahin | Restaurante | @
 loc193 | PANELA BLACK | Restaurante | @
 loc191 | Papa Xibé - Cozinha Paraense | Restaurante | @
 loc198 | Restaurante Açai Quero Mais | Restaurante | @
 loc197 | Restô e Churrascaria do Joel | Restaurante | @
 loc199 | Sabor D' CASA Restaurante | Restaurante | @
-loc194 | TERRA DO MEIO - Restaurante Rural | Restaurante | @
 
 == Mosqueiro ==
 loc401 | AVP Academia | Academia | @
@@ -284,13 +261,10 @@ loc104 | Praia do Marahú | Praia | @
 loc103 | Praia do Murubira | Praia | @
 loc105 | Praia do Paraíso | Praia | @
 loc389 | Jurubeba Marahu | Restaurante | @
-loc386 | Jurubeba Mosqueiro | Restaurante | @
 loc385 | Lambretta 62 | Restaurante | @
 loc390 | RESTAURANTE O COMILÃO | Restaurante | @
-loc384 | Restaurante Casa Moqueio | Mosqueiro - Pará | Restaurante | @
 loc387 | Restaurante Clube da Ilha | Mosqueiro - Pará | Restaurante | @
 loc388 | Restaurante Mosqueiro Beach | Restaurante | @
-loc392 | Restaurante Paulo Lima | Restaurante | @
 loc391 | Resto da prainha | Restaurante | @
 
 == Santa Bárbara do Pará ==
@@ -303,8 +277,6 @@ loc278 | Ginasio De Esporte Assis Baia | Academia | @
 loc277 | HK Fight Team | Academia | @
 loc276 | Maximus academia | Academia | @
 loc275 | Studio D.s Alta Performance | Academia | @
-loc87 | Balneário Fazendinha | Balneário | @
-loc88 | Balneário Lagoinha | Balneário | @
 loc89 | Balneário Meu Xodó | Balneário | @
 loc266 | Balneário e restaurante prainha | Bar | @
 loc265 | Bar & Lanchonete da Jane | Bar | @
@@ -336,9 +308,6 @@ loc308 | Garagym Academ | Academia | @
 loc306 | Physical Academia | Academia | @
 loc310 | Three fitness academia | Academia | @
 loc311 | Volt Academia | Academia | @
-loc90 | Balneário Caraparu | Balneário | @
-loc91 | Balneário Porto de Minas | Balneário | @
-loc92 | Eco Park Ouro Branco | Balneário | @
 loc295 | BAR TOKAIA | Bar | @
 loc292 | BLACK HOUSE BAR | Bar | @
 loc291 | Bar e Comercio do Caboco | Bar | @
@@ -352,7 +321,6 @@ loc296 | AMAZONIK LOJA INTERNET E DIGITAlS. | Espaço de jogos | @
 loc297 | Cyber Garagem | Espaço de jogos | @
 loc299 | Edd Arts camisetas | Espaço de jogos | @
 loc298 | Mjota Cyber Digital | Espaço de jogos | @
-loc93 | Guará Acqua Park | Parque aquático | @
 loc303 | Centro Cultural e Biblioteca Silvio Nascimento | Parque público | @
 loc300 | Haras FC 3 estrelas | Parque público | @
 loc301 | Parque Ambiental Yasuhide Watanabe | Parque público | @

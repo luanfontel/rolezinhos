@@ -26,7 +26,8 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - Agenda e páginas: rede primeiro, cache como reserva offline. Imagens: cache primeiro. Login e Firestore (outros domínios) nunca passam pelo cache.
 
 ## Cidades
-- Cobertura: Belém, Mosqueiro, Ananindeua, Marituba, Benevides (inclui o distrito do Murinin), Santa Bárbara do Pará, Santa Izabel do Pará e Castanhal. Lista em `CIDADES` (código) e campo `cidade` de cada local.
+- Cobertura: Belém, Mosqueiro, Ananindeua, Marituba, Benevides (inclui o distrito do Murinin), Santa Bárbara do Pará, Santa Izabel do Pará, Castanhal, Bragança e Salinópolis.
+- Regra do dono (03/12/2026): locais do Google Maps (loc111 em diante) só aparecem no app quando têm `instagram_url`. O `build.py` filtra isso na linha embutida; `locais.json` guarda todos. Lista dos sem perfil: `fonte/instagram-pendentes.txt`. Lista em `CIDADES` (código) e campo `cidade` de cada local.
 - O app pede a localização na primeira abertura (ou a pessoa escolhe a cidade) e filtra eventos e locais. Fica em `ST.cidade`/`ST.geo`, só no aparelho. O evento herda a cidade do local de mesmo nome; sem local cadastrado vale Belém.
 - Os locais embutidos no app vêm de `locais.json` (o build regenera a linha `const LOC=`). Locais de balneário/praia sem coordenadas: dados de matérias, marcados como não verificados.
 

@@ -9,6 +9,8 @@ CRED={'nelinho':'@nelinhobrasil','bruno_sutter':'@brunosutter','dj_clecio':'@dj.
 # base de locais embutida no app: sempre gerada de locais.json (campos usados pelo app)
 KL=['id','nome','descricao','cidade','bairro','endereco','categoria_principal','tipos_de_role','instagram_url','site_url','google_maps_url','telefone','status_de_verificacao','possui_programacao_recorrente','entrada_gratuita','observacoes','data_da_ultima_verificacao','acesso','uso','pl_id','unidade_de','foto']
 _L=json.load(open(os.path.join(W,'locais.json'),encoding='utf8'))['locais']
+# Regra do dono (03/12/2026): locais vindos do Google Maps (loc111 em diante) só aparecem no app quando têm Instagram. Seguem em locais.json.
+_L=[l for l in _L if l.get('instagram_url') or int(l['id'][3:])<111]
 _line='const LOC='+json.dumps([{k:l.get(k) for k in KL} for l in _L],ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';'
 src,_n=re.subn(r'^const LOC=\[[^\n]*?\];(?=\r?$)',lambda m:_line,src,count=1,flags=re.M)
 assert _n==1,'linha const LOC nao encontrada'
