@@ -378,6 +378,13 @@ h3 small{font:600 13px Montserrat;color:var(--hi)}
 .tcard{background:linear-gradient(135deg,#176ff2,#0a3f9e)}
 .tur{background:linear-gradient(135deg,#176ff2,#0b8a9e)}
 .tur .tgo{color:#176ff2}
+.field small.opt{font-weight:500;color:var(--muted,#6f5876);font-size:11px;margin-left:4px}
+.rtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px}.rtabs button{background:#ffffff26;color:#fff;border-radius:14px;padding:9px 4px;font-family:inherit;font-weight:700;font-size:12.5px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:3px}.rtabs button span{font-size:20px}.rtabs button.on{background:#fff;color:#176ff2}
+.rotb{margin:12px 0 4px}.rotint{margin:0 0 12px;font-size:13.5px;color:var(--muted,#6f5876)}.rh{margin:18px 0 2px;font:700 15px/1.25 Montserrat,sans-serif}.rs{margin:0 0 10px;font-size:13px;color:var(--muted,#6f5876)}
+.item.spot{text-decoration:none;color:inherit;align-items:flex-start}.item .rank{flex:none;width:44px;height:44px;border-radius:12px;background:#176ff2;color:#fff;display:grid;place-items:center;font:800 16px/1 Montserrat,sans-serif}.item .rank.rk2{background:#f3e8ff;font-size:22px}.item .stars{display:block;color:#e0a000;font-weight:700;font-size:13.5px;margin:2px 0}.item .stars small{color:var(--muted,#6f5876);font-weight:500;font-size:12px}
+.stopn{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#176ff2;color:#fff;font-size:11px;margin-right:6px;vertical-align:1px}.rbtn{width:100%;margin:10px 0 4px;justify-content:center;gap:6px}.rbtn svg{width:16px;height:16px}
+#turbox>.tgo{margin-top:16px;width:100%;background:#176ff2;color:#fff;border-radius:12px;padding:12px;font-weight:800}
+.nq{background:#f4f7ff;border-radius:18px;padding:14px}.nq h4{margin:4px 0 6px;font:700 17px/1.25 Montserrat,sans-serif}.nqs{font-size:11.5px;font-weight:700;color:#176ff2;text-transform:uppercase;letter-spacing:.05em}.nqo{display:grid;gap:8px;margin-top:8px}.nqb{display:flex;align-items:center;gap:10px;text-align:left;background:#fff;border:1.5px solid #dfe6f5;border-radius:14px;padding:11px 12px;font-weight:600;font-size:14px}.nqb span{font-size:20px}.nqb.on{border-color:#176ff2;background:#e8f0ff}
 .turbtn.on{background:var(--soft);color:var(--hi)}
 .turbtn .sw.on{background:var(--hi)}
 .sw.on{background:var(--hi)}
@@ -986,6 +993,8 @@ async function cloudPull(uid,troca){const C=await fbCloud();if(!C)return false;i
   if(troca){fav.clear();ST.checkins={};ST.rev={};delete ST.gostos}
   ST.profile={...p,uid,via:p.via||"email"};(d.fav||[]).forEach(x=>fav.add(x));ST.checkins=Object.assign({},d.checkins||{},ST.checkins);ST.rev=Object.assign({},d.rev||{},ST.rev);if(d.gostos&&!ST.gostos)ST.gostos=d.gostos;save();return true}
 const GICON='<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+const SEXOS=["Feminino","Masculino","Intersexo","Prefiro não dizer"],ORIENTS=["Heterossexual","Gay","Lésbica","Bissexual","Pansexual","Assexual","Outra","Prefiro não dizer"];
+const privOpts=(L,v)=>`<option value="">Escolha</option>`+L.map(x=>`<option${x===v?" selected":""}>${esc(x)}</option>`).join("");
 const bairroOpts=(cid,bai)=>`<option value="">Escolha seu bairro</option>`+Object.entries(BAIRROS).map(([c,L])=>`<optgroup label="${c}">${L.map(n=>`<option value="${esc(c+"|"+n)}"${c===cid&&n===bai?" selected":""}>${esc(n)}</option>`).join("")}</optgroup>`).join("");
 function contaForm(P){
   if(!P&&authMode==="entrar")return `<h2>Entrar</h2><p class="date">Use o email e a senha da sua conta</p><button type="button" class="btn gsign" data-glogin>${GICON}Entrar com Google</button><div class="ordiv">ou</div><form id="pl"><div class="field"><label for="pl-email">Email</label><input id="pl-email" type="email" required autocomplete="email"></div><div class="field"><label for="pl-senha">Senha</label><input id="pl-senha" type="password" required minlength="6" autocomplete="current-password"></div><div class="acts" style="margin-top:18px"><button class="btn main" style="flex:1">Entrar</button></div></form><button class="authsw" data-authmode="criar">Não tem conta? Criar perfil</button>`;
@@ -994,6 +1003,7 @@ function contaForm(P){
   <form id="pf"><div class="frow"><div class="field"><label for="pf-nome">Nome</label><input id="pf-nome" required maxlength="30" autocomplete="given-name" value="${esc(nome)}"></div><div class="field"><label for="pf-sobre">Sobrenome</label><input id="pf-sobre" required maxlength="40" autocomplete="family-name" value="${esc(sobre)}"></div></div>
   <div class="field"><label for="pf-user">Usuário</label><div class="atin"><b>@</b><input id="pf-user" required minlength="3" maxlength="24" pattern="[a-z0-9._]{3,24}" autocapitalize="none" autocomplete="username" spellcheck="false" value="${esc(v.user||"")}" placeholder="seuusuario"></div><span class="hint">Letras minúsculas, números, ponto e _</span></div>
   <div class="field"><label for="pf-bairro">Bairro</label><select id="pf-bairro" required>${bairroOpts(v.cidade||"Belém",v.bairro||"")}</select></div>
+  <div class="frow"><div class="field"><label for="pf-sexo">Sexo</label><select id="pf-sexo">${privOpts(SEXOS,ST.priv&&ST.priv.sexo)}</select></div><div class="field"><label for="pf-orient">Orientação sexual</label><select id="pf-orient">${privOpts(ORIENTS,ST.priv&&ST.priv.orient)}</select></div></div><span class="hint" style="display:block;margin:2px 0 14px;font-size:12px;line-height:1.4;color:var(--muted,#6f5876)">Opcional. 🔒 Só você vê. Fica salvo neste aparelho e serve pra gente sugerir rolês, como os da cena LGBTQIA+.</span>
   <div class="field"><label for="pf-email">Email</label><input id="pf-email" type="email" required maxlength="80" autocomplete="email" value="${esc(v.email||"")}"${g||P&&P.uid?" readonly":""}></div>
   ${P||g?"":`<div class="field"><label for="pf-senha">Senha</label><input id="pf-senha" type="password" required minlength="6" maxlength="64" autocomplete="new-password"><span class="hint">Mínimo de 6 caracteres</span></div>`}
   <div class="acts" style="margin-top:18px"><button class="btn main">${P?"Salvar":"Criar perfil"}</button>${P?`<button type="button" class="btn" data-canceledit>Cancelar</button>`:""}</div></form>
@@ -1012,6 +1022,7 @@ async function saveConta(){const g=id=>$(id)?$(id).value.trim():"",P=ST.profile,
   const base={nome:(g("pf-nome")+" "+g("pf-sobre")).trim(),nome1:g("pf-nome"),sobrenome:g("pf-sobre"),user,bairro:bai,cidade:cid,email:g("pf-email")};
   let uid=P&&P.uid||GPRE&&GPRE.uid||null,via=P&&P.via||GPRE&&GPRE.via||"email";
   if(!P&&!GPRE){const F=await fbAuth().catch(()=>null);if(F){try{const r=await F.A.createUserWithEmailAndPassword(F.a,base.email,g("pf-senha"));uid=r.user.uid;await F.A.updateProfile(r.user,{displayName:base.nome}).catch(()=>{})}catch(e){aerr(e);return}}}
+  ST.priv={sexo:g("pf-sexo"),orient:g("pf-orient")};nq={i:0,a:{}};
   ST.profile={...base,uid,via};GPRE=null;editing=false;save();syncPerfil();renderPerfil();renderConv();top0();toast(P?"Perfil salvo":"Perfil criado")}
 async function loginEmail(){const F=await fbAuth().catch(()=>null);if(!F){toast("O login ainda não está ativado neste app. Crie o perfil neste aparelho.");return}
   try{const r=await F.A.signInWithEmailAndPassword(F.a,$("pl-email").value.trim(),$("pl-senha").value);const u=r.user,parts=(u.displayName||"").split(/\s+/);
@@ -1088,19 +1099,58 @@ function copy(id){const txt=shareText(byId(id));
   const fail=()=>toast("Copie o link: "+mapsUrl(byId(id)));
   try{navigator.clipboard.writeText(txt).then(()=>toast("Link copiado. É só colar onde quiser."),fail)}catch(e){fail()}}
 
-const RG={
- prove:[["Açaí com peixe frito","O açaí aqui é salgado, puro, com farinha e peixe. Ver-o-Peso, de manhã."],["Tacacá","Cuia quente de tucupi, goma, jambu e camarão. Fim de tarde, nas barracas de rua."],["Maniçoba","A “feijoada paraense”: folha de mandioca cozida por 7 dias com carnes."],["Pato no tucupi","Prato do Círio, com tucupi e jambu que treme a boca."],["Caranguejo","Toc-toc com martelinho, nos bares e no Ver-o-Peso."],["Sorvete de fruta","Cupuaçu, bacuri, taperebá, açaí. Sorveterias e Estação das Docas."],["Filhote e pirarucu","Peixes de rio, fritos ou na caldeirada."],["Cachaça de jambu","Dá aquela dormência. Prove com calma."]],
- ouca:[["Carimbó","Dança de roda com saia rodada e curimbó. Procure rodas e o Apoena."],["Brega e tecnobrega","A trilha da noite paraense, com festas de aparelhagem."],["Guitarrada e lambada","Guitarra caribenha-amazônica. Lambateria, quintas no Apoena."]],
- leve:["Brinquedos de miriti (Abaetetuba)","Cerâmica marajoara de Icoaraci","Cheiro-do-Pará e banhos de ervas do Ver-o-Peso","Chocolate de cacau amazônico","Farinha d’água de Bragança e castanha-do-pará"],
- dicas:["Chove quase todo fim de tarde: deixe o rolê ao ar livre pra manhã e leve guarda-chuva.","Calor e sol forte o ano todo: água, protetor e roupa leve.","Vá ao Ver-o-Peso cedo (6h–10h) e cuide do celular em lugares cheios.","À noite, prefira app de corrida pra voltar.","Em outubro tem o Círio de Nazaré, a maior festa da cidade.","Você vai ouvir “égua!” o tempo todo: serve pra tudo."]};
+/* Roteiros do modo viagem. Notas do Google Maps consultadas em 03/12/2026. */
+const GASTRO=[
+ {n:"Amazônia na Cuia",r:"4,9",c:"6.462",end:"Av. Duque de Caxias, 1444",d:"Comidas típicas paraenses. Também na R. Domingos Marreiros, 851 (4,8 · 12.554 avaliações) e no Porto Futuro (4,9 · 2.373)."},
+ {n:"Ver-o-Açaí",r:"4,9",c:"1.304",end:"Av. Rômulo Maiorana, 1677",d:"Culinária paraense. Também no Umarizal, Tv. Dom Pedro I, 599 (4,8 · 3.484 avaliações)."},
+ {n:"Empório Amazônico",r:"4,7",c:"1.874",end:"Tv. Alferes Costa, 2695",d:"Comida regional, bebidas e artesanato."},
+ {n:"Tacacá do Renato",r:"4,6",c:"3.948",end:"Tv. Pirajá, s/n",d:"Tacacá no fim de tarde: abre a partir das 16h."}];
+const HIST=[
+ {t:"Parte 1 · Cidade Velha e Ver-o-Peso",s:"Manhã, a pé. Onde Belém nasceu, em 1616.",ids:[3,4,5,16,17,18,33,28,1]},
+ {t:"Parte 2 · Campina e Nazaré",s:"Tarde. Os casarões e teatros do ciclo da borracha.",ids:[24,7,8,27,22,9]}];
+const NOITE_LGBT=[
+ {n:"Move Club Belém",tipo:"Casa noturna",end:"Tv. Alm. Wandenkolk, 362",d:"Festas temáticas de sexta e sábado, a partir das 22h.",re:/move club/i},
+ {n:"Rebuw Club",tipo:"Bar e festas",end:"R. Bernal do Couto, 571",d:"Bar com DJ e festas temáticas, abre no fim da tarde.",re:/rebuw/i},
+ {n:"Refúgio dos Anjos",tipo:"Bar",end:"R. Barão de Igarapé Miri, 659",d:"Bar tradicional da cena, aberto desde 1996. Funciona nos fins de semana.",re:/ref[uú]gio dos anjos/i}];
+const NQ=[
+ {k:"vibe",q:"Que noite combina contigo hoje?",o:[["danca","💃","Dançar até o sol raiar"],["papo","🍻","Mesa de bar e conversa boa"],["som","🎸","Ver música ao vivo"],["cult","🎭","Algo cultural e diferente"]]},
+ {k:"som",q:"Qual som te pega?",o:[["brega","🔊","Brega, tecnobrega e aparelhagem"],["samba","🥁","Samba e pagode"],["pop","🪩","Pop, funk e eletrônico"],["rock","🎸","Rock e alternativo"],["regional","🌀","Carimbó e regional"],["tanto","🤙","Tanto faz, curto de tudo"]]},
+ {k:"cena",q:"Bora conhecer a cena LGBTQIA+ de Belém? 🏳️‍🌈",s:"As festas LGBT+ daqui estão entre as mais animadas da cidade.",o:[["sim","🏳️‍🌈","Bora, é a minha cena!"],["tanto","😎","Curto qualquer rolê, de boa"],["nao","🙂","Hoje prefiro outra vibe"]]}];
+const NSOM={brega:/brega|aparelhagem|tecnobrega|melody|saudade/,samba:/samba|pagode|chorinho/,pop:/\bpop\b|funk|eletr|\bdj\b|house|techno|britney|baile/,rock:/rock|indie|alternativ|metal|punk|ozzy/,regional:/carimb|regional|guitarrada|lambad|boi bumb|sirir/};
+const NLOC={brega:["Brega"],samba:["Samba","Pagode","Roda de samba","Samba ao vivo","Chorinho"],pop:[],rock:["Música ao vivo"],regional:["Dança","Festa cultural"]};
+const LGBTO=["Gay","Lésbica","Bissexual","Pansexual","Assexual"];
+let rot="gastro",nq={i:0,a:{}};
+const mapsQ=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q+", Belém - PA");
+const plById=id=>PL.find(p=>p.id===id);
+const walkUrl=L=>{const P=L.map(plById).filter(p=>p&&p.lat!=null).map(p=>p.lat+","+p.lng);return P.length<2?"":`https://www.google.com/maps/dir/?api=1&origin=${P[0]}&destination=${P[P.length-1]}${P.length>2?"&waypoints="+encodeURIComponent(P.slice(1,-1).join("|")):""}&travelmode=walking`};
+const plStop=(p,n)=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong><span class="stopn">${n}</span>${esc(p.n)}</strong><span class="sub">${esc(p.b)} · ${esc(p.preco)}</span><span class="when">${esc(p.h)}</span></span></button>`;
+const spot=(x,i)=>`<a class="item spot" href="${mapsQ(x.n+", "+x.end)}" target="_blank" rel="noopener">${i!=null?`<span class="rank">${i+1}º</span>`:`<span class="rank rk2">🏳️‍🌈</span>`}<span class="txt"><strong>${esc(x.n)}</strong>${x.r?`<span class="stars">★ ${x.r} <small>no Google · ${x.c} avaliações</small></span>`:`<span class="sub">${esc(x.tipo)}</span>`}<span class="sub">${esc(x.end)}</span><span class="when">${esc(x.d)}</span><span class="badges"><span>Abrir no Google Maps</span></span></span></a>`;
+function rotGastro(){return `<p class="rotint">Os 4 restaurantes de comida paraense mais bem avaliados no Google: nota alta e mais de mil avaliações. Uma unidade de cada.</p><div class="list">${GASTRO.map(spot).join("")}</div><p class="note">Notas consultadas no Google Maps em 03/12/2026. Confira horário e preço antes de ir.</p>`}
+function rotHist(){return `<p class="rotint">Uma rota pelos casarões, igrejas, fortes e palacetes que contam a história de Belém. Dá pra fazer a pé num dia.</p>${HIST.map(h=>{const u=walkUrl(h.ids);return `<h4 class="rh">${esc(h.t)}</h4><p class="rs">${esc(h.s)}</p><div class="list">${h.ids.map(plById).filter(Boolean).map((p,i)=>plStop(p,i+1)).join("")}</div>${u?`<a class="btn rbtn" href="${u}" target="_blank" rel="noopener">${IC.pin}Ver a rota a pé no Google Maps</a>`:""}`}).join("")}<p class="note">Horários de museus e igrejas mudam: toque em cada parada pra ver os detalhes.</p>`}
+function nqAuto(){const o=ST.priv&&ST.priv.orient;if(o&&LGBTO.includes(o)&&!nq.a.cena){nq.a.cena="sim";nq.auto=1}}
+function rotNoite(){nqAuto();const Q=NQ.filter(q=>!(q.k==="cena"&&nq.auto));
+  if(nq.i<Q.length){const q=Q[nq.i];return `<p class="rotint">Responde rapidinho que a gente monta tua noite paraense.</p><div class="nq"><span class="nqs">Pergunta ${nq.i+1} de ${Q.length}</span><h4>${esc(q.q)}</h4>${q.s?`<p class="rs">${esc(q.s)}</p>`:""}<div class="nqo">${q.o.map(([v,ic,l])=>`<button class="nqb${nq.a[q.k]===v?" on":""}" data-nq="${q.k}|${v}"><span>${ic}</span>${esc(l)}</button>`).join("")}</div>${nq.i?`<button class="redo" data-nqback>Voltar</button>`:""}</div>`}
+  const A=nq.a,som=A.som,L=A.cena==="sim"||A.cena==="tanto",tx=e=>nrm([e.t,e.g,e.d,e.lugar].join(" "));
+  const isL=e=>NOITE_LGBT.some(x=>x.re.test(e.lugar||""))||/lgbt|drag|pride|queer/.test(tx(e));
+  let E=EV.filter(e=>e.off>=0&&e.off<=7&&e.tur==="Noite"&&(A.cena!=="nao"||!isL(e)));
+  const sc=e=>(som&&som!=="tanto"&&NSOM[som].test(tx(e))?3:0)+(A.cena==="sim"&&isL(e)?4:0)+(A.vibe==="danca"&&/festa|party|baile|balada|\bdj\b|aparelhagem/.test(tx(e))?2:0)+(A.vibe==="som"&&e.cat==="musica"?2:0)+(A.vibe==="cult"&&["cultura","festival"].includes(e.cat)?2:0)+(A.vibe==="papo"&&/samba|pagode|roda|bar|boteco/.test(tx(e))?2:0);
+  E=E.map(e=>({e,s:sc(e)})).filter(x=>x.s>0||som==="tanto"||!som).sort((a,c)=>c.s-a.s||a.e.off-c.e.off).slice(0,6).map(x=>x.e);
+  const tipos=som&&NLOC[som]?NLOC[som]:[],LL=LOC.filter(l=>LSHOW(l)&&l.uso!=="aluguel"&&(tipos.some(t=>l.tipos_de_role.includes(t))||(A.vibe==="papo"&&l.tipos_de_role.includes("Encontros sociais"))||(A.vibe==="som"&&l.tipos_de_role.includes("Música ao vivo")))).sort((x,y)=>(tipos.some(t=>y.tipos_de_role.includes(t))?1:0)-(tipos.some(t=>x.tipos_de_role.includes(t))?1:0)).slice(0,6);
+  const P=PL.filter(p=>p.tags.includes("noite")&&(A.vibe==="cult"||A.vibe==="papo"||!E.length));
+  const lab=k=>{const q=NQ.find(x=>x.k===k),o=q&&q.o.find(o=>o[0]===A[k]);return o?o[1]+" "+o[2]:""};
+  return `<div class="ans">${["vibe","som","cena"].map(lab).filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}</div><button class="redo" data-nqredo>Refazer perguntas</button>
+  ${A.cena==="sim"?`<h4 class="rh">🏳️‍🌈 Cena LGBTQIA+ de Belém</h4><p class="rs">Casas da cena, no Google Maps. Confira a programação no perfil de cada uma antes de ir.</p><div class="list">${NOITE_LGBT.map(x=>spot(x)).join("")}</div>`:""}
+  <h4 class="rh">Rolês da noite nos próximos dias</h4>${E.length?`<div class="list">${E.map(item).join("")}</div>`:`<div class="empty"><b>Nenhum rolê da noite com essa cara na agenda</b>Tente outro som ou veja os lugares abaixo.</div>`}
+  ${A.cena==="tanto"?`<h4 class="rh">🏳️‍🌈 Também vale conhecer</h4><div class="list">${NOITE_LGBT.map(x=>spot(x)).join("")}</div>`:""}
+  ${LL.length?`<h4 class="rh">Bares e casas com essa vibe</h4><div class="list">${LL.map(lItem).join("")}</div>`:""}
+  ${P.length?`<h4 class="rh">Clássicos da noite paraense</h4><div class="list">${P.map(p=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong>${esc(p.n)}</strong><span class="sub">${esc(p.b)}</span><span class="when">${esc(p.h)}</span></span></button>`).join("")}</div>`:""}
+  <p class="note">À noite, volte de app de corrida. Horários e festas mudam: confira no perfil oficial.</p>`}
 function renderTur(){
   const on=isTur(),b=$("turbtn");b.classList.toggle("on",on);b.setAttribute("aria-checked",on);$("tml").textContent=on?"Estou em viagem":"Sou local";$("tswl").textContent=on?"Ativar modo local":"Ativar modo viagem";b.setAttribute("aria-label",on?"Estou em viagem (modo viagem ligado)":"Sou local (modo viagem desligado)");b.title=on?"Estou em viagem":"Sou local";$("phone").classList.toggle("travel",on);
-  $("turbox").innerHTML=on?`<div class="tur"><b class="tt">Primeira vez em Belém?</b><p>Modo viagem ligado: rolês bem paraenses aparecem primeiro, e lugares culturais e turísticos ficam com borda azul.</p>
-  <h5>Prove</h5><div class="rgrid">${RG.prove.map(([n,d])=>`<div class="rc"><strong>${n}</strong>${d}</div>`).join("")}</div>
-  <h5>Ouça</h5><div class="rgrid">${RG.ouca.map(([n,d])=>`<div class="rc"><strong>${n}</strong>${d}</div>`).join("")}</div>
-  <h5>Leve de lembrança</h5><ul>${RG.leve.map(x=>`<li>${x}</li>`).join("")}</ul>
-  <h5>Dicas de quem é daqui</h5><ul>${RG.dicas.map(x=>`<li>${x}</li>`).join("")}</ul>
-  <button class="tgo" data-turtour>Montar meu roteiro turístico</button></div>`:"";
+  const R=[["gastro","🍲","Gastronômico"],["hist","🏛️","Histórico"],["noite","🌙","Noite paraense"]];
+  $("turbox").innerHTML=on?`<div class="tur"><b class="tt">Primeira vez em Belém?</b><p>Escolha um roteiro e a gente te leva pro melhor da cidade.</p><div class="rtabs" role="tablist">${R.map(([k,i,l])=>`<button role="tab" aria-selected="${rot===k}" class="${rot===k?"on":""}" data-rot="${k}"><span>${i}</span>${l}</button>`).join("")}</div></div>
+  <div class="rotb">${rot==="gastro"?rotGastro():rot==="hist"?rotHist():rotNoite()}</div>
+  <button class="tgo" data-turtour>Montar meu roteiro turístico</button>`:"";
 }
 
 /* ---------- Pesquisa de gostos, persona e rolê de hoje ---------- */
@@ -1241,7 +1291,7 @@ function renderExplorar(){
   $("xdots").innerHTML=cards.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
   renderHoje();
 }
-const KEYS=["invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour"];
+const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour"];
 $("phone").addEventListener("click",ev=>{
   const t=ev.target.closest(KEYS.map(k=>`[data-${k}]`).join(","))||(ev.target.id==="sheet"?ev.target:null);
   if(!t)return;
@@ -1267,6 +1317,10 @@ $("phone").addEventListener("click",ev=>{
   if(D.hq!==undefined){const [k,v]=D.hq.split("|");const H=hojeState();if(k==="quer"){ST.hoje=v==="via"?{day:todayKey(),quer:v,com:null,gasto:null,quando:null}:{day:todayKey(),quer:v}}else H[k]=v||null;save();return renderHoje()}
   if(has("hredo")){ST.hoje={day:todayKey()};save();return renderHoje()}
   if(has("turista")){ST.turista=!ST.turista;save();renderHome();return toast(ST.turista?"Modo viagem ligado. Bem-vindo a Belém!":"Modo local ligado. Rolês do dia a dia de quem é daqui.")}
+  if(D.rot){rot=D.rot;return renderTur()}
+  if(D.nq){const[k,v]=D.nq.split("|");nq.a[k]=v;nq.i++;return renderTur()}
+  if(has("nqback")){nq.i=Math.max(0,nq.i-1);return renderTur()}
+  if(has("nqredo")){nq={i:0,a:{}};return renderTur()}
   if(has("turtour")){go("buscar");tour=newTour(true);tour.int=new Set(["turismo","comida"]);renderSearch();return top()}
   if(D.pl)return openPl(+D.pl);
   if(D.loc)return openLoc(D.loc);

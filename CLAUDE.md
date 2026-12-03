@@ -27,6 +27,8 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
   - Busca: `parseQ` e `nearEv` (se não tiver hoje, mostra os próximos dias); `byDay` agrupa por Hoje/Amanhã/...
   - Explorar: faixas de preço em `TIERS` ($ verde até 💎 Exclusivo).
   - Convites: `renderChat`. Só convite com 👍/👎 e lembrete (.ics / Google Agenda). Os contatos são simulados.
+- **Modo viagem:** `renderTur` tem 3 roteiros (`GASTRO`, `HIST`, quiz `NQ` da noite com `NOITE_LGBT`). Notas do Google conferidas em 03/12/2026; atualize as notas quando mexer.
+- **Sexo e orientação:** opcionais, ficam em `ST.priv` só no aparelho (não vão pro Firestore nem pro perfil público). Orientação LGBT pula a pergunta da cena no quiz da noite.
 - **Login Google:** `FB_CONFIG=null`. Para ativar, o dono cria um projeto no Firebase e cola o firebaseConfig ali. A senha nunca é salva.
 
 ## Regras do dono
