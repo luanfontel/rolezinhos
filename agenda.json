@@ -1052,6 +1052,23 @@
    "vibe": "b"
   },
   {
+   "id": "artefazenda-yoga-20261206",
+   "bairro": "",
+   "cat": "manha",
+   "d": "Yoga seguido de café da manhã natural e day use na Arte Fazenda Renascer, com lago, bica e igarapé. Reservas e informações pelo Instagram do local.",
+   "data": "2026-12-06",
+   "fechado": true,
+   "fonte": "https://www.instagram.com/p/DgX7AdeIfL2/",
+   "fonteNome": "@artefazendarenascer",
+   "g": "Yoga",
+   "hora": "8h",
+   "lugar": "Arte Fazenda Renascer",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Yoga na Fazenda",
+   "vibe": "c"
+  },
+  {
    "id": "bilao-tardezinha-20261206",
    "bairro": "Telégrafo",
    "cat": "musica",
@@ -1585,6 +1602,23 @@
    "preco": "R$ 120 (buffet)",
    "sit": "s",
    "t": "Washoku Matsuri: festival de gastronomia japonesa",
+   "vibe": "c"
+  },
+  {
+   "id": "artefazenda-reveillon-20261231",
+   "bairro": "",
+   "cat": "festival",
+   "d": "Réveillon intimista de 31 de dezembro a 2 de janeiro, com hospedagem, ceia especial e café da manhã. Reservas pelo direct do Instagram.",
+   "data": "2026-12-31",
+   "fechado": true,
+   "fonte": "https://www.instagram.com/p/DgNXswaRjBq/",
+   "fonteNome": "@artefazendarenascer",
+   "g": "Réveillon",
+   "hora": "Confira",
+   "lugar": "Arte Fazenda Renascer",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Virada na Arte Fazenda Renascer",
    "vibe": "c"
   },
   {
