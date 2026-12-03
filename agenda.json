@@ -752,6 +752,39 @@
    "img": "ev/jack_garage.jpg"
   },
   {
+   "id": "feira-amazonia-natal-20261205",
+   "bairro": "Jurunas",
+   "cat": "festival",
+   "d": "Edição de Natal da Feira Amazônia, das 10h às 18h, com mais de 50 expositores de economia criativa (moda circular, artesanato, perfumaria), show de carimbó, espaço kids, flash tattoo, massagem, sorteio de vale-presente e gastronomia variada. Ambiente climatizado, ao lado da Praça Amazonas.",
+   "data": "2026-12-05",
+   "fonte": "https://www.portalcitynews.com.br/noticias/belempa--feira-amazonia-anuncia-edicao-de-natal-no-polo-joalheiro",
+   "fonteNome": "Portal City News (Amazônia Brechó)",
+   "g": "Feira",
+   "hora": "10h",
+   "lugar": "Polo Joalheiro (Espaço São José Liberto)",
+   "preco": "Entrada gratuita",
+   "sit": "a",
+   "t": "Feira Amazônia: edição de Natal",
+   "vibe": "c"
+  },
+  {
+   "id": "feira-artesanato-ananindeua-20261205",
+   "bairro": "Cidade Nova",
+   "cat": "festival",
+   "cidade": "Ananindeua",
+   "d": "Feira do Artesanato de Ananindeua, com artesãos locais, às sextas e sábados das 16h às 21h e aos domingos das 8h às 12h (horário informado pela prefeitura em janeiro de 2026; confira antes de ir).",
+   "data": "2026-12-05",
+   "fonte": "https://www.ananindeua.pa.gov.br/sedec/noticia/9312/feira-do-artesanato-inicia-2026-com-incentivo-ao-empreendedorismo-em-ananindeua",
+   "fonteNome": "Prefeitura de Ananindeua",
+   "g": "Feira",
+   "hora": "16h",
+   "lugar": "Feira do Artesanato de Ananindeua",
+   "preco": "Confira",
+   "sit": "a",
+   "t": "Feira do Artesanato de Ananindeua",
+   "vibe": "c"
+  },
+  {
    "id": "festival-kids-20261205",
    "bairro": "Nazaré",
    "cat": "cultura",
@@ -1158,6 +1191,23 @@
    "t": "Cosplay Con (2ª edição)",
    "vibe": "b",
    "img": "ev/ig_De9FkXLvQRc.jpg"
+  },
+  {
+   "id": "feira-artesanato-ananindeua-20261206",
+   "bairro": "Cidade Nova",
+   "cat": "festival",
+   "cidade": "Ananindeua",
+   "d": "Feira do Artesanato de Ananindeua, com artesãos locais, às sextas e sábados das 16h às 21h e aos domingos das 8h às 12h (horário informado pela prefeitura em janeiro de 2026; confira antes de ir).",
+   "data": "2026-12-06",
+   "fonte": "https://www.ananindeua.pa.gov.br/sedec/noticia/9312/feira-do-artesanato-inicia-2026-com-incentivo-ao-empreendedorismo-em-ananindeua",
+   "fonteNome": "Prefeitura de Ananindeua",
+   "g": "Feira",
+   "hora": "8h",
+   "lugar": "Feira do Artesanato de Ananindeua",
+   "preco": "Confira",
+   "sit": "a",
+   "t": "Feira do Artesanato de Ananindeua",
+   "vibe": "c"
   },
   {
    "id": "feira-nipo-natal-20261206",
