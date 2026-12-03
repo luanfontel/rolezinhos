@@ -3,7 +3,7 @@ import json,re,os,sys,shutil
 HERE=os.path.dirname(os.path.abspath(__file__)); W=HERE; OUT=os.path.dirname(HERE)
 src=open(os.path.join(W,'roles-em-belem.html'),encoding='utf8').read()
 ev=json.load(open(os.path.join(W,'eventos.json'),encoding='utf8'))
-LOCAL={'oficina-para-na-cuia':'oficina_o','geekzada':'geek_o','feira-viva':'feira_o','cine-libero':'cine_o','balacool-6anos':'bal6','balacool-rodizio':'logo_balacool','studiopub-rodizio':'logo_studiopub','studiopub-nelinho':'nelinho','bruno-sutter-ozzy':'bruno_sutter','blackdog-sabado':'dj_clecio','blackdog-faladidico':'faladidico','blackdog-redhot':'felipe_proenca','hitlegends':'hit','washoku':'washoku'}
+LOCAL={'oficina-para-na-cuia':'oficina_o','geekzada':'geek_o','feira-viva':'feira_o','cine-libero':'cine_o','balacool-6anos':'bal6','balacool-rodizio':'logo_balacool','studiopub-rodizio':'logo_studiopub','studiopub-nelinho':'nelinho','bruno-sutter-ozzy':'bruno_sutter','blackdog-sabado':'dj_clecio','blackdog-faladidico':'faladidico','blackdog-reggaetown':'reggaetown','blackdog-redhot':'felipe_proenca','hitlegends':'hit','washoku':'washoku'}
 miss=[]
 for e in ev:
     f=None
