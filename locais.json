@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-03",
- "total": 465,
+ "total": 467,
  "locais": [
   {
    "id": "loc01",
@@ -21556,6 +21556,90 @@
    "possui_programacao_recorrente": null,
    "entrada_gratuita": null,
    "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc466",
+   "nome": "Conveniência Toda Hora 24h",
+   "descricao": "Conveniência 24h na Arterial 18, em Ananindeua, listada em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/conveniencia24harterial18/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc467",
+   "nome": "McDonald's Shopping Metrópole",
+   "descricao": "Lanchonete no Shopping Metrópole, em Ananindeua.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/mcdonalds_br/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "O perfil informado é o da rede (@mcdonalds_br), não da unidade. Sem endereço e sem coordenadas no cadastro.",
    "data_da_ultima_verificacao": "2026-12-03",
    "acesso": "privado",
    "uso": "visita",
