@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-02",
- "total": 34,
+ "total": 57,
  "locais": [
   {
    "id": "loc01",
@@ -734,7 +734,7 @@
     "Música ao vivo",
     "Festival"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/espaconautico/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marine+Club+Belem",
    "telefone": null,
@@ -754,6 +754,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto): perfil 'Espaço Náutico Marine Club', ~68 mil seguidores"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -768,9 +772,7 @@
    "unidade_de": null,
    "relacionados": [],
    "foto": null,
-   "pendencias": [
-    "instagram"
-   ],
+   "pendencias": [],
    "correcoes": [
     "@marineclubbelem não existe; @marine.club tem 13 seguidores e não foi possível confirmar que é o mesmo local"
    ]
@@ -1953,6 +1955,1118 @@
    "correcoes": [
     "Instagram encontrado: @garden821 (bio com endereço e telefone)"
    ]
+  },
+  {
+   "id": "loc35",
+   "nome": "Boteco do Bilão",
+   "descricao": "Boteco tradicional, conhecido pelas rodas de samba e pela presença de artistas locais.",
+   "cidade": "Belém",
+   "bairro": "Telégrafo",
+   "endereco": "Tv. Coronel Luís Bentes, 132",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode",
+    "Roda de samba"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boteco+do+Bil%C3%A3o+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Estilo: samba de raiz, pagode e rodas de samba. Programação em tocaonde.com.br (agenda de samba de Belém).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc36",
+   "nome": "NaBêra Gastronomia e Cultura",
+   "descricao": "Complexo gastronômico e cultural com deck sobre o rio, festas e apresentações musicais.",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": "Rua São Boaventura, 268",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode",
+    "Brega",
+    "Música ao vivo"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=NaB%C3%AAra+Gastronomia+e+Cultura+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc37",
+   "nome": "Canto do Zé",
+   "descricao": "Boteco com rodas de samba na calçada e ambiente descontraído.",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": "Tv. Breves, 139",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Roda de samba"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Canto+do+Z%C3%A9+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "operation_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Na lista do usuário (Google Maps) consta como FECHADO PERMANENTEMENTE. Confirmar antes de divulgar.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "situação de funcionamento",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc38",
+   "nome": "Samba Batuque da Feira do Açaí",
+   "descricao": "Projeto cultural de roda de samba ao ar livre, com músicos convidados.",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": "Rua Ladeira do Castelo, 3",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Roda de samba"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Samba+Batuque+da+Feira+do+A%C3%A7a%C3%AD+Belem",
+   "telefone": "(91) 98124-1363",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Telefone divulgado na lista do usuário. Estilo: samba de raiz e MPB.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc39",
+   "nome": "Bar da Katedral",
+   "descricao": "Bar com estrutura para festas, música ao vivo e programação de fim de semana.",
+   "cidade": "Belém",
+   "bairro": "Reduto",
+   "endereco": "Rua 28 de Setembro, 1067",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Pagode",
+    "Samba",
+    "Música ao vivo"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bar+da+Katedral+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc40",
+   "nome": "Casa do Gilson",
+   "descricao": "Espaço tradicional da música brasileira em Belém, com apresentações ao vivo.",
+   "cidade": "Belém",
+   "bairro": "Condor",
+   "endereco": "Tv. Padre Eutíquio, 3172",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Chorinho",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/casadogilson/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Casa+do+Gilson+Belem",
+   "telefone": "(91) 3272-7306",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Instagram @casadogilson informado na lista do usuário (não aberto pelo app).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "verificar perfil no Instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc41",
+   "nome": "Galpão 500",
+   "descricao": "Casa de música ao vivo, festas e apresentações para quem gosta de dançar.",
+   "cidade": "Belém",
+   "bairro": "Campina",
+   "endereco": "Rua Gaspar Viana, 500",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Pagode",
+    "Samba",
+    "Brega",
+    "Sertanejo"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Galp%C3%A3o+500+Belem",
+   "telefone": "(91) 98352-7016",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc42",
+   "nome": "Quintal da Rizzo",
+   "descricao": "Restaurante com programação musical, especialmente aos finais de semana, incluindo apresentações de Mariza Black.",
+   "cidade": "Belém",
+   "bairro": "Batista Campos",
+   "endereco": "Rua dos Mundurucus, 1595",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/quintaldarizzo/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Quintal+da+Rizzo+Belem",
+   "telefone": "(91) 98517-8189",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Instagram @quintaldarizzo informado na lista do usuário (não aberto pelo app).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "verificar perfil no Instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc43",
+   "nome": "Casa Apoena",
+   "descricao": "Espaço cultural e gastronômico com eventos musicais e rodas de samba.",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": "Rua São Boaventura, 171",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Música brasileira",
+    "Festa cultural"
+   ],
+   "instagram_url": "https://www.instagram.com/_casaapoena/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Casa+Apoena+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Perfis indicados no Linktree da Casa Apoena (https://linktr.ee/casaapoena)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "A lista do usuário indica dois perfis no Linktree: @casaapoena e @_casaapoena. Aqui foi usado @_casaapoena, o mesmo já citado na base para o Espaço Cultural Apoena (loc27). Linktree: https://linktr.ee/casaapoena",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": "loc27",
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "conferir qual perfil é o oficial"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc44",
+   "nome": "Biruta Kabana",
+   "descricao": "Bar e restaurante à beira-rio, com programação de shows e eventos (reggae, pagode, samba e festas variadas).",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": "Rua Siqueira Mendes, 130",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Reggae",
+    "Pagode",
+    "Samba",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/acaibiruta/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biruta+Kabana+Belem",
+   "telefone": "(91) 98156-0506",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto): perfil 'Biruta Kabana', ~222 mil seguidores"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Também aparece como Casa de Shows Biruta e Açaí Biruta. Evento 'Reggae Internacional' (05/12) usa este local.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "conferir endereço"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc45",
+   "nome": "Seu Saint Boteco & Mercearia",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seu+Saint+Boteco+%26+Mercearia+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc46",
+   "nome": "Kiosk Belém",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kiosk+Bel%C3%A9m+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc47",
+   "nome": "Momentum Bar e Restô",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Momentum+Bar+e+Rest%C3%B4+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc48",
+   "nome": "Marambar",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marambar+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc49",
+   "nome": "Coreto Gastrobar",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Coreto+Gastrobar+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc50",
+   "nome": "Baiúca no Mercado",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bai%C3%BAca+no+Mercado+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc51",
+   "nome": "Stadium Boliche",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Stadium+Boliche+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc52",
+   "nome": "Bar do Parque",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": "https://www.instagram.com/bardoparque1904/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bar+do+Parque+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Instagram @bardoparque1904 informado na lista do usuário (não aberto pelo app).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "verificar perfil no Instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc53",
+   "nome": "Raiz Boteco e Gastronomia",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Raiz+Boteco+e+Gastronomia+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": null,
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc54",
+   "nome": "Sr. Biruta",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Samba",
+    "Pagode"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sr.+Biruta+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Na lista do usuário, separado do Biruta Kabana. Confirmar se é o mesmo grupo.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc55",
+   "nome": "Jack Garage",
+   "descricao": "Hamburgueria (perfil: 'O rolê começa no Jack').",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia",
+    "Jogos de tabuleiro"
+   ],
+   "instagram_url": "https://www.instagram.com/jack.garage/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jack+Garage+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto): perfil 'Jack Garage', ~46 mil seguidores"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sedia o evento 'Égua do Board Game' (05/12).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc56",
+   "nome": "Teatro do Sesi",
+   "descricao": null,
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Teatro",
+    "Espetáculos"
+   ],
+   "instagram_url": null,
+   "site_url": "https://www.sesipa.org.br/post/teatro-do-sesi",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Teatro+do+Sesi+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "página do local",
+     "origem": "https://www.sesipa.org.br/post/teatro-do-sesi (informada pelo usuário)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sedia o espetáculo 'This Is Michael' (04/12). Página: https://www.sesipa.org.br/post/teatro-do-sesi",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro",
+    "instagram"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc57",
+   "nome": "Café com Arte",
+   "descricao": "Bar com música e arte.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Música ao vivo",
+    "Festas"
+   ],
+   "instagram_url": "https://www.instagram.com/cafecomarte/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+com+Arte+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/estilo",
+     "origem": "Lista do usuário (pesquisa de samba e pagode, dez/2026). Perfil e endereço não verificados pelo app."
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto): perfil 'Café com Arte', ~57 mil seguidores"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sedia a 'Superfesta do Jão' (05/12).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro"
+   ],
+   "correcoes": []
   }
  ]
 }

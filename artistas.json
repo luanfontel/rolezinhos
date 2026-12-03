@@ -1,0 +1,182 @@
+{
+ "atualizadoEm": "2026-12-02",
+ "total": 16,
+ "artistas": [
+  {
+   "id": "art01",
+   "nome": "Bilão",
+   "estilo": "Samba e pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art02",
+   "nome": "Marquinho C9",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art03",
+   "nome": "Rafaela Travassos",
+   "estilo": "Samba e pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art04",
+   "nome": "Vaguinho DB",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art05",
+   "nome": "Mariza Black",
+   "estilo": "Samba",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": "@marizablack",
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": "Arroba não confirmado: só publicar depois de verificar o perfil."
+  },
+  {
+   "id": "art06",
+   "nome": "Pagode do Mirim",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art07",
+   "nome": "Grupo Pagoville",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art08",
+   "nome": "Tamo Junto",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art09",
+   "nome": "I Love Pagode",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art10",
+   "nome": "Banda Mizerê",
+   "estilo": "Pagode e música popular",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art11",
+   "nome": "Samba Black's",
+   "estilo": "Samba e pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art12",
+   "nome": "Betto & Naldo",
+   "estilo": "Samba e pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art13",
+   "nome": "Samba do Sacramento",
+   "estilo": "Samba",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art14",
+   "nome": "Fé no Batuque",
+   "estilo": "Roda de samba",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art15",
+   "nome": "Pagodêô",
+   "estilo": "Pagode",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  },
+  {
+   "id": "art16",
+   "nome": "Samba da Black",
+   "estilo": "Samba",
+   "cidade": "Belém",
+   "instagram_url": null,
+   "instagram_sugerido": null,
+   "instagram_status": "nao_confirmado",
+   "fonte": "Lista do usuário (pesquisa de samba e pagode, dez/2026): agendas em tocaonde.com.br/genres/samba/belem e /pagode/belem",
+   "observacoes": null
+  }
+ ]
+}
