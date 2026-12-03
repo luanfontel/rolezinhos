@@ -864,7 +864,7 @@ const CCEN={"Belém":[-1.4558,-48.4902],"Mosqueiro":[-1.156,-48.478],"Ananindeua
 const cidadeOK=c=>!ST.cidade||c===ST.cidade;
 const cityLoc=l=>cidadeOK(l.cidade||"Belém");
 let EVALL=EV;const _cc={};
-const evCidade=e=>{const k=e.lugar||"";if(k in _cc)return _cc[k];const n=nrm(k),l=n&&LOC.find(x=>{const p=nrm(x.nome.split(" — ")[0]);return p&&(p.includes(n)||n.includes(p))});return _cc[k]=l?(l.cidade||"Belém"):"Belém"};
+const evCidade=e=>{if(e.cidade)return e.cidade;const k=e.lugar||"";if(k in _cc)return _cc[k];const n=nrm(k),l=n&&LOC.find(x=>{const p=nrm(x.nome.split(" — ")[0]);return p&&(p.includes(n)||n.includes(p))});return _cc[k]=l?(l.cidade||"Belém"):"Belém"};
 const setEV=L=>{EVALL=L;EV=L.filter(e=>cidadeOK(evCidade(e)))};
 // Eventos de outras cidades, do mais perto ao mais longe da cidade escolhida (distância entre centros das cidades)
 const _cen=c=>{const x=CCEN[c]||CCEN["Belém"];return{lat:x[0],lng:x[1]}};
@@ -1456,7 +1456,7 @@ function toEv(doc){
   const hh=parseInt(str(d.hora),10),tur=["Manhã","Tarde","Noite"].includes(d.tur)?d.tur:isNaN(hh)?"Noite":hh<12?"Manhã":hh<18?"Tarde":"Noite";
   const geo=typeof d.lat==="number"&&typeof d.lng==="number"?{lat:d.lat,lng:d.lng}:null;
   return {id,off,t:str(d.t),cat:CATS[d.cat]?d.cat:"musica",g:str(d.g),lugar:str(d.lugar)||"Local a confirmar",bairro:str(d.bairro),data:str(d.data),dia:diaLabel(off),hora:str(d.hora)||"horário a confirmar",preco:str(d.preco)||"Preço a confirmar",d:str(d.d),tur,
-    vibe:d.vibe==="c"?"c":"b",sit:["s","p","a"].includes(d.sit)?d.sit:"a",mus:str(d.mus),km:geo?Math.round(km({lat:-1.4517,lng:-48.4932},geo)*10)/10:null,acess:d.acess===true?1:0,fechado:d.fechado===true?1:0,hl:d.destaque===true,img:safeUrl(d.img),fonte:safeUrl(d.fonte),fonteNome:str(d.fonteNome),imgn:str(d.imgn)}}
+    vibe:d.vibe==="c"?"c":"b",sit:["s","p","a"].includes(d.sit)?d.sit:"a",mus:str(d.mus),km:geo?Math.round(km({lat:-1.4517,lng:-48.4932},geo)*10)/10:null,acess:d.acess===true?1:0,fechado:d.fechado===true?1:0,hl:d.destaque===true,img:safeUrl(d.img),fonte:safeUrl(d.fonte),fonteNome:str(d.fonteNome),imgn:str(d.imgn),cidade:CIDADES.includes(d.cidade)?d.cidade:""}}
 function renderStatus(){const el=$("fonteinfo");if(!el)return;
   if(REAL){const t=META&&typeof META.atualizadoEm==="string"?new Date(META.atualizadoEm):null;el.textContent="Agenda real de Belém"+(t&&!isNaN(t)?" · atualizada "+fmt(t.getTime()):"")}
   else el.textContent="Rolês de exemplo · a agenda real aparece quando o agente atualizar"}
