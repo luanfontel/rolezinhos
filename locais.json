@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-02",
- "total": 57,
+ "atualizadoEm": "2026-12-03",
+ "total": 61,
  "locais": [
   {
    "id": "loc01",
@@ -3065,6 +3065,207 @@
    "pendencias": [
     "endereço",
     "bairro"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc58",
+   "nome": "Casa das Artes (Fundação Cultural do Pará)",
+   "descricao": "Centro cultural e escola de artes da Fundação Cultural do Pará, com cursos livres e oficinas.",
+   "cidade": "Belém",
+   "bairro": "Nazaré",
+   "endereco": "Rua Dom Alberto Gaudêncio Ramos, 236",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Escola de artes",
+    "Oficinas"
+   ],
+   "tipos_de_role": [
+    "Artesanato",
+    "Cultura"
+   ],
+   "instagram_url": "https://www.instagram.com/fundacaoculturalpa/",
+   "site_url": "https://fcp.pa.gov.br/cursos-e-oficinas/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Casa+das+Artes+%28Funda%C3%A7%C3%A3o+Cultural+do+Par%C3%A1%29+Belem",
+   "telefone": "(91) 3284-9100",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de oficinas de artesanato e experiências criativas, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "operation_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Atividades citadas na lista: artes visuais, experimentação artística, cursos livres, oficinas culturais, audiovisual, desenho e pintura. O Instagram é o da Fundação Cultural do Pará. Não confirmado se há oficinas ativas, agenda, valores e inscrições: conferir antes de recomendar.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "consultar calendário de inscrições e programação"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc59",
+   "nome": "Ateliê da 25 — Ponto Cultural",
+   "descricao": "Ateliê e ponto cultural com oficinas de arte e ofício, exposições, feiras de economia criativa e rodas de conversa.",
+   "cidade": "Belém",
+   "bairro": "Marco",
+   "endereco": "Avenida Rômulo Maiorana, 1082",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Ateliê",
+    "Oficinas"
+   ],
+   "tipos_de_role": [
+    "Artesanato",
+    "Cultura"
+   ],
+   "instagram_url": "https://www.instagram.com/atelieda25pontocultural/",
+   "site_url": "https://mapacultural.pa.gov.br/espaco/2822/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ateli%C3%AA+da+25+%E2%80%94+Ponto+Cultural+Belem",
+   "telefone": "(91) 98217-4031",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de oficinas de artesanato e experiências criativas, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "operation_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Atividades citadas na lista: pintura, desenho, gravura, exposições e feiras de economia criativa. E-mail de contato informado: atelieda25@gmail.com. Não confirmado se há oficinas ativas, agenda, valores e inscrições: conferir antes de recomendar.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "consultar agenda de oficinas"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc60",
+   "nome": "Aline Folha Atelier",
+   "descricao": "Ateliê e escola de arte com aquarela, pintura, manualidades, workshops e encontros criativos.",
+   "cidade": "Belém",
+   "bairro": "Umarizal",
+   "endereco": "Rua Domingos Marreiros, 455",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Ateliê",
+    "Escola de arte"
+   ],
+   "tipos_de_role": [
+    "Artesanato",
+    "Cultura"
+   ],
+   "instagram_url": null,
+   "site_url": "https://alinefolha.com.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aline+Folha+Atelier+Belem",
+   "telefone": "(91) 98146-9324",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de oficinas de artesanato e experiências criativas, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Público indicado na lista: adultos interessados em pintura e experiências em grupo. Não confirmado se há oficinas ativas, agenda, valores e inscrições: conferir antes de recomendar.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram",
+    "consultar agenda de oficinas e modalidades"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc61",
+   "nome": "Marivaldo Arte Cerâmica",
+   "descricao": "Ateliê de cerâmica, galeria e experiência artesanal.",
+   "cidade": "Belém",
+   "bairro": "Paracuri",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Ateliê de cerâmica",
+    "Galeria"
+   ],
+   "tipos_de_role": [
+    "Artesanato",
+    "Cultura"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marivaldo+Arte+Cer%C3%A2mica+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de oficinas de artesanato e experiências criativas, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "A lista enviada foi cortada neste item: só o bairro (Paracuri) chegou. Não confirmado se há oficinas ativas, agenda, valores e inscrições: conferir antes de recomendar.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "telefone",
+    "instagram",
+    "site",
+    "atividades"
    ],
    "correcoes": []
   }
