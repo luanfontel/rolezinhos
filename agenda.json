@@ -33,7 +33,9 @@
    "lugar": "Shopping Bosque Grão-Pará",
    "sit": "a",
    "t": "Amazon BBQ Fest",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@amazonbbqfest",
+   "img": "ev/amazon_bbq.jpg"
   },
   {
    "id": "apoena-lambateria-20261203",
@@ -117,7 +119,8 @@
    "preco": "R$ 119 (rodízio)",
    "sit": "s",
    "t": "Rodízio japonês + Balacool Mixed",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@balacoolbar"
   },
   {
    "id": "blackdog-faladidico-20261202",
@@ -135,7 +138,8 @@
    "preco": "Couvert R$ 15",
    "sit": "s",
    "t": "Fala Didico no Black Dog",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@faladidico"
   },
   {
    "id": "blackdog-redhot-20261204",
@@ -154,7 +158,8 @@
    "preco": "Couvert artístico",
    "sit": "p",
    "t": "Disco Proença + Red Hot Cover",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@felipe.proenca"
   },
   {
    "id": "blackdog-reggaetown-20261203",
@@ -172,7 +177,8 @@
    "preco": "Couvert artístico",
    "sit": "p",
    "t": "Reggae no Porão: DJ Roy e Adelmo + Reggae Town",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@bandareggaetown"
   },
   {
    "id": "blackdog-sabado-20261205",
@@ -191,7 +197,8 @@
    "preco": "Couvert R$ 20",
    "sit": "p",
    "t": "DJ Clécio + Andro e Banda + Tomarock",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@dj.clecio"
   },
   {
    "id": "bruno-sutter-ozzy-20261204",
@@ -211,7 +218,8 @@
    "preco": "Ingressos na Articket",
    "sit": "p",
    "t": "Bruno Sutter: tributo a Ozzy",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@brunosutter"
   },
   {
    "id": "casaapoena-circular-20261206",
@@ -423,7 +431,9 @@
    "lugar": "Praça Felipe Patroni",
    "sit": "p",
    "t": "19ª Corrida do Marinheiro",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@vamucorrer.com.br",
+   "img": "ev/corrida_marinheiro.jpg"
   },
   {
    "id": "egua-board-game-20261205",
@@ -439,7 +449,9 @@
    "lugar": "Jack Garage",
    "sit": "s",
    "t": "Égua do Board Game",
-   "vibe": "c"
+   "vibe": "c",
+   "imgn": "@jack.garage",
+   "img": "ev/jack_garage.jpg"
   },
   {
    "id": "feira-nipo-natal-20261206",
@@ -583,7 +595,9 @@
    "lugar": "Hangar Centro de Convenções",
    "sit": "p",
    "t": "Hot Classics com Kasino e Dalimas",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@hangar_pa",
+   "img": "ev/hangar.jpg"
   },
   {
    "id": "lago-dos-cisnes-20261215",
@@ -754,7 +768,9 @@
    "lugar": "Espaço Náutico Marine Club",
    "sit": "p",
    "t": "Mundo Psicodélico Festival",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@espaconautico",
+   "img": "ev/marine.jpg"
   },
   {
    "id": "oficina-para-na-cuia-20261204",
@@ -910,7 +926,9 @@
    "preco": "R$ 140",
    "sit": "p",
    "t": "Psica Festival",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@festivalpsica",
+   "img": "ev/psica.jpg"
   },
   {
    "id": "quebra-nozes-devaneio-20261202",
@@ -964,7 +982,9 @@
    "lugar": "Açaí Biruta",
    "sit": "a",
    "t": "Reggae Internacional",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@acaibiruta",
+   "img": "ev/acai_biruta.jpg"
   },
   {
    "id": "studiopub-karaoke-20261203",
@@ -1000,7 +1020,8 @@
    "preco": "Chopp R$ 8,99 até 21h",
    "sit": "s",
    "t": "Acoustic Sessions: Nelinho Brasil",
-   "vibe": "c"
+   "vibe": "c",
+   "imgn": "@nelinhobrasil"
   },
   {
    "id": "studiopub-pinkfloyd-20261207",
@@ -1037,7 +1058,8 @@
    "preco": "R$ 49,90",
    "sit": "s",
    "t": "Rodízio de massas e pizzas no Studio Pub",
-   "vibe": "c"
+   "vibe": "c",
+   "imgn": "@studiopubbelem"
   },
   {
    "id": "studiopub-rodizio-20261204",
@@ -1054,7 +1076,8 @@
    "preco": "R$ 49,90",
    "sit": "s",
    "t": "Rodízio de massas e pizzas no Studio Pub",
-   "vibe": "c"
+   "vibe": "c",
+   "imgn": "@studiopubbelem"
   },
   {
    "id": "studiopub-somniva-20261206",
@@ -1089,7 +1112,9 @@
    "lugar": "Café com Arte",
    "sit": "p",
    "t": "Superfesta do Jão",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@cafecomarte",
+   "img": "ev/cafe_com_arte.jpg"
   },
   {
    "id": "this-is-michael-20261204",
@@ -1105,7 +1130,9 @@
    "lugar": "Teatro do Sesi",
    "sit": "s",
    "t": "This Is Michael",
-   "vibe": "c"
+   "vibe": "c",
+   "imgn": "SESI Pará (sesipa.org.br)",
+   "img": "ev/teatro_sesi.jpg"
   },
   {
    "id": "washoku-matsuri-20261220",
