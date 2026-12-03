@@ -55,24 +55,6 @@
    "vibe": "b"
   },
   {
-   "id": "apoena-quartastropikais-20261202",
-   "bairro": "Marco",
-   "cat": "musica",
-   "d": "Brega do passado e autorais com Layse e os Sinceros, mais DJ Rony do Guamá. Happy hour 18h–20h. Av. Duque de Caxias, 450 (altos).",
-   "data": "2026-12-02",
-   "fonte": "https://www.instagram.com/p/DgbGZDSIdCz/",
-   "fonteNome": "@espacoculturalapoena",
-   "g": "Brega",
-   "hora": "18h",
-   "img": "ev/ig_DgbGZDSIdCz.jpg",
-   "lugar": "Espaço Cultural Apoena",
-   "mus": "brega",
-   "preco": "R$ 20 até 21h, R$ 25 depois",
-   "sit": "s",
-   "t": "Quartas Tropikais: Layse e os Sinceros",
-   "vibe": "b"
-  },
-  {
    "id": "apoena-recordar-20261204",
    "bairro": "Marco",
    "cat": "musica",
@@ -121,25 +103,6 @@
    "t": "Rodízio japonês + Balacool Mixed",
    "vibe": "b",
    "imgn": "@balacoolbar"
-  },
-  {
-   "id": "blackdog-faladidico-20261202",
-   "bairro": "",
-   "cat": "musica",
-   "d": "Show do @faladidico a partir das 22h. Happy hour até 21h; aberto das 18h à 1h. Entrada grátis, só couvert.",
-   "data": "2026-12-02",
-   "fechado": true,
-   "fonte": "https://www.instagram.com/blackdogenglishpub/p/DgcrPdaA3ZO/",
-   "fonteNome": "@blackdogenglishpub",
-   "g": "Ao vivo",
-   "hora": "22h",
-   "img": "ev/faladidico.jpg",
-   "lugar": "Black Dog English Pub",
-   "preco": "Couvert R$ 15",
-   "sit": "s",
-   "t": "Fala Didico no Black Dog",
-   "vibe": "b",
-   "imgn": "@faladidico"
   },
   {
    "id": "blackdog-redhot-20261204",
@@ -654,22 +617,6 @@
    "vibe": "b"
   },
   {
-   "id": "mangajambu-modaboa-20261202",
-   "bairro": "Umarizal",
-   "cat": "musica",
-   "d": "Noite de modão com Willian Cézar & Christiano, Luann Kássio e Karol Diva. Happy hour até 20h (Amstel e Heineken R$ 10) e Aperol/Negroni em dobro até 22h. Tv. Wandenkolk, 373.",
-   "data": "2026-12-02",
-   "fonte": "https://www.instagram.com/p/DgbCWDohyux/",
-   "fonteNome": "@grupomangajambu",
-   "g": "Sertanejo",
-   "hora": "18h",
-   "img": "ev/ig_DgbCWDohyux.jpg",
-   "lugar": "Manga Jambu",
-   "sit": "s",
-   "t": "Moda Boa no Manga Jambu",
-   "vibe": "b"
-  },
-  {
    "id": "mangajambu-pagode-20261206",
    "bairro": "Umarizal",
    "cat": "musica",
@@ -931,26 +878,6 @@
    "img": "ev/psica.jpg"
   },
   {
-   "id": "quebra-nozes-devaneio-20261202",
-   "bairro": "Campina",
-   "cat": "cultura",
-   "d": "Espetáculo de balé natalino no palco mais bonito de Belém.",
-   "data": "2026-12-02",
-   "destaque": true,
-   "fechado": true,
-   "fonte": "https://paramais.com.br/agenda",
-   "fonteNome": "Para Mais",
-   "g": "Balé",
-   "hora": "19h30",
-   "lat": -1.4527,
-   "lng": -48.4946,
-   "lugar": "Theatro da Paz",
-   "preco": "R$ 50 a 180",
-   "sit": "s",
-   "t": "Quebra-Nozes, um Devaneio de Tempo",
-   "vibe": "c"
-  },
-  {
    "id": "quebra-nozes-noite-magica-20261204",
    "bairro": "Campina",
    "cat": "cultura",
@@ -1005,25 +932,6 @@
    "vibe": "b"
   },
   {
-   "id": "studiopub-nelinho-20261202",
-   "bairro": "Batista Campos",
-   "cat": "musica",
-   "d": "Noite acústica com Nelinho Brasil, das 18h à meia-noite. Happy hour com chopp R$ 8,99 até 21h.",
-   "data": "2026-12-02",
-   "fechado": true,
-   "fonte": "https://www.instagram.com/studiopubbelem/p/DgbIJQ0FoIj/",
-   "fonteNome": "@studiopubbelem",
-   "g": "Acústico",
-   "hora": "18h",
-   "img": "ev/nelinho.jpg",
-   "lugar": "Studio Pub",
-   "preco": "Chopp R$ 8,99 até 21h",
-   "sit": "s",
-   "t": "Acoustic Sessions: Nelinho Brasil",
-   "vibe": "c",
-   "imgn": "@nelinhobrasil"
-  },
-  {
    "id": "studiopub-pinkfloyd-20261207",
    "bairro": "Batista Campos",
    "cat": "musica",
@@ -1042,24 +950,6 @@
    "sit": "p",
    "t": "Pink Floyd Project: The Best of Pink Floyd",
    "vibe": "b"
-  },
-  {
-   "id": "studiopub-rodizio-20261202",
-   "bairro": "Marco",
-   "cat": "gastro",
-   "d": "Todo dia a partir das 18h: pizzas salgadas e doces, fettuccine de filé, penne com camarões, carbonara e mais. Refil de refrigerante R$ 19,90.",
-   "data": "2026-12-02",
-   "fonte": "https://www.instagram.com/studiopubbelem/p/DgbIJQ0FoIj/",
-   "fonteNome": "@studiopubbelem",
-   "g": "Pizza",
-   "hora": "18h",
-   "img": "ev/logo_studiopub.jpg",
-   "lugar": "Studio Pub Parque da Cidade",
-   "preco": "R$ 49,90",
-   "sit": "s",
-   "t": "Rodízio de massas e pizzas no Studio Pub",
-   "vibe": "c",
-   "imgn": "@studiopubbelem"
   },
   {
    "id": "studiopub-rodizio-20261204",
@@ -1168,9 +1058,69 @@
    "sit": "p",
    "t": "Wildcats Party: especial High School Musical",
    "vibe": "b"
+  },
+  {
+   "id": "studiopub-rockfest-20261218",
+   "t": "Studio Pub Rock Festival – Celebration Days (dia 1)",
+   "cat": "musica",
+   "g": "Rock",
+   "mus": "rock",
+   "lugar": "Studio Pub",
+   "bairro": "Batista Campos",
+   "data": "2026-12-18",
+   "hora": "19h",
+   "preco": "Ingressos no Sympla",
+   "d": "DJ Júnior Soares 19h, Rasec 21h, tributo Nirvana & Pearl Jam 22h, Linkin Park Cover 0h e Deftones Cover 2h. Feira gastronômica, feira cervejeira, flash tattoo e rock street. 18+ com documento.",
+   "vibe": "b",
+   "sit": "p",
+   "fechado": true,
+   "destaque": true,
+   "img": "ev/studiopub-rockfest.jpg",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/Dgd6pbut3yi/",
+   "fonteNome": "@studiopubbelem"
+  },
+  {
+   "id": "studiopub-rockfest-20261219",
+   "t": "Studio Pub Rock Festival – Celebration Days (dia 2)",
+   "cat": "musica",
+   "g": "Rock",
+   "mus": "rock",
+   "lugar": "Studio Pub",
+   "bairro": "Batista Campos",
+   "data": "2026-12-19",
+   "hora": "19h",
+   "preco": "Ingressos no Sympla",
+   "d": "DJ Júnior Soares 19h, Ultranova 21h, tributo Guns n' Roses 22h, Queen & A-HA 0h e Pink Floyd Project 2h. Feira gastronômica e cervejeira. 18+ com documento.",
+   "vibe": "b",
+   "sit": "p",
+   "fechado": true,
+   "destaque": true,
+   "img": "ev/studiopub-rockfest.jpg",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/Dgd6pbut3yi/",
+   "fonteNome": "@studiopubbelem"
+  },
+  {
+   "id": "studiopub-rockfest-20261220",
+   "t": "Studio Pub Rock Festival – Celebration Days (dia 3)",
+   "cat": "musica",
+   "g": "Rock",
+   "mus": "rock",
+   "lugar": "Studio Pub",
+   "bairro": "Batista Campos",
+   "data": "2026-12-20",
+   "hora": "17h",
+   "preco": "Ingressos no Sympla",
+   "d": "DJ Júnior Soares 17h, Engenheiros do Hawaii & Legião Urbana 18h, Los Hermanos 20h e Charlie Brown Jr 22h. Feira gastronômica e cervejeira. 18+ com documento.",
+   "vibe": "b",
+   "sit": "p",
+   "fechado": true,
+   "destaque": true,
+   "img": "ev/studiopub-rockfest.jpg",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/Dgd6pbut3yi/",
+   "fonteNome": "@studiopubbelem"
   }
  ],
  "meta": {
-  "atualizadoEm": "2026-12-02T17:05:00-03:00"
+  "atualizadoEm": "2026-12-03T10:00:00-03:00"
  }
 }
