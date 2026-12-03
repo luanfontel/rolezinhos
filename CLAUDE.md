@@ -42,4 +42,5 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - Nada de force push. Não mude visibilidade nem configurações do repositório.
 - Commits com autor `luanfontel <123702521+luanfontel@users.noreply.github.com>`.
 - Títulos dos cards em negrito, o resto do texto normal. Texto sempre dentro do card.
+- Foto do evento: se há nome próprio (cantor, banda, DJ), use a foto de perfil do artista no Instagram. Se é programação de rotina (karaokê, rodízio, cinema etc.), use a logo do local. Em `build.py`: mapa `LOCAL` (prefixo do id → arquivo em `ev/`) e `CRED` (crédito da foto).
 - Nos resultados de busca, os resultados vêm primeiro, logo abaixo dos filtros escolhidos.

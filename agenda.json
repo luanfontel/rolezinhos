@@ -48,12 +48,13 @@
    "fonteNome": "@espacoculturalapoena",
    "g": "Lambada e guitarrada",
    "hora": "19h",
-   "img": "ev/ig_DgZ-Zfbh2S0.jpg",
+   "img": "ev/felix_robatto.jpg",
    "lugar": "Espaço Cultural Apoena",
    "preco": "R$ 25",
    "sit": "s",
    "t": "Lambateria com Félix Robatto",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@felixrobatto"
   },
   {
    "id": "apoena-quartastropikais-20261202",
@@ -65,13 +66,14 @@
    "fonteNome": "@espacoculturalapoena",
    "g": "Brega",
    "hora": "18h",
-   "img": "ev/ig_DgbGZDSIdCz.jpg",
+   "img": "ev/layse.jpg",
    "lugar": "Espaço Cultural Apoena",
    "mus": "brega",
    "preco": "R$ 20 até 21h, R$ 25 depois",
    "sit": "s",
    "t": "Quartas Tropikais: Layse e os Sinceros",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@laysemusica"
   },
   {
    "id": "apoena-recordar-20261204",
@@ -82,13 +84,14 @@
    "fonte": "https://www.instagram.com/p/DgXqhouRI0c/",
    "fonteNome": "@espacoculturalapoena",
    "g": "Brega",
-   "img": "ev/ig_DgXqhouRI0c.jpg",
+   "img": "ev/carla_costta.jpg",
    "lugar": "Espaço Cultural Apoena",
    "mus": "brega",
    "preco": "R$ 25 (só na hora)",
    "sit": "s",
    "t": "Recordar é Viver com Carla Costta",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@carlacosttaoficial"
   },
   {
    "id": "balacool-6anos-20261219",
@@ -811,12 +814,13 @@
    "fonte": "https://www.instagram.com/p/DgbL6iINJcU/",
    "fonteNome": "@_ovibe",
    "g": "Reggae e brasilidades",
-   "img": "ev/ig_DgbL6iINJcU.jpg",
+   "img": "ev/marina_leones.jpg",
    "lugar": "Ôvibe Party & Hostel",
    "preco": "Grátis até 22h",
    "sit": "p",
    "t": "Na Casinha: Marina e os Leones",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@marinaeosleones"
   },
   {
    "id": "ovibe-onda-20261207",
@@ -876,13 +880,14 @@
    "fonte": "https://www.instagram.com/p/Dgc02BeROn3/",
    "fonteNome": "@_ovibe",
    "g": "Pagode",
-   "img": "ev/ig_Dgc02BeROn3.jpg",
+   "img": "ev/julliana_franco.jpg",
    "lugar": "Ôvibe Party & Hostel",
    "mus": "pagode",
    "preco": "Ingressos antecipados",
    "sit": "p",
    "t": "Resenha da Julliana",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@jullianafranco"
   },
   {
    "id": "pokebelempa-trocas-20261206",
@@ -994,12 +999,13 @@
    "fonteNome": "@studiopubbelem",
    "g": "Karaokê",
    "hora": "18h",
-   "img": "ev/ig_DgbIJQ0FoIj.jpg",
+   "img": "ev/logo_studiopub.jpg",
    "lugar": "Studio Pub",
    "preco": "Chopp R$ 8,99 até 21h",
    "sit": "s",
    "t": "Karaokê no Palco!",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@studiopubbelem"
   },
   {
    "id": "studiopub-nelinho-20261202",
@@ -1032,13 +1038,14 @@
    "fonteNome": "@studiopubbelem",
    "g": "Rock",
    "hora": "20h",
-   "img": "ev/ig_Df4_up8qd_G.jpg",
+   "img": "ev/pink_project.jpg",
    "lugar": "Studio Pub",
    "mus": "rock",
    "preco": "Ingressos no Sympla",
    "sit": "p",
    "t": "Pink Floyd Project: The Best of Pink Floyd",
-   "vibe": "b"
+   "vibe": "b",
+   "imgn": "@pinkprojectbr"
   },
   {
    "id": "studiopub-rodizio-20261202",
