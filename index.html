@@ -698,7 +698,7 @@ const REG=/carimb[óo]|brega|guitarrada|lambad|lambateria|tecnobrega|aparelhagem
 const regional=e=>REG.test([e.t,e.g,e.d,e.lugar].join(" "));
 const tz=e=>(regional(e)||e.cat==="cultura")?" tour":"";
 const turSort=L=>isTur()?[...L.filter(regional),...L.filter(e=>!regional(e))]:L;
-const item=e=>`<button class="item${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)} · ${esc(e.preco)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)}</span>${isTur()&&regional(e)?'<span class="rgtag">Bem paraense</span>':""}</span>${heart(e)}</button>`;
+const item=e=>`<button class="item${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)} · ${esc(e.preco)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)}</span>${isTur()&&regional(e)?'<span class="rgtag">Bem paraense</span>':""}</span>${heart(e)}</button>`;
 const reviews=l=>{const o=(REV0[l]||[]).map(([u,s,c])=>({u,s,c}));const m=ST.rev[l];return m?[{u:"me",s:m.s,c:m.c,ph:m.ph},...o]:o};
 const prevHtml=()=>pendPh?`<span class="phprev"><img src="${pendPh}" alt="Foto anexada"><button type="button" data-rmph aria-label="Remover foto">×</button></span>`:"";
 const updPrev=()=>{const p=$("phprev"),l=$("phlbl");if(p)p.innerHTML=prevHtml();if(l)l.lastChild.textContent=pendPh?" Trocar foto":" Anexar foto"};
@@ -706,13 +706,15 @@ const updPrev=()=>{const p=$("phprev"),l=$("phlbl");if(p)p.innerHTML=prevHtml();
 const tick=()=>{const d=new Date();$("hoje").textContent=d.toLocaleDateString("pt-BR",{weekday:"short",day:"numeric",month:"short"}).replace(/\./g,"").replace(/^./,c=>c.toUpperCase())+" · "+d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})+" · 31°C"};tick();setInterval(tick,30000);
 
 function renderHome(){
-  const hl=(isTur()?turSort(EV.filter(e=>offOf(e)===0)).concat(EV.filter(e=>e.hl)).filter((e,i,a)=>a.indexOf(e)===i):REAL?[...EV.filter(e=>e.hl),...EV.filter(e=>!e.hl)]:EV.filter(e=>e.hl)).slice(0,5);
+  let hl=(isTur()?turSort(EV.filter(e=>offOf(e)===0)).concat(EV.filter(e=>e.hl)).filter((e,i,a)=>a.indexOf(e)===i):REAL?[...EV.filter(e=>e.hl),...EV.filter(e=>!e.hl)]:EV.filter(e=>e.hl)).slice(0,5);
+  if(!hl.length&&ST.cidade)hl=nearOther().slice(0,5);
   $("hcount").textContent=hl.length+" rolês";
-  $("hero").innerHTML=hl.map(e=>`<button class="big${tz(e)}" data-open="${e.id}">${art(e)}<span class="meta"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)} · ${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span></span></button>`).join("");
+  $("hero").innerHTML=hl.map(e=>`<button class="big${tz(e)}" data-open="${e.id}">${art(e)}<span class="meta"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)} · ${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span></span></button>`).join("");
   $("dots").innerHTML=hl.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
   $("days").innerHTML=[0,1,2,3].map(o=>{const n=EV.filter(e=>offOf(e)===o).length;return `<button class="chip${dsel===o?" on":""}" data-day="${o}" aria-pressed="${dsel===o}">${o<2?diaLabel(o)+" · "+ddmm(dayDate(o)):diaLabel(o)}<small style="opacity:.7">${n}</small></button>`}).join("");
   const L=turSort(EV.filter(e=>offOf(e)===dsel));
-  $("lista").innerHTML=(L.length?L.map(item).join(""):`<div class="empty"><b>Nada na agenda pra ${dsel===0?"hoje":dsel===1?"amanhã":diaLabel(dsel)}</b>Veja os outros dias ou busque um rolê.</div>`)+`<button class="btn" data-go="buscar" style="width:100%">Ver mais no Buscar rolê</button>`;
+  const quando=dsel===0?"hoje":dsel===1?"amanhã":diaLabel(dsel),NB=!L.length&&ST.cidade?nearOther().filter(e=>offOf(e)===dsel):[];
+  $("lista").innerHTML=(L.length?L.map(item).join(""):ST.cidade?`<div class="nodia"><b>Não tem rolê em ${esc(ST.cidade)} ${quando}</b>${NB.length?"Veja os eventos próximos, das cidades vizinhas:":"Também não achamos nas cidades vizinhas. Veja os outros dias."}</div>`+NB.slice(0,15).map(item).join(""):`<div class="empty"><b>Nada na agenda pra ${dsel===0?"hoje":dsel===1?"amanhã":diaLabel(dsel)}</b>Veja os outros dias ou busque um rolê.</div>`)+`<button class="btn" data-go="buscar" style="width:100%">Ver mais no Buscar rolê</button>`;
   renderPlaces();renderLoc();renderTur();renderQ();
 }
 const nrm=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
@@ -739,7 +741,11 @@ function byDay(xs,get,render,warn){const G=[];for(const x of xs){const o=get(x).
   return h+G.map(g=>`<h4 class="dayh">${esc(DLONG(g.o))}<small>${g.L.length} ${g.L.length===1?"rolê":"rolês"}</small></h4><div class="list">${g.L.map(render).join("")}</div>`).join("")}
 function renderQ(){const inp=$("qin");if(!inp)return;const raw=inp.value.trim(),q=nrm(raw);$("qx").hidden=!q;$("qres").hidden=!q;$("homebody").hidden=!!q;if(!q){$("qres").innerHTML="";return}
   const PQ=parseQ(q),W=PQ.w,hit=t=>W.every(w=>t.includes(w)),etx=e=>nrm([e.t,e.g,e.lugar,e.bairro,e.d,CATS[e.cat]&&CATS[e.cat].n,e.mus,e.preco].join(" "));
-  const NR=nearEv(PQ.tur?EV.filter(e=>e.tur===PQ.tur):EV,W,PQ.offs,etx),E=NR.list;
+  const tf=L=>PQ.tur?L.filter(e=>e.tur===PQ.tur):L,exact=L=>L.filter(e=>hit(etx(e))&&(!PQ.offs||PQ.offs.has(offOf(e))));
+  let NR=nearEv(tf(EV),W,PQ.offs,etx);
+  // Nada na cidade com esse filtro: mostra os eventos próximos, das cidades vizinhas, com o mesmo filtro
+  if(ST.cidade&&!exact(tf(EV)).length){const ne=exact(tf(nearOther())).sort((a,c)=>offOf(a)-offOf(c));if(ne.length)NR={list:ne,note:`Não tem rolê${W.length?" com “"+esc(W.join(" "))+"”":""} em ${esc(ST.cidade)}${PQ.offs?" "+(PQ.offs.size>1?"nesses dias":DTXT(Math.min(...PQ.offs))):""}. Eventos próximos, das cidades vizinhas:`}}
+  const E=NR.list;
   const P=W.length?PL.filter(p=>hit(nrm([p.n,p.b,TIPO[p.tipo],p.d,(p.tags||[]).join(" ")].join(" ")))):[];
   $("qres").innerHTML=`<h3>Rolês <small>${E.length}</small></h3>`+(NR.note?`<p class="note" style="margin:-4px 0 10px">${NR.note}</p>`:"")+(E.length?byDay(E.slice(0,40).sort((a,c)=>a.off-c.off),e=>e,item,!NR.note&&!PQ.offs):`<p class="note">Nenhum rolê na agenda com “${esc(raw)}”.</p>`)
     +`<h3>Lugares <small>${P.length}</small></h3>`+(P.length?`<div class="list">${P.slice(0,20).map(p=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong>${esc(p.n)}</strong><span class="sub">${esc(p.b)} · ${esc(TIPO[p.tipo])}</span><span class="when">${esc(p.preco)}</span></span></button>`).join("")}</div>`:`<p class="note">Nenhum lugar com “${esc(raw)}”.</p>`)
@@ -860,6 +866,11 @@ const cityLoc=l=>cidadeOK(l.cidade||"Belém");
 let EVALL=EV;const _cc={};
 const evCidade=e=>{const k=e.lugar||"";if(k in _cc)return _cc[k];const n=nrm(k),l=n&&LOC.find(x=>{const p=nrm(x.nome.split(" — ")[0]);return p&&(p.includes(n)||n.includes(p))});return _cc[k]=l?(l.cidade||"Belém"):"Belém"};
 const setEV=L=>{EVALL=L;EV=L.filter(e=>cidadeOK(evCidade(e)))};
+// Eventos de outras cidades, do mais perto ao mais longe da cidade escolhida (distância entre centros das cidades)
+const _cen=c=>{const x=CCEN[c]||CCEN["Belém"];return{lat:x[0],lng:x[1]}};
+const evDist=e=>km(_cen(ST.cidade||"Belém"),_cen(evCidade(e)));
+const nearOther=()=>!ST.cidade?[]:EVALL.filter(e=>!cidadeOK(evCidade(e))&&offOf(e)>=0).sort((a,c)=>evDist(a)-evDist(c)||offOf(a)-offOf(c));
+const nearTag=e=>ST.cidade&&!cidadeOK(evCidade(e))?" · "+esc(evCidade(e))+" (~"+Math.max(1,Math.round(evDist(e)))+" km)":"";
 function nearestCidade(la,ln){let b=null,d=1e9;for(const c of CIDADES){const x=km({lat:la,lng:ln},{lat:CCEN[c][0],lng:CCEN[c][1]});if(x<d){d=x;b=c}}return{c:b,d}}
 function renderCityChips(){const el=$("cfil");if(!el)return;el.innerHTML=[["","Todas"],...CIDADES.map(c=>[c,c])].map(([k,t])=>`<button class="chip${(ST.cidade||"")===k?" on":""}" data-cid="${esc(k)}" aria-pressed="${(ST.cidade||"")===k}">${esc(t)}</button>`).join("")}
 function renderLocTxt(){const t=$("loctxt");if(t)t.textContent=ST.cidade?(ST.cidade==="Belém"?"Belém e região":ST.cidade):(ST.cidadeSet?"Todas as cidades":"Belém e região")}
@@ -934,17 +945,21 @@ function renderSearch(){
     return;
   }
   const I=ans.int,cv=e=>custo(e.preco);
-  const r=EV.filter(e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat)).map(e=>({e,v:cv(e)}));
-  let R=r.filter(x=>budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c)),near="";
-  if(!R.length){const base=e=>[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat),steps=[["sit",e=>(!I||INTE[I](e))&&turOk(e)&&base(e),1],["tur",e=>(!I||INTE[I](e))&&base(e),1],["gasto",e=>(!I||INTE[I](e))&&base(e),0],["int",e=>base(e),0]];
-    for(const [k,f,b] of steps){const c=EV.filter(f).map(e=>({e,v:cv(e)})).filter(x=>!b||budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c));if(c.length){R=c.slice(0,12);near={sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",gasto:"Dentro desse valor não tem. Os mais próximos:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
+  const run=POOL=>{const r=POOL.filter(e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat)).map(e=>({e,v:cv(e)}));
+    let R=r.filter(x=>budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c)),near="";
+    if(!R.length){const base=e=>[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat),steps=[["sit",e=>(!I||INTE[I](e))&&turOk(e)&&base(e),1],["tur",e=>(!I||INTE[I](e))&&base(e),1],["gasto",e=>(!I||INTE[I](e))&&base(e),0],["int",e=>base(e),0]];
+      for(const [k,f,b] of steps){const c=POOL.filter(f).map(e=>({e,v:cv(e)})).filter(x=>!b||budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c));if(c.length){R=c.slice(0,12);near={sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",gasto:"Dentro desse valor não tem. Os mais próximos:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
+    return{r,R,near}};
+  let {r,R,near}=run(EV);
+  // Sem rolê na cidade escolhida: entrega os mais próximos das cidades vizinhas, dentro do mesmo filtro
+  if(!R.length&&ST.cidade){const o=run(nearOther());if(o.R.length){r=o.r;R=o.R;near=`Não tem rolê em ${esc(ST.cidade)} com esse filtro. Eventos próximos, das cidades vizinhas:`}}
   const U=ans.gasto&&ans.gasto!=="Tanto faz"?r.filter(x=>x.v==null):[];
   const night=ans.tur==="Noite",okQ=pr=>!qf.has("gratis")||entrada(pr)===0;
   const P=cat?[]:[...PL.filter(p=>cidadeOK("Belém")&&(!I||PINT[I](p))&&(!night||p.tags.includes("noite")||p.fim)&&okQ(p.preco)).map(p=>({p,v:custo(p.preco)})),
     ...LOC.filter(l=>LSHOW(l)&&cityLoc(l)&&l.uso==="visita"&&(!I||l.tipos_de_role.some(t=>LINT[I].includes(t)))&&(!night||l.tipos_de_role.some(t=>["Música ao vivo","Gastronomia"].includes(t)))&&(!qf.has("gratis")||l.entrada_gratuita===true)).map(l=>({l,v:l.entrada_gratuita===true?CONSUMO:null}))]
     .filter(x=>budOk(x.v)||(x.v==null&&(!ans.gasto||ans.gasto==="Tanto faz"))).sort(freeFirst);
   const cost=v=>`<span class="${v===CONSUMO?"m":""}">${v==null?"Valor a confirmar":v===CONSUMO?"Entrada franca":"~"+brl(v)+" com consumo"}</span>`;
-  const evI=({e,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${e.km!=null?" · "+String(e.km).replace(".",",")+" km":""}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${cost(v)}${v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}${e.acess?"<span>Acessível</span>":""}${e.fechado?"<span>Fechado</span>":""}</span></span>${heart(e)}</button>`;
+  const evI=({e,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)||(e.km!=null?" · "+String(e.km).replace(".",",")+" km":"")}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${cost(v)}${v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}${e.acess?"<span>Acessível</span>":""}${e.fechado?"<span>Fechado</span>":""}</span></span>${heart(e)}</button>`;
   const plI=x=>x.p?`<button class="item tour" data-pl="${x.p.id}">${plArt(x.p,"thumb")}<span class="txt"><strong>${esc(x.p.n)}</strong><span class="sub">${esc(x.p.b)} · ${esc(TIPO[x.p.tipo])}</span><span class="when">${esc(x.p.h)}</span><span class="badges">${cost(x.v)}${x.v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}</span></span></button>`:lItem(x.l);
   const got=QS.map(q=>ans[q.k]).filter(Boolean);
   b.innerHTML=`<h2>Rolês pra você</h2><div class="ans">${got.length?got.map(a=>`<span>${esc(a)}</span>`).join(""):"<span>Sem preferências</span>"}</div><button class="redo" data-redo>Refazer perguntas</button>
