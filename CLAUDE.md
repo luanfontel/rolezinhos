@@ -20,6 +20,11 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
    - Use `publish_files` em modo patch: `fonte/roles-em-belem.html` como `index.html`, mais as imagens alteradas em `img/...`.
    - Lá o app lê eventos e perfis do `db` do artifact. No GitHub Pages ele lê `agenda.json`.
 
+## PWA (site instalável)
+- `manifest.webmanifest` e `icons/` ficam na raiz. `fonte/sw.js` é o modelo do service worker: o build gera `sw.js` na raiz com um hash novo, o que renova o cache a cada publicação.
+- O `build.py` injeta no `index.html` as tags do manifesto, o registro do service worker e o convite "Instalar". Isso não vai pro artifact do claude.ai.
+- Agenda e páginas: rede primeiro, cache como reserva offline. Imagens: cache primeiro. Login e Firestore (outros domínios) nunca passam pelo cache.
+
 ## Detalhes do código
 - **Estado:** fica no localStorage `roles-v2` (objeto `ST`, padrões em `DEF`).
 - **Funções úteis:**

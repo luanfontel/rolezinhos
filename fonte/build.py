@@ -31,14 +31,51 @@ static=('(()=>{fetch("agenda.json",{cache:"no-cache"}).then(r=>r.json()).then(A=
  'const L=(A.eventos||[]).map(o=>{const{id,...d}=o;return toEv({id:String(id),data:()=>d})}).filter(e=>e.t&&e.off>=0&&e.off<=60).sort((a,c)=>a.off-c.off||(parseInt(a.hora)||99)-(parseInt(c.hora)||99));'
  'if(L.length){EV=L;REAL=true;META=A.meta||null}renderHome();renderFav();renderConv();renderStatus();if(tab==="buscar")renderSearch()}).catch(e=>console.error(e))})();\n')
 src=src.replace(b,static+b)
-head='<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolezinhos · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src \'none\'; base-uri \'none\'; form-action \'self\'"><meta name="referrer" content="strict-origin-when-cross-origin"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>\n'
+head='<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolezinhos · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src \'none\'; base-uri \'none\'; form-action \'self\'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolêzinhos"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>\n'
 tail='\n<script type="application/json" id="agenda">'+data+'</script>\n</body></html>\n'
 # agenda script must exist before app script runs: put it at the top of body instead
-html=head+src+'\n</body></html>\n'
+# PWA: registra o service worker e mostra o convite "Instalar". Só no site (não vai pro artifact do claude.ai).
+PWA=r'''<style>
+#pwa{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));margin:0 auto;max-width:420px;z-index:60;background:#fff;color:#111;border:1px solid #e3e3e8;border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.18);padding:12px 14px;display:flex;align-items:center;gap:12px;font:14px/1.35 system-ui,sans-serif}
+#pwa[hidden]{display:none}
+#pwa img{width:40px;height:40px;border-radius:10px;flex:none}
+#pwa .t{flex:1;min-width:0}
+#pwa .t b{display:block;font-size:14px}
+#pwa .t span{display:block;color:#555;font-size:12.5px}
+#pwa button{font:inherit;border:0;border-radius:10px;cursor:pointer}
+#pwa .go{background:#1a6ff0;color:#fff;padding:9px 14px;font-weight:700}
+#pwa .x{background:transparent;color:#777;font-size:20px;padding:4px 8px}
+@media (min-width:900px){#pwa{left:auto;right:20px;bottom:20px;margin:0}}
+</style>
+<div id="pwa" hidden><img src="icons/icon-192.png" alt=""><div class="t"><b>Instalar o Rolêzinhos</b><span id="pwa-s">Abre direto da tela inicial, em tela cheia.</span></div><button class="go" id="pwa-go" type="button">Instalar</button><button class="x" id="pwa-x" type="button" aria-label="Fechar">×</button></div>
+<script>
+(()=>{
+if(!/^https?:$/.test(location.protocol)||/claude\.ai$|claudeusercontent\.com$/.test(location.hostname))return;
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+const box=document.getElementById("pwa"),go=document.getElementById("pwa-go"),sub=document.getElementById("pwa-s");
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const KEY="pwa-dispensado",dism=()=>{try{return Date.now()-(+localStorage.getItem(KEY)||0)<14*864e5}catch(e){return false}};
+if(standalone||dism())return;
+let ev=null;
+const show=()=>{box.hidden=false};
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;setTimeout(show,4000)});
+addEventListener("appinstalled",()=>{box.hidden=true});
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
+if(ios){sub.textContent="Toque em Compartilhar e depois em Adicionar à Tela de Início.";go.hidden=true;setTimeout(show,6000)}
+go.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;box.hidden=true};
+document.getElementById("pwa-x").onclick=()=>{box.hidden=true;try{localStorage.setItem(KEY,Date.now())}catch(e){}};
+})();
+</script>
+'''
+html=head+src+'\n'+PWA+'</body></html>\n'
 os.makedirs(OUT,exist_ok=True)
 open(os.path.join(OUT,'index.html'),'w',encoding='utf8').write(html)
 # img/ e ev/ ficam direto na raiz do repositório (fotos novas vão lá)
 shutil.copy(os.path.join(W,'locais.json'),os.path.join(OUT,'locais.json'))
 if os.path.exists(os.path.join(W,'artistas.json')): shutil.copy(os.path.join(W,'artistas.json'),os.path.join(OUT,'artistas.json'))
 open(os.path.join(OUT,'agenda.json'),'w',encoding='utf8').write(json.dumps({'eventos':ev,'meta':{'atualizadoEm':'2026-12-02T17:05:00-03:00'}},ensure_ascii=False,indent=1))
-print('ok',len(html))
+# service worker com versão = hash do conteúdo (muda a cada build e renova o cache)
+import hashlib
+ver=hashlib.sha1((html+open(os.path.join(OUT,'agenda.json'),encoding='utf8').read()).encode('utf8')).hexdigest()[:10]
+open(os.path.join(OUT,'sw.js'),'w',encoding='utf8',newline='\n').write(open(os.path.join(W,'sw.js'),encoding='utf8').read().replace('__V__',ver))
+print('ok',len(html),'sw',ver)
