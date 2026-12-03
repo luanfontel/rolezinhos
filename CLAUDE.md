@@ -5,7 +5,8 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 ## Onde está cada coisa
 - `fonte/roles-em-belem.html`: **o código do app. Edite só este arquivo.**
 - `fonte/eventos.json`: agenda real (eventos coletados de perfis públicos).
-- `fonte/locais.json`: base de 34 locais.
+- `fonte/locais.json`: base de locais.
+- `fonte/fontes.json`: 53 fontes a monitorar (prefeituras, secretarias, imprensa, instituições). Lista enviada pelo dono em 03/12/2026; links e @ não conferidos um a um. Perfis não confirmados ficam `null`, nunca presumidos.
 - `fonte/build.py`: gera `index.html`, `agenda.json` e `locais.json` na raiz.
 - `img/` (fotos de lugares, logo `img/logo-h.webp`) e `ev/` (flyers): ficam na raiz e são usados pelos dois destinos.
 - `fonte/historico/`: scripts de alterações antigas, só para consulta.

@@ -1,0 +1,782 @@
+{
+ "base": "monitoramento_eventos_para",
+ "versao": "1.0",
+ "origem": "lista enviada pelo dono em 03/12/2026; links e @ NÃO foram conferidos um a um",
+ "fontes": [
+  {
+   "nome": "Prefeitura de Belém",
+   "categoria": "prefeitura",
+   "municipio": "Belém",
+   "instagram": null,
+   "site": "https://www.belem.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura e Turismo (SEMCULT)",
+   "categoria": "secretaria_cultura",
+   "municipio": "Belém",
+   "instagram": "@turismoculturabelem",
+   "site": "https://prefeitura.belem.pa.gov.br/secretarias/semcult-secretaria-municipal-de-cultura-e-turismo/",
+   "tipo_conteudo": [
+    "eventos",
+    "cultura",
+    "turismo"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Fundação Cultural do Município de Belém (FUMBEL)",
+   "categoria": "fundacao_cultural",
+   "municipio": "Belém",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "editais",
+    "programacao"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "site e perfil a confirmar"
+  },
+  {
+   "nome": "Prefeitura de Belém (distrito de Mosqueiro)",
+   "categoria": "prefeitura",
+   "municipio": "Mosqueiro",
+   "instagram": null,
+   "site": "https://www.belem.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "Mosqueiro é distrito de Belém; acompanhar praias, festivais e verão"
+  },
+  {
+   "nome": "Prefeitura de Ananindeua",
+   "categoria": "prefeitura",
+   "municipio": "Ananindeua",
+   "instagram": "@ananindeuapma",
+   "site": "https://www.ananindeua.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura (SECULT)",
+   "categoria": "secretaria_cultura",
+   "municipio": "Ananindeua",
+   "instagram": null,
+   "site": "https://www.ananindeua.pa.gov.br/secult",
+   "tipo_conteudo": [
+    "shows",
+    "festivais",
+    "teatro",
+    "oficinas",
+    "exposicoes"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Lazer e Turismo (SELTUR)",
+   "categoria": "secretaria_turismo",
+   "municipio": "Ananindeua",
+   "instagram": null,
+   "site": "https://www.ananindeua.pa.gov.br/seltur",
+   "tipo_conteudo": [
+    "turismo",
+    "passeios",
+    "festivais",
+    "lazer"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Prefeitura de Marituba",
+   "categoria": "prefeitura",
+   "municipio": "Marituba",
+   "instagram": null,
+   "site": "https://marituba.pa.gov.br/site/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura (SECULT)",
+   "categoria": "secretaria_cultura",
+   "municipio": "Marituba",
+   "instagram": null,
+   "site": "https://marituba.pa.gov.br/site/portal-da-transparencia/estrutura-organizacional/secretaria-municipal-de-cultura-secult/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Turismo e Lazer",
+   "categoria": "secretaria_turismo",
+   "municipio": "Marituba",
+   "instagram": null,
+   "site": "https://marituba.pa.gov.br/site/o-municipio/turismo-e-lazer/",
+   "tipo_conteudo": [
+    "turismo",
+    "lazer"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Prefeitura de Benevides",
+   "categoria": "prefeitura",
+   "municipio": "Benevides",
+   "instagram": null,
+   "site": "https://www.benevides.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Agência Benevides",
+   "categoria": "imprensa",
+   "municipio": "Benevides",
+   "instagram": null,
+   "site": "https://portal.agenciabenevides.com.br/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura",
+   "categoria": "secretaria_cultura",
+   "municipio": "Benevides",
+   "instagram": null,
+   "site": "https://www.benevides.pa.gov.br/secult/institucional",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Prefeitura de Santa Bárbara do Pará",
+   "categoria": "prefeitura",
+   "municipio": "Santa Bárbara do Pará",
+   "instagram": null,
+   "site": "https://santabarbara.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura, Desporto e Turismo",
+   "categoria": "secretaria_cultura",
+   "municipio": "Santa Bárbara do Pará",
+   "instagram": null,
+   "site": "https://santabarbara.pa.gov.br/estrutura-organizacional-3/secretaria-municipal-de-cultura-esporte-e-turismo/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Prefeitura de Santa Izabel do Pará",
+   "categoria": "prefeitura",
+   "municipio": "Santa Izabel do Pará",
+   "instagram": null,
+   "site": "https://santaizabel.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura, Lazer, Turismo e Desportos (SECULTD)",
+   "categoria": "secretaria_cultura",
+   "municipio": "Santa Izabel do Pará",
+   "instagram": null,
+   "site": "https://santaizabel.pa.gov.br/portal-da-transparencia/estrutura-organizacional/secretaria-municipal-de-cultura-lazer-turismo-e-desportos-secultd/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Prefeitura de Castanhal",
+   "categoria": "prefeitura",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": "https://castanhal.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Cultura e Turismo (SECULT)",
+   "categoria": "secretaria_cultura",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": "https://castanhal.pa.gov.br/cultura-e-turismo/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Fundação Cultural de Castanhal (FUNCAST)",
+   "categoria": "fundacao_cultural",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "editais",
+    "programacao"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "site e perfil a confirmar"
+  },
+  {
+   "nome": "Prefeitura de Bragança",
+   "categoria": "prefeitura",
+   "municipio": "Bragança",
+   "instagram": "@prefeiturabraganca",
+   "site": "https://braganca.pa.gov.br/",
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secretaria de Comunicação Social (SECOM)",
+   "categoria": "secretaria_comunicacao",
+   "municipio": "Bragança",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "acompanhar pelo portal da prefeitura"
+  },
+  {
+   "nome": "Prefeitura de Salinópolis",
+   "categoria": "prefeitura",
+   "municipio": "Salinópolis",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "portal e perfil oficiais a confirmar"
+  },
+  {
+   "nome": "Secretaria de Cultura e Turismo",
+   "categoria": "secretaria_cultura",
+   "municipio": "Salinópolis",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "eventos",
+    "noticias"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "estrutura e perfil a confirmar"
+  },
+  {
+   "nome": "O Liberal",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://www.oliberal.com/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Diário do Pará / DOL",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://dol.com.br/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Roma News",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://www.romanews.com.br/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Agência Pará",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://agenciapara.com.br/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Show Pará",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://showpara.com.br/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Fest Pará",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://festpara.com.br/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "G1 Pará",
+   "categoria": "imprensa",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://g1.globo.com/pa/para/",
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "imprensa",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Guia Ananindeua",
+   "categoria": "imprensa",
+   "municipio": "Ananindeua",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Notícias de Ananindeua",
+   "categoria": "imprensa",
+   "municipio": "Ananindeua",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Ananindeua Hoje",
+   "categoria": "imprensa",
+   "municipio": "Ananindeua",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Notícias de Benevides",
+   "categoria": "imprensa",
+   "municipio": "Benevides",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Correio Bragantino",
+   "categoria": "imprensa",
+   "municipio": "Bragança",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Portal Bragantino",
+   "categoria": "imprensa",
+   "municipio": "Bragança",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Folha do Atlântico",
+   "categoria": "imprensa",
+   "municipio": "Bragança",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Folha Regional",
+   "categoria": "imprensa",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Folha de Castanhal",
+   "categoria": "imprensa",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Mais Castanhal",
+   "categoria": "imprensa",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Castanhal Net",
+   "categoria": "imprensa",
+   "municipio": "Castanhal",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Notícias de Salinópolis",
+   "categoria": "imprensa",
+   "municipio": "Salinópolis",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Portal Santa Izabel",
+   "categoria": "imprensa",
+   "municipio": "Santa Izabel do Pará",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "noticias",
+    "eventos"
+   ],
+   "confiabilidade": "nao_verificada",
+   "ativo": true,
+   "ultima_verificacao": null,
+   "nota": "nome citado em diretório de imprensa; site e perfil a validar"
+  },
+  {
+   "nome": "Fundação Cultural do Pará",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "Shows, exposições, editais"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Secult Pará",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://www.secult.pa.gov.br/",
+   "tipo_conteudo": [
+    "Festivais, projetos e eventos estaduais"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Setur Pará",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://www.setur.pa.gov.br/",
+   "tipo_conteudo": [
+    "Turismo, roteiros, calendário de eventos"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Sesc Pará",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://www.sesc-pa.com.br/",
+   "tipo_conteudo": [
+    "Shows, oficinas, teatro, cinema, exposições"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "UFPA",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "Eventos acadêmicos e culturais"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "UEPA",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "Eventos, palestras e atividades abertas"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "IFPA",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": null,
+   "tipo_conteudo": [
+    "Feiras, festivais e atividades culturais"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Mapa Cultural do Pará",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://mapacultural.pa.gov.br/",
+   "tipo_conteudo": [
+    "Editais, agentes e projetos culturais"
+   ],
+   "confiabilidade": "oficial",
+   "ativo": true,
+   "ultima_verificacao": null
+  },
+  {
+   "nome": "Sympla",
+   "categoria": "instituicao",
+   "municipio": "Pará (estadual)",
+   "instagram": null,
+   "site": "https://www.sympla.com.br/",
+   "tipo_conteudo": [
+    "Eventos com inscrição e ingresso"
+   ],
+   "confiabilidade": "plataforma",
+   "ativo": true,
+   "ultima_verificacao": null
+  }
+ ],
+ "pendencias": [
+  "Instagram das secretarias de cultura e turismo de cada cidade",
+  "Instagram oficial das prefeituras de Marituba, Benevides, Santa Bárbara, Santa Izabel, Castanhal e Salinópolis",
+  "Estrutura da Secretaria de Cultura e Turismo de Salinópolis",
+  "Veículos menores de cada município",
+  "Produtores independentes e casas de eventos por cidade",
+  "Ampliar para Icoaraci, Outeiro e Cotijuba"
+ ],
+ "regras": {
+  "nao_inventar_instagram": true,
+  "validar_links": true,
+  "registrar_data_verificacao": true,
+  "priorizar_fontes_oficiais": true,
+  "identificar_municipio_de_cada_evento": true,
+  "evitar_eventos_duplicados": true,
+  "so_conta_como_evento": "atividade presencial com data ou período definido"
+ }
+}
