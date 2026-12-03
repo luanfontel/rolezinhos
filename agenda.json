@@ -1172,6 +1172,42 @@
    "sit": "p",
    "t": "Wildcats Party: especial High School Musical",
    "vibe": "b"
+  },
+  {
+   "id": "pokeroom-sescdoca-20261205",
+   "bairro": "",
+   "cat": "geek",
+   "d": "Encontro da comunidade Pokémon organizado pelo @pokeroompa, a partir das 9h: jogos de TCG Pokémon, trocas de cartas, área de leitura, games freeplay, espaço para colecionáveis, board games e o card game Joano.",
+   "data": "2026-12-05",
+   "fechado": true,
+   "fonte": "https://www.instagram.com/p/DgY3WxGBQwM/",
+   "fonteNome": "@pokeroompa",
+   "g": "Pokémon TCG",
+   "hora": "9h",
+   "lugar": "SESC Doca",
+   "preco": "Confira",
+   "sit": "a",
+   "t": "Sala PokéROOM no SESC Doca",
+   "vibe": "b",
+   "img": "ev/ig_DgY3WxGBQwM.jpg"
+  },
+  {
+   "id": "corujaogeek-joano-20261219",
+   "bairro": "",
+   "cat": "geek",
+   "d": "O maior torneio de Joano, jogo de cartas criado na Amazônia, dentro do 3º Corujão Geek, edição de Natal. Check-in às 22h, com entrega dos kits de treinador. Quem ainda não joga pode acompanhar as partidas e conhecer o jogo. Ingressos pelo link na bio do @corujao.geek.",
+   "data": "2026-12-19",
+   "fechado": true,
+   "fonte": "https://www.instagram.com/p/DgYPWmusMAX/",
+   "fonteNome": "@corujao.geek",
+   "g": "Card game",
+   "hora": "22h",
+   "lugar": "Pérola Recepções",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "3º Corujão Geek: torneio de Joano",
+   "vibe": "b",
+   "img": "ev/ig_DgYPWmusMAX.jpg"
   }
  ],
  "meta": {

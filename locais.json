@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-03",
- "total": 61,
+ "total": 68,
  "locais": [
   {
    "id": "loc01",
@@ -3266,6 +3266,382 @@
     "instagram",
     "site",
     "atividades"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc62",
+   "nome": "EXP Card Store",
+   "descricao": "Espaço de card games (TCG) no Umarizal, associado a torneios, eventos e encontros de jogadores, de iniciantes a competitivos.",
+   "cidade": "Belém",
+   "bairro": "Umarizal",
+   "endereco": "Rua Bernal do Couto, 1296",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=EXP+Card+Store+Belem",
+   "telefone": "(11) 99347-0004",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Segundo a lista: nota 4,8/5 em 117 avaliações. O telefone tem DDD 11 e a própria lista pede para confirmar. Jogos a confirmar (Pokémon, Magic, Yu-Gi-Oh! e outros). Confirmar funcionamento, dias, horários e programação antes de recomendar uma visita.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "confirmar telefone",
+    "jogos",
+    "agenda de torneios"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc63",
+   "nome": "Supra Cards",
+   "descricao": "Ponto de encontro da comunidade TCG na Marambaia, com partidas e atividades para jogadores e colecionadores.",
+   "cidade": "Belém",
+   "bairro": "Marambaia",
+   "endereco": "Rua E, 38A",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos",
+    "Pokémon TCG"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supra+Cards+Belem",
+   "telefone": "(91) 2121-8752",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Segundo a lista: nota 4,9/5 em 28 avaliações. Confirmar funcionamento, dias, horários e programação antes de recomendar uma visita.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "agenda de partidas"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc64",
+   "nome": "Lontra Oriental Card Games TCG",
+   "descricao": "Espaço para jogar, conhecer outros jogadores e participar da comunidade de card games em Maracangalha.",
+   "cidade": "Belém",
+   "bairro": "Maracangalha",
+   "endereco": "Rua Doze, nº 01, Box C",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lontra+Oriental+Card+Games+TCG+Belem",
+   "telefone": "(91) 98296-9986",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Segundo a lista: nota 4,8/5 em 17 avaliações. Atende jogadores casuais e competitivos. O número é também WhatsApp. Confirmar funcionamento, dias, horários e programação antes de recomendar uma visita.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram oficial",
+    "jogos"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc65",
+   "nome": "Universo Geek",
+   "descricao": "Comunidade de jogadores de card games em Val-de-Cans, com trocas e atividades ligadas ao Pokémon TCG e ao Yu-Gi-Oh!.",
+   "cidade": "Belém",
+   "bairro": "Val-de-Cans",
+   "endereco": "Conjunto Providência, Avenida Norte, entre Rua 12 e Alameda Providência",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos",
+    "Pokémon TCG",
+    "Yu-Gi-Oh!"
+   ],
+   "instagram_url": "https://www.instagram.com/universogeekpa/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Universo+Geek+Belem",
+   "telefone": "(91) 98817-7490",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Também aparece com o canal no YouTube Reino dos Duelistas Pará e página no Facebook (facebook.com/universogeek). O Instagram foi informado na lista e não foi aberto pelo app. Confirmar funcionamento, dias, horários e programação antes de recomendar uma visita.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "verificar perfil no Instagram",
+    "agenda de eventos e trocas"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc66",
+   "nome": "Universo Pokémon",
+   "descricao": "Espaço da comunidade Pokémon TCG na Cremação, com encontros e atividades de liga.",
+   "cidade": "Belém",
+   "bairro": "Cremação",
+   "endereco": "Travessa Quintino Bocaiúva, 2692",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos",
+    "Pokémon TCG"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Universo+Pok%C3%A9mon+Belem",
+   "telefone": "(91) 99322-1842",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "operation_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Já constou entre os estabelecimentos participantes da Liga Pokémon, segundo a lista. Não há confirmação de que continua nesse endereço e com essa programação. Confirmar funcionamento, dias, horários e programação antes de recomendar uma visita.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar se continua operando",
+    "instagram oficial",
+    "agenda da liga"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc67",
+   "nome": "HIT Legends TCG",
+   "descricao": "Espaço de TCG em Nazaré, ligado às aulas e encontros de Pokémon TCG da Hit Legends Academy.",
+   "cidade": "Belém",
+   "bairro": "Nazaré",
+   "endereco": "Avenida Comandante Brás de Aguiar, 492, lojas 04 e 06",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos",
+    "Pokémon TCG"
+   ],
+   "instagram_url": "https://www.instagram.com/hitlegendsbelem/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HIT+Legends+TCG+Belem",
+   "telefone": "(91) 8539-3302",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "operation_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "A lista informa empresa registrada em setembro de 2026 (e-mail: contato@hitlegendstcg.com.br). O telefone veio com 8 dígitos, como cadastrado. A agenda do app lista as aulas da Hit Legends Academy neste mesmo endereço (Av. Brás de Aguiar, 492). Confirmar funcionamento, dias, horários e programação antes de recomendar uma visita.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar abertura efetiva",
+    "confirmar telefone"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc68",
+   "nome": "Nível 99 Geek Store",
+   "descricao": "Espaço de cultura pop e card games no Shopping Bosque Grão-Pará, com Pokémon, Yu-Gi-Oh! e eventos.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": "Shopping Bosque Grão-Pará, piso L2, loja 247",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço de jogos",
+   "categorias_secundarias": [
+    "Card games",
+    "TCG"
+   ],
+   "tipos_de_role": [
+    "TCG",
+    "Card games",
+    "Encontros sociais",
+    "Eventos temáticos",
+    "Pokémon TCG",
+    "Yu-Gi-Oh!"
+   ],
+   "instagram_url": "https://www.instagram.com/nivel99geekstore/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=N%C3%ADvel+99+Geek+Store+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/telefone/atividades",
+     "origem": "Lista do usuário (base de lojas e espaços de TCG, dez/2026). Dados não verificados pelo app."
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Dados vindos de um diretório de cultura pop. O telefone divulgado ((91) 99234-5678) parece sequência de teste e não foi cadastrado. Instagram informado na lista e não aberto pelo app. Confirmar se a unidade existe e opera antes de recomendar.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "confirmar existência da unidade",
+    "telefone",
+    "bairro",
+    "verificar perfil no Instagram"
    ],
    "correcoes": []
   }
