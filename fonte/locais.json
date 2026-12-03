@@ -3781,7 +3781,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_69.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Isaac%20Ananindeua%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -3834,7 +3839,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_70.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Para%C3%ADso%20da%20Fam%C3%ADlia%20Ananindeua%20PA"
+   },
    "pendencias": [
     "confirmar bairro e número",
     "coordenadas",
@@ -3985,7 +3995,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_73.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Parque%20dos%20Igarap%C3%A9s%20Bel%C3%A9m%20PA"
+   },
    "pendencias": [
     "valor da entrada",
     "horário"
@@ -4147,7 +4162,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_76.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Floresta%20Park%20Balne%C3%A1rio%20e%20Restaurante%20Marituba%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -4200,7 +4220,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_77.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Para%C3%ADso%20das%20Pedras%20Marituba%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -4361,7 +4386,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_80.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Alvorada%20Benevides%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -4414,7 +4444,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_81.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Ideias%20Benevides%20PA"
+   },
    "pendencias": [
     "endereço",
     "horário e valor"
@@ -4770,7 +4805,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_88.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Lagoinha%20Santa%20B%C3%A1rbara%20do%20Par%C3%A1%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -4819,7 +4859,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_89.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Meu%20Xod%C3%B3%20Santa%20B%C3%A1rbara%20do%20Par%C3%A1%20PA"
+   },
    "pendencias": [
     "confirmar se funciona",
     "valor atual",
@@ -4873,7 +4918,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_90.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Caraparu%20Santa%20Izabel%20do%20Par%C3%A1%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -4926,7 +4976,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_91.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Porto%20de%20Minas%20Santa%20Izabel%20do%20Par%C3%A1%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -4980,7 +5035,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_92.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Eco%20Park%20Ouro%20Branco%20Santa%20Izabel%20do%20Par%C3%A1%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -5085,7 +5145,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_94.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20do%20Hirley%20e%20Piscicultura%20Estrela%20Dalva%20Castanhal%20PA"
+   },
    "pendencias": [
     "coordenadas",
     "confirmar horário e valor"
@@ -5184,7 +5249,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_96.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Encontro%20das%20%C3%81guas%20Castanhal%20PA"
+   },
    "pendencias": [
     "instagram oficial",
     "coordenadas",
@@ -5235,7 +5305,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_97.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=S%C3%ADtio%20Odnumiar%20Castanhal%20PA"
+   },
    "pendencias": [
     "endereço",
     "verificar perfil no Instagram",
@@ -5386,7 +5461,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_100.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Club%20N%C3%A1utico%20Castanhal%20Castanhal%20PA"
+   },
    "pendencias": [
     "endereço completo",
     "regras de acesso",
@@ -22698,7 +22778,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_491.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20A%20Lagoa%20Azul%20Castanhal%20PA"
+   },
    "pendencias": [
     "endereço e coordenadas",
     "horário e valores"
@@ -22741,7 +22826,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_492.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio%20Kikuchi%20Castanhal%20PA"
+   },
    "pendencias": [
     "endereço e coordenadas",
     "horário e valores"
@@ -23812,7 +23902,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_517.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=S%C3%ADtio%20Cara%C3%BA%20Bragan%C3%A7a%20PA"
+   },
    "pendencias": [
     "endereço e coordenadas",
     "horário e valores"
@@ -24449,7 +24544,12 @@
    "pl_id": null,
    "unidade_de": null,
    "relacionados": [],
-   "foto": null,
+   "foto": {
+    "arquivo": "img/loc_532.jpg",
+    "credito": "Foto de usuário no Google Maps",
+    "licenca": "Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Rancho%20Cuiarana%20Salin%C3%B3polis%20PA"
+   },
    "pendencias": [
     "endereço e coordenadas",
     "horário e valores"
