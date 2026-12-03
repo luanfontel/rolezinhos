@@ -1,0 +1,38 @@
+# Rolêzinhos: notas para o Claude
+
+App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framework.
+
+## Onde está cada coisa
+- `fonte/roles-em-belem.html`: **o código do app. Edite só este arquivo.**
+- `fonte/eventos.json`: agenda real (eventos coletados de perfis públicos).
+- `fonte/locais.json`: base de 34 locais.
+- `fonte/build.py`: gera `index.html`, `agenda.json` e `locais.json` na raiz.
+- `img/` (fotos de lugares, logo `img/logo-h.webp`) e `ev/` (flyers): ficam na raiz e são usados pelos dois destinos.
+- `fonte/historico/`: scripts de alterações antigas, só para consulta.
+- **Não edite `index.html` à mão:** é gerado pelo build.
+
+## Fluxo de trabalho
+1. Edite `fonte/roles-em-belem.html`.
+2. Rode `python3 fonte/build.py` na raiz do repositório.
+3. Teste localmente com `python3 -m http.server 8798` e abra http://localhost:8798/?v=N. Mude o `v` para furar o cache.
+4. Commit e push na `main`. O GitHub Pages publica em https://luanfontel.github.io/rolezinhos/ em ~1 min.
+5. (Opcional) Atualize o artifact do claude.ai, slug `f2b1261f-1048-4ee2-9d00-de36997dd17a`:
+   - Use `publish_files` em modo patch: `fonte/roles-em-belem.html` como `index.html`, mais as imagens alteradas em `img/...`.
+   - Lá o app lê eventos e perfis do `db` do artifact. No GitHub Pages ele lê `agenda.json`.
+
+## Detalhes do código
+- **Estado:** fica no localStorage `roles-v2` (objeto `ST`, padrões em `DEF`).
+- **Funções úteis:**
+  - Texto e preço: `nrm()` normaliza texto; `esc()` escapa HTML; `entrada(preco)` lê o valor da entrada; `CONSUMO=30`.
+  - Busca: `parseQ` e `nearEv` (se não tiver hoje, mostra os próximos dias); `byDay` agrupa por Hoje/Amanhã/...
+  - Explorar: faixas de preço em `TIERS` ($ verde até 💎 Exclusivo).
+  - Convites: `renderChat`. Só convite com 👍/👎 e lembrete (.ics / Google Agenda). Os contatos são simulados.
+- **Login Google:** `FB_CONFIG=null`. Para ativar, o dono cria um projeto no Firebase e cola o firebaseConfig ali. A senha nunca é salva.
+
+## Regras do dono
+- Não invente eventos, nomes, endereços ou preços. Preço incerto fica como "confira".
+- Sem APIs privadas do Instagram, e sem curtir, seguir ou mandar mensagem por lá.
+- Nada de force push. Não mude visibilidade nem configurações do repositório.
+- Commits com autor `luanfontel <123702521+luanfontel@users.noreply.github.com>`.
+- Títulos dos cards em negrito, o resto do texto normal. Texto sempre dentro do card.
+- Nos resultados de busca, os resultados vêm primeiro, logo abaixo dos filtros escolhidos.

@@ -1,0 +1,1958 @@
+{
+ "atualizadoEm": "2026-12-02",
+ "total": 34,
+ "locais": [
+  {
+   "id": "loc01",
+   "nome": "Complexo Porto Futuro",
+   "descricao": "Complexo público na orla do Reduto com parque urbano, gastronomia, exposições e feiras. Inclui o Porto Futuro II, com o Museu das Amazônias.",
+   "cidade": "Belém",
+   "bairro": "Reduto",
+   "endereco": null,
+   "latitude": -1.44201,
+   "longitude": -48.49447,
+   "categoria_principal": "Espaço turístico",
+   "categorias_secundarias": [
+    "Espaço cultural",
+    "Complexo gastronômico",
+    "Parque público"
+   ],
+   "tipos_de_role": [
+    "Gastronomia",
+    "Exposição",
+    "Feira",
+    "Cultura",
+    "Passeio",
+    "Caminhada",
+    "Ciclismo",
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/portofuturo.oficial/",
+   "site_url": "https://complexoportofuturo.com.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Complexo+Porto+Futuro%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria/site/instagram",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "referência oficial",
+     "origem": "https://www.secult.pa.gov.br/projeto/24/espacos-secult"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): perfil 'Complexo Porto Futuro', ~30 mil seguidores"
+    },
+    {
+     "campo": "site_url",
+     "origem": "Site respondeu (HTTP 200) em 02/12/2026"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "Recomendação única para o passeio: Parque Urbano (loc16) e Porto Futuro II (loc06) são áreas deste complexo e não aparecem como cards separados.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 29,
+   "unidade_de": null,
+   "relacionados": [
+    "loc06",
+    "loc16",
+    "pl21"
+   ],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc02",
+   "nome": "Estação das Docas",
+   "descricao": "Armazéns do porto restaurados na baía do Guajará, com restaurantes, música, feiras, exposições e passeios.",
+   "cidade": "Belém",
+   "bairro": "Campina",
+   "endereco": null,
+   "latitude": -1.44861,
+   "longitude": -48.49999,
+   "categoria_principal": "Espaço turístico",
+   "categorias_secundarias": [
+    "Complexo gastronômico",
+    "Espaço cultural"
+   ],
+   "tipos_de_role": [
+    "Gastronomia",
+    "Música ao vivo",
+    "Feira",
+    "Exposição",
+    "Passeio",
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/estacaodasdocas/",
+   "site_url": "https://www.estacaodasdocas.com/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o+das+Docas%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria/site",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) · https://estacaodasdocas.com/"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): perfil 'Estação das Docas', ~112 mil seguidores"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 2,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": [
+    "Instagram não estava na lista; encontrado @estacaodasdocas"
+   ]
+  },
+  {
+   "id": "loc03",
+   "nome": "Vila Container",
+   "descricao": "Complexo cultural e gastronômico montado em contêineres, com bares, restaurantes, DJs e eventos.",
+   "cidade": "Belém",
+   "bairro": "Nazaré",
+   "endereco": "Av. Gov. Magalhães Barata, 62",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Complexo gastronômico",
+   "categorias_secundarias": [
+    "Espaço cultural"
+   ],
+   "tipos_de_role": [
+    "Gastronomia",
+    "Música ao vivo",
+    "Eventos temáticos",
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/vila.container/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vila+Container+Belem+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria/bairro",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "endereco/instagram_url/horário",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): @vila.container, ~50 mil seguidores, bio 'Complexo cultural estruturado em containers', Av Gov Magalhães Barata 62, Belém, CEP 66060-281"
+    },
+    {
+     "campo": "programação gratuita pontual",
+     "origem": "https://diariodopara.com.br/belem/vila-container-promove-programacao-gratuita-para-quem-vai-ficar-em-belem-nas-ferias/"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Bio do perfil oficial: aberto de 08h às 00h, horário varia por empreendimento (confira antes). Já teve programação gratuita em datas específicas (Diário do Pará), sem agenda fixa confirmada.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": {
+    "arquivo": "img/loc_03.jpg",
+    "credito": "@vila.container",
+    "licenca": "Instagram",
+    "url": "https://www.instagram.com/p/DgDkztyzBUK/"
+   },
+   "pendencias": [],
+   "correcoes": [
+    "Instagram da lista (@vilacontainer) é um perfil vazio sem posts; o oficial é @vila.container"
+   ]
+  },
+  {
+   "id": "loc04",
+   "nome": "Jardim Carambolada",
+   "descricao": "Jardim e viveiro que recebe feiras gastronômicas, temáticas e de artesanato de forma pontual.",
+   "cidade": "Belém",
+   "bairro": "Marco",
+   "endereco": "Travessa Mauriti, 2890",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Jardim e espaço verde",
+   "categorias_secundarias": [
+    "Mercado e feira"
+   ],
+   "tipos_de_role": [
+    "Feira",
+    "Gastronomia",
+    "Artesanato",
+    "Eventos temáticos"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jardim+Carambolada+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url (vazio)",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): @jardimcarambolada sem perfil; @carambolada com 0 posts"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Não é casa de eventos permanente: as feiras são pontuais (observação da lista). Endereço vem só da lista e não foi confirmado.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram",
+    "endereço"
+   ],
+   "correcoes": [
+    "@jardimcarambolada não existe no Instagram; nenhum perfil oficial encontrado"
+   ]
+  },
+  {
+   "id": "loc05",
+   "nome": "Kosei Home",
+   "descricao": "Instituição de longa permanência para idosos e Grupo Ikigai que organiza festivais de cultura japonesa, como a Feira do Japão e o Natsu Matsuri.",
+   "cidade": "Ananindeua",
+   "bairro": "Cidade Nova",
+   "endereco": "Cidade Nova IV, Tv. SN 3, nº 753",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Complexo gastronômico"
+   ],
+   "tipos_de_role": [
+    "Cultura",
+    "Feira",
+    "Gastronomia",
+    "Eventos temáticos"
+   ],
+   "instagram_url": "https://www.instagram.com/kosei.home/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kosei+Home+Ananindeua+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/cidade/categoria",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "endereco/instagram_url/descrição",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): @kosei.home, bio 'Instituição de Longa Permanência para Idosos & Grupo Ikigai Vida Ativa', Cidade nova IV, Tv. SN 3, N°753 Ananindeua; destaques 'Feira do Japão' e 'NATSU MATSURI'"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Não é um espaço aberto todo dia: os festivais acontecem em datas específicas (perfil @festivaiskoseihome, citado na bio). Siga o perfil para as datas.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": {
+    "arquivo": "img/loc_05.jpg",
+    "credito": "@kosei.home",
+    "licenca": "Instagram",
+    "url": "https://www.instagram.com/p/Ddolam7EX6U/"
+   },
+   "pendencias": [],
+   "correcoes": [
+    "Instagram da lista (@koseihome) é de uma construtora no Japão; o correto é @kosei.home"
+   ]
+  },
+  {
+   "id": "loc06",
+   "nome": "Complexo Porto Futuro II",
+   "descricao": "Área do Complexo Porto Futuro com o Museu das Amazônias, a Caixa Cultural, o Parque de Bioeconomia, gastronomia e orla.",
+   "cidade": "Belém",
+   "bairro": "Reduto",
+   "endereco": null,
+   "latitude": -1.44392,
+   "longitude": -48.49541,
+   "categoria_principal": "Espaço turístico",
+   "categorias_secundarias": [
+    "Espaço cultural",
+    "Complexo gastronômico"
+   ],
+   "tipos_de_role": [
+    "Exposição",
+    "Cultura",
+    "Gastronomia",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/portofuturo.oficial/",
+   "site_url": "https://complexoportofuturo.com.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Complexo+Porto+Futuro+II%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Unidade do Complexo Porto Futuro (loc01). No app aparece dentro do card do Porto Futuro e do Museu das Amazônias, sem recomendação duplicada.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 21,
+   "unidade_de": "loc01",
+   "relacionados": [
+    "pl21",
+    "loc16"
+   ],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc07",
+   "nome": "Hangar Convenções e Feiras da Amazônia",
+   "descricao": "Centro de convenções que recebe feiras, congressos, exposições, festivais e grandes eventos, como a Feira Pan-Amazônica do Livro.",
+   "cidade": "Belém",
+   "bairro": "Marco",
+   "endereco": "Av. Dr. Freitas, s/n",
+   "latitude": -1.42193,
+   "longitude": -48.45621,
+   "categoria_principal": "Centro de convenções",
+   "categorias_secundarias": [
+    "Centro de eventos"
+   ],
+   "tipos_de_role": [
+    "Feira",
+    "Festival",
+    "Exposição",
+    "Eventos temáticos"
+   ],
+   "instagram_url": "https://www.instagram.com/hangar_pa/",
+   "site_url": "https://hangarpa.com.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hangar+Conven%C3%A7%C3%B5es+e+Feiras+da+Amaz%C3%B4nia%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/site/instagram",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Hangar Centro de Convenções da Amazônia', ~43 mil seguidores"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Coordenadas da foto no Wikimedia Commons (aproximadas)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Só abre com evento. Equipamento do governo do estado.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": {
+    "arquivo": "img/loc_07.jpg",
+    "credito": "Túllio F",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:26%C2%B0_Feira_Pan-Amaz%C3%B4nica_6.jpg"
+   },
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc08",
+   "nome": "Centenário Centro de Convenções",
+   "descricao": "Centro de convenções para congressos, feiras, encontros e grandes eventos.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de convenções",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Feira",
+    "Eventos temáticos",
+    "Encontros sociais"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Centenario+Centro+de+Convencoes+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "nome completo",
+     "origem": "https://www.skyscanner.co.za/hotels/brazil/belem-hotels/near-centenario-centro-de-convencoes-da-assembleia-de-deus-em-belem/pl-219514167"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Resultados de busca o chamam de 'Centenário Centro de Convenções da Assembleia de Deus em Belém'. Endereço não confirmado.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram",
+    "endereço",
+    "bairro"
+   ],
+   "correcoes": [
+    "@centenariooficial é de um time de futebol (Centenario F.C), não do centro de convenções"
+   ]
+  },
+  {
+   "id": "loc09",
+   "nome": "Centur — Fundação Cultural do Pará",
+   "descricao": "Centro cultural com exposições, apresentações, oficinas, biblioteca e o Cine Líbero Luxardo.",
+   "cidade": "Belém",
+   "bairro": "Nazaré",
+   "endereco": "Av. Gentil Bittencourt, 650",
+   "latitude": -1.4564,
+   "longitude": -48.48632,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Exposição",
+    "Cinema",
+    "Teatro",
+    "Feira",
+    "Cultura"
+   ],
+   "instagram_url": "https://www.instagram.com/fundacaoculturalpa/",
+   "site_url": "https://www.secult.pa.gov.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Centur+%E2%80%94+Funda%C3%A7%C3%A3o+Cultural+do+Par%C3%A1%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/site",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Fundação Cultural do Pará', ~53 mil seguidores"
+    },
+    {
+     "campo": "programação recorrente",
+     "origem": "palcobelem.com.br (programação semanal do Cine Líbero Luxardo)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": true,
+   "entrada_gratuita": true,
+   "observacoes": "Programação recorrente: sessões semanais do Cine Líbero Luxardo (divulgadas no Palco Belém).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 32,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": [
+    "Instagram da lista (@fcpara) é uma conta pessoal sem relação; o oficial é @fundacaoculturalpa"
+   ]
+  },
+  {
+   "id": "loc10",
+   "nome": "Centro de Convenções Benedito Nunes",
+   "descricao": "Centro de convenções da UFPA para congressos, seminários e eventos acadêmicos e culturais.",
+   "cidade": "Belém",
+   "bairro": "Guamá",
+   "endereco": "Rua Augusto Corrêa, 01 (campus da UFPA)",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de convenções",
+   "categorias_secundarias": [
+    "Espaço cultural"
+   ],
+   "tipos_de_role": [
+    "Cultura",
+    "Eventos temáticos"
+   ],
+   "instagram_url": null,
+   "site_url": "https://www.portal.ufpa.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Centro+de+Convencoes+Benedito+Nunes+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "foto",
+     "origem": "Wikimedia Commons"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Agenda pública não verificada: confira os eventos no portal da UFPA.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": {
+    "arquivo": "img/loc_10.jpg",
+    "credito": "Hallel",
+    "licenca": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Centro_de_Conven%C3%A7%C3%B5es_da_UFPa.JPG"
+   },
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc11",
+   "nome": "Complexo de Eventos da Assembleia Paraense",
+   "descricao": "Complexo de eventos do clube Assembleia Paraense, com festas, shows, eventos sociais e encontros.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Música ao vivo",
+    "Festival",
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/assembleiaparaense/",
+   "site_url": "https://www.assembleiaparaense.com.br/para-voce/complexo-de-eventos/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Complexo+de+Eventos+da+Assembleia+Paraense%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria/site/instagram",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Assembléia Paraense', ~69 mil seguidores"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Clube privado: só vale como rolê quando há evento aberto ao público com ingresso.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc12",
+   "nome": "Belém Hall Eventos",
+   "descricao": "Espaço de eventos no Umarizal.",
+   "cidade": "Belém",
+   "bairro": "Umarizal",
+   "endereco": "Rua Antônio Barreto, 1176",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Belem+Hall+Eventos",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "operation_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Funcionamento atual e programação aberta ao público não confirmados. O 'site' da lista era um link de busca do Google e foi descartado.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "site",
+    "instagram",
+    "funcionamento"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc13",
+   "nome": "Espaço Náutico Marine Club",
+   "descricao": "Espaço de shows e eventos à beira-rio, com shows, festivais e grandes festas.",
+   "cidade": "Belém",
+   "bairro": "Guamá",
+   "endereco": "Av. Bernardo Sayão, 5232",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Música ao vivo",
+    "Festival"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marine+Club+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/categoria",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "shows",
+     "origem": "https://www.oliberal.com/cultura/musica/edicao-de-10-anos-do-marine-sunset-reune-suel-e-thiaguinho-sorriso-maroto-1.1179614"
+    },
+    {
+     "campo": "local de shows",
+     "origem": "https://www.songkick.com/venues/2379929-espaco-nautico-marine-club"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Recebe shows com ingresso (ex.: Marine Sunset, noticiado pelo O Liberal). Só abre com evento.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "instagram"
+   ],
+   "correcoes": [
+    "@marineclubbelem não existe; @marine.club tem 13 seguidores e não foi possível confirmar que é o mesmo local"
+   ]
+  },
+  {
+   "id": "loc14",
+   "nome": "Parque da Residência",
+   "descricao": "Parque histórico da antiga residência dos governadores, com jardins, atividades culturais e apresentações.",
+   "cidade": "Belém",
+   "bairro": "São Brás",
+   "endereco": "Av. Gov. Magalhães Barata, 830",
+   "latitude": -1.45232,
+   "longitude": -48.47325,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [
+    "Espaço cultural"
+   ],
+   "tipos_de_role": [
+    "Passeio",
+    "Natureza",
+    "Cultura",
+    "Fotografia"
+   ],
+   "instagram_url": "https://www.instagram.com/secultpara/",
+   "site_url": "https://www.secult.pa.gov.br/espacosecultpag/20/parques/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+da+Resid%C3%AAncia%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Secult Pará', ~119 mil seguidores"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "Instagram é o institucional da Secult Pará, não exclusivo do parque.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 30,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc15",
+   "nome": "Parque da Cidade",
+   "descricao": "Parque urbano com espaço para corrida, ciclismo, skate, esportes, gastronomia e lazer.",
+   "cidade": "Belém",
+   "bairro": "Marco",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Corrida",
+    "Ciclismo",
+    "Esporte",
+    "Gastronomia",
+    "Passeio",
+    "Encontros sociais"
+   ],
+   "instagram_url": null,
+   "site_url": "https://www.secult.pa.gov.br/espacosecultpag/20/parques/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+da+Cidade+Belem+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "bairro",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 35,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "coordenadas"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc16",
+   "nome": "Parque Urbano Belém Porto Futuro",
+   "descricao": "Parque urbano do Complexo Porto Futuro, com caminhada, ciclismo, lazer, eventos e convivência.",
+   "cidade": "Belém",
+   "bairro": "Reduto",
+   "endereco": null,
+   "latitude": -1.44201,
+   "longitude": -48.49447,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Caminhada",
+    "Ciclismo",
+    "Passeio",
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/portofuturo.oficial/",
+   "site_url": "https://www.secult.pa.gov.br/espacosecultpag/20/parques/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+Urbano+Bel%C3%A9m+Porto+Futuro%2C+Bel%C3%A9m+-+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Gerado: busca no Google Maps pelo nome (não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "Área do Complexo Porto Futuro (loc01). Não confundir com o Porto Futuro II (loc06).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 29,
+   "unidade_de": "loc01",
+   "relacionados": [
+    "loc06"
+   ],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc17",
+   "nome": "Parque Estadual do Utinga",
+   "descricao": "Parque ambiental com trilhas, lagos, corrida, ciclismo e contato com a natureza.",
+   "cidade": "Belém",
+   "bairro": "Curió-Utinga",
+   "endereco": null,
+   "latitude": -1.42417,
+   "longitude": -48.44583,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Corrida",
+    "Ciclismo",
+    "Caminhada",
+    "Natureza",
+    "Fotografia"
+   ],
+   "instagram_url": null,
+   "site_url": "https://www.parquedoutinga.com.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+Estadual+do+Utinga+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "bairro",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 12,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": [
+    "Nenhum Instagram oficial confirmado: @parquedoutinga está vazio e @parqueestadualdoutinga é um perfil de fãs"
+   ]
+  },
+  {
+   "id": "loc18",
+   "nome": "Mangal das Garças",
+   "descricao": "Parque ecológico e turístico com garças, borboletário, mirante e restaurante à beira do rio.",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": null,
+   "latitude": -1.46509,
+   "longitude": -48.50577,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [
+    "Espaço turístico"
+   ],
+   "tipos_de_role": [
+    "Natureza",
+    "Gastronomia",
+    "Passeio",
+    "Fotografia"
+   ],
+   "instagram_url": "https://www.instagram.com/mangaldasgarcas/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mangal+das+Garcas+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Mangal das Garças', ~57 mil seguidores"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 6,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc19",
+   "nome": "Bosque Rodrigues Alves",
+   "descricao": "Jardim botânico com mata amazônica no meio da cidade, passeios e educação ambiental.",
+   "cidade": "Belém",
+   "bairro": "Marco",
+   "endereco": null,
+   "latitude": -1.43025,
+   "longitude": -48.45645,
+   "categoria_principal": "Jardim e espaço verde",
+   "categorias_secundarias": [
+    "Parque público"
+   ],
+   "tipos_de_role": [
+    "Passeio",
+    "Natureza",
+    "Caminhada"
+   ],
+   "instagram_url": null,
+   "site_url": "https://semma.belem.pa.gov.br/bosque/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bosque+Rodrigues+Alves+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "bairro",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": false,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": false,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 15,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc20",
+   "nome": "Portal da Amazônia",
+   "descricao": "Orla pública para caminhada, bicicleta, encontros, lazer e eventos populares.",
+   "cidade": "Belém",
+   "bairro": "Jurunas",
+   "endereco": null,
+   "latitude": -1.47051,
+   "longitude": -48.50496,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Caminhada",
+    "Ciclismo",
+    "Encontros sociais",
+    "Passeio"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Portal+da+Amazonia+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "bairro",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 13,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc21",
+   "nome": "Praça da República",
+   "descricao": "Praça central com feira de artesanato, encontros, passeios e apresentações.",
+   "cidade": "Belém",
+   "bairro": "Campina",
+   "endereco": null,
+   "latitude": -1.45176,
+   "longitude": -48.49475,
+   "categoria_principal": "Parque público",
+   "categorias_secundarias": [
+    "Espaço cultural",
+    "Mercado e feira"
+   ],
+   "tipos_de_role": [
+    "Artesanato",
+    "Feira",
+    "Passeio",
+    "Encontros sociais",
+    "Cultura"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praca+da+Republica+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "programação recorrente (feira aos domingos)",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": true,
+   "entrada_gratuita": true,
+   "observacoes": "Feira de artesanato aos domingos (base do app).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 8,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc22",
+   "nome": "Complexo do Ver-o-Peso",
+   "descricao": "Mercado público e feira na beira da baía, com comida regional, ervas, açaí e peixe.",
+   "cidade": "Belém",
+   "bairro": "Campina",
+   "endereco": null,
+   "latitude": -1.45222,
+   "longitude": -48.50361,
+   "categoria_principal": "Mercado e feira",
+   "categorias_secundarias": [
+    "Espaço turístico",
+    "Complexo gastronômico"
+   ],
+   "tipos_de_role": [
+    "Gastronomia",
+    "Feira",
+    "Cultura",
+    "Passeio",
+    "Fotografia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Complexo+do+Ver+o+Peso+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram (descartado)",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante)"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": true,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 1,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": [
+    "@veropesodaculturaparaense é o perfil pessoal de um criador de conteúdo, não um perfil oficial do mercado; não foi usado como Instagram oficial"
+   ]
+  },
+  {
+   "id": "loc23",
+   "nome": "Teatro Gasômetro",
+   "descricao": "Teatro e espaço cultural da Secult com espetáculos, shows e apresentações.",
+   "cidade": "Belém",
+   "bairro": "São Brás",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Teatro",
+    "Música ao vivo",
+    "Cultura"
+   ],
+   "instagram_url": "https://www.instagram.com/secultpara/",
+   "site_url": "https://www.secult.pa.gov.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Gasometro+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Site e Instagram são institucionais da Secult Pará. Endereço não confirmado.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc24",
+   "nome": "Theatro da Paz",
+   "descricao": "Teatro histórico com óperas, concertos, espetáculos e visitas guiadas.",
+   "cidade": "Belém",
+   "bairro": "Campina",
+   "endereco": null,
+   "latitude": -1.45303,
+   "longitude": -48.49368,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Espaço turístico"
+   ],
+   "tipos_de_role": [
+    "Teatro",
+    "Música ao vivo",
+    "Dança",
+    "Cultura",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/theatrodapazoficial/",
+   "site_url": "https://theatrodapaz.com.br/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Theatro+da+Paz+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Theatro da Paz', ~81 mil seguidores"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": false,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 7,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": [
+    "Instagram não estava na lista; encontrado @theatrodapazoficial"
+   ]
+  },
+  {
+   "id": "loc25",
+   "nome": "Casa das Onze Janelas",
+   "descricao": "Casarão do século XVIII com arte contemporânea, exposições e gastronomia no entorno.",
+   "cidade": "Belém",
+   "bairro": "Cidade Velha",
+   "endereco": null,
+   "latitude": -1.455,
+   "longitude": -48.50577,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Espaço turístico"
+   ],
+   "tipos_de_role": [
+    "Exposição",
+    "Cultura",
+    "Fotografia",
+    "Gastronomia"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Casa+das+Onze+Janelas+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram (restaurante)",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Casa do Saulo | Belém • Onze Janelas'"
+    },
+    {
+     "campo": "latitude/longitude",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "entrada_gratuita",
+     "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": false,
+   "observacoes": "O Instagram da lista (@casadosauloonzejanelas) é do restaurante Casa do Saulo no complexo, não do espaço cultural.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "visita",
+   "pl_id": 4,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc26",
+   "nome": "Estação Cultural de Icoaraci",
+   "descricao": "Espaço cultural no distrito de Icoaraci com apresentações e atividades culturais.",
+   "cidade": "Belém",
+   "bairro": "Icoaraci",
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Cultura",
+    "Música ao vivo",
+    "Dança"
+   ],
+   "instagram_url": null,
+   "site_url": "https://www.secult.pa.gov.br/projeto/24/espacos-secult",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Estacao+Cultural+de+Icoaraci",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Fica no distrito de Icoaraci, perto das olarias do Paracuri (lugar 'Icoaraci e o Paracuri' no app).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "publico",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [
+    "pl14"
+   ],
+   "foto": null,
+   "pendencias": [
+    "endereço"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc27",
+   "nome": "Espaço Cultural Apoena",
+   "descricao": "Casa de música e cultura paraense com carimbó, shows, dança e gastronomia regional.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Complexo gastronômico"
+   ],
+   "tipos_de_role": [
+    "Música ao vivo",
+    "Dança",
+    "Cultura",
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/espacoculturalapoena/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Espaco+Cultural+Apoena+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria/instagram",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url/agenda",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Espaço Cultural Apoena', ~101 mil seguidores, posts semanais de agenda"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": true,
+   "entrada_gratuita": null,
+   "observacoes": "Agenda semanal de shows publicada no Instagram (eventos já aparecem no app). Tem extensão no centro histórico, a Casa Apoena (@_casaapoena).",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "bairro"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc28",
+   "nome": "Associação Pan-Amazônia Nipo-Brasileira",
+   "descricao": "Associação nipo-brasileira que realiza a Feira da Nipo, festivais e atividades de cultura japonesa.",
+   "cidade": "Belém",
+   "bairro": "São Brás",
+   "endereco": "Tv. 14 de Abril, 1128",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Espaço cultural",
+   "categorias_secundarias": [
+    "Mercado e feira"
+   ],
+   "tipos_de_role": [
+    "Feira",
+    "Cultura",
+    "Gastronomia",
+    "Eventos temáticos"
+   ],
+   "instagram_url": "https://www.instagram.com/nipobelem.apanb/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Associacao+Pan+Amazonia+Nipo+Brasileira+Belem",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço/bairro",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url/feiras",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Associação Pan Amazônia Nipo Brasileira', ~17 mil seguidores; posts da Feira da Nipo em out, nov e dez/2026"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": true,
+   "possui_programacao_recorrente": true,
+   "entrada_gratuita": null,
+   "observacoes": "Feira da Nipo em edições periódicas (perfil @feiradanipo). Não abre como atração diária.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "eventos",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [],
+   "correcoes": [
+    "Instagram não estava na lista; encontrado @nipobelem.apanb"
+   ]
+  },
+  {
+   "id": "loc29",
+   "nome": "Sítio Campo Belo",
+   "descricao": "Sítio para eventos ao ar livre: casamentos, aniversários e confraternizações.",
+   "cidade": "Ananindeua",
+   "bairro": "Guanabara",
+   "endereco": "Av. Ricardo Borges, 1700",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Sítio ou chácara",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais",
+    "Natureza"
+   ],
+   "instagram_url": "https://www.instagram.com/sitiocampobelo/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sitio+Campo+Belo+Ananindeua",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/bairro/categoria",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "endereco/instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Sítio Campo Belo Eventos', Avenida Ricardo Borges, 1700, Ananindeua"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": false,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Espaço de aluguel para eventos privados. Só aparece como rolê se houver evento aberto ao público.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": {
+    "arquivo": "img/loc_29.jpg",
+    "credito": "@sitiocampobelo",
+    "licenca": "Instagram",
+    "url": "https://www.instagram.com/p/Df15w2klmqx/"
+   },
+   "pendencias": [],
+   "correcoes": []
+  },
+  {
+   "id": "loc30",
+   "nome": "Chácara Cristina",
+   "descricao": "Chácara para casamentos, aniversários, formaturas e confraternizações.",
+   "cidade": "Ananindeua",
+   "bairro": "Maguari",
+   "endereco": "Av. Independência, Ramal do Capim, nº 4",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Sítio ou chácara",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais"
+   ],
+   "instagram_url": "https://www.instagram.com/chacaracristina/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chacara+Cristina+Ananindeua",
+   "telefone": "(91) 99836-8080 (WhatsApp do perfil)",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/endereço",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "instagram_url/telefone",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): ~15 mil seguidores, link de WhatsApp na bio"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": false,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Espaço de aluguel para eventos privados. Endereço vem só da lista; o perfil confirma Ananindeua.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço"
+   ],
+   "correcoes": [
+    "Instagram encontrado: @chacaracristina ('Espaço para eventos | Ananindeua')"
+   ]
+  },
+  {
+   "id": "loc31",
+   "nome": "Bougainville Eventos",
+   "descricao": "Espaço de eventos e recepções para festas sociais, casamentos e confraternizações.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bougainville+Eventos+Ananindeua",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": false,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "instagram",
+    "existência em Ananindeua"
+   ],
+   "correcoes": [
+    "@bougainvilleeventos é de Juazeiro (BA), não de Ananindeua"
+   ]
+  },
+  {
+   "id": "loc32",
+   "nome": "Aquarium Eventos",
+   "descricao": "Espaço de eventos para festas, eventos sociais e corporativos.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Centro de eventos",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aquarium+Eventos+Ananindeua",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "cadastro",
+     "origem": "https://www.casamentos.com.br/salao-casamento/aquarium-eventos--e362894"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": false,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Há um cadastro 'Aquarium Eventos' no casamentos.com.br, cidade não confirmada.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "instagram",
+    "existência em Ananindeua"
+   ],
+   "correcoes": [
+    "@aquariumeventos é um salão de festas em Buenos Aires"
+   ]
+  },
+  {
+   "id": "loc33",
+   "nome": "Sítio Meu Sonho",
+   "descricao": "Sítio para confraternizações, festas e lazer.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Sítio ou chácara",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Encontros sociais",
+    "Natureza"
+   ],
+   "instagram_url": null,
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sitio+Meu+Sonho+Belem+PA",
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "todos os campos",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "address_pending",
+   "aceita_eventos_publicos": false,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço",
+    "funcionamento",
+    "instagram"
+   ],
+   "correcoes": [
+    "@sitiomeusonho é de um sítio na região de Belo Horizonte (MG)"
+   ]
+  },
+  {
+   "id": "loc34",
+   "nome": "Garden 821",
+   "descricao": "Jardim para eventos, ensaios fotográficos e vídeos.",
+   "cidade": "Belém",
+   "bairro": null,
+   "endereco": "Tv. Nove de Janeiro, 821",
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Jardim e espaço verde",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Fotografia",
+    "Encontros sociais",
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/garden821/",
+   "site_url": null,
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Garden+821+Belem+PA",
+   "telefone": "(91) 98623-7762",
+   "fonte_de_dados": [
+    {
+     "campo": "nome/categoria",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026)"
+    },
+    {
+     "campo": "endereco/telefone/instagram_url",
+     "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto como visitante): 'Jardim mais charmoso para eventos, ensaio fotográficos e vídeos. Tv. Nove de janeiro 821 Belém'"
+    },
+    {
+     "campo": "google_maps_url",
+     "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    }
+   ],
+   "status_de_verificacao": "verified",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": false,
+   "entrada_gratuita": null,
+   "observacoes": "Espaço de aluguel (eventos e ensaios). Não é atração aberta ao público.",
+   "data_da_ultima_verificacao": "2026-12-02",
+   "acesso": "privado",
+   "uso": "aluguel",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": {
+    "arquivo": "img/loc_34.jpg",
+    "credito": "@garden821",
+    "licenca": "Instagram",
+    "url": "https://www.instagram.com/p/Dfnb-SDyXjX/"
+   },
+   "pendencias": [],
+   "correcoes": [
+    "Instagram encontrado: @garden821 (bio com endereço e telefone)"
+   ]
+  }
+ ]
+}
