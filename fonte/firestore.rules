@@ -12,9 +12,14 @@ service cloud.firestore {
         && request.resource.data.perfil.user.size() <= 24
         && request.resource.data.perfil.nome is string
         && request.resource.data.perfil.nome.size() <= 80
+        && request.resource.data.perfil.keys().hasOnly(['nome', 'nome1', 'sobrenome', 'user', 'bairro', 'cidade', 'email', 'via', 'uid'])
+        && request.resource.data.perfil.get('email', '').size() <= 120
         && request.resource.data.fav is list
+        && request.resource.data.fav.size() <= 500
         && request.resource.data.checkins is map
-        && request.resource.data.rev is map;
+        && request.resource.data.checkins.size() <= 500
+        && request.resource.data.rev is map
+        && request.resource.data.rev.size() <= 500;
     }
     // Todo o resto fica bloqueado.
     match /{document=**} { allow read, write: if false; }
