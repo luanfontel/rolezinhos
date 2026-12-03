@@ -1,0 +1,22 @@
+﻿rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cada pessoa le e escreve somente o proprio documento.
+    match /usuarios/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['perfil', 'fav', 'checkins', 'rev', 'gostos', 'at'])
+        && request.resource.data.perfil is map
+        && request.resource.data.perfil.user is string
+        && request.resource.data.perfil.user.size() >= 3
+        && request.resource.data.perfil.user.size() <= 24
+        && request.resource.data.perfil.nome is string
+        && request.resource.data.perfil.nome.size() <= 80
+        && request.resource.data.fav is list
+        && request.resource.data.checkins is map
+        && request.resource.data.rev is map;
+    }
+    // Todo o resto fica bloqueado.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

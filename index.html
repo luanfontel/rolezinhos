@@ -652,7 +652,7 @@ try{const s=JSON.parse(localStorage.getItem("roles-v2")||"null");if(s&&s.chats)S
 ST.checkins=ST.checkins||{};ST.turista=false;
 if(ST.chatv!==3||!Object.values(ST.chats).every(L=>L.every(m=>!m.t))){ST.chats=JSON.parse(JSON.stringify(DEF.chats));ST.unread=Object.assign({},DEF.unread);ST.chatv=3}
 const fav=new Set(ST.fav);
-const save=()=>{ST.fav=[...fav];try{localStorage.setItem("roles-v2",JSON.stringify(ST));return true}catch(e){return false}};
+const save=()=>{ST.fav=[...fav];try{cloudPushSoon()}catch(e){}try{localStorage.setItem("roles-v2",JSON.stringify(ST));return true}catch(e){return false}};
 const fmt=ts=>new Date(ts).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às");
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
@@ -978,6 +978,15 @@ const FB_CONFIG={apiKey:"AIzaSyDCf6-OBmecbxi3NRDLjIK8nYOLpz0x8mA",authDomain:"ro
 let FBA=null,authMode="criar",GPRE=null;
 const fbOn=()=>!!FB_CONFIG&&/^https?:$/.test(location.protocol)&&!/claude\.ai$|claudeusercontent\.com$/.test(location.hostname);
 async function fbAuth(){if(!fbOn())return null;if(FBA)return FBA;const V="10.12.2";const [{initializeApp},A]=await Promise.all([import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`),import(`https://www.gstatic.com/firebasejs/${V}/firebase-auth.js`)]);FBA={a:A.getAuth(initializeApp(FB_CONFIG)),A};return FBA}
+// Conta na nuvem (Firestore, doc usuarios/{uid}): perfil, favoritos, check-ins, avaliações e gostos acompanham a pessoa em outro aparelho.
+let FBS=null,cpT=null;
+async function fbCloud(){const F=await fbAuth().catch(()=>null);if(!F)return null;if(FBS)return FBS;const S=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");FBS={S,db:S.getFirestore(F.a.app),F};return FBS}
+const cloudBody=()=>{const P=ST.profile,o={perfil:{nome:P.nome||"",nome1:P.nome1||"",sobrenome:P.sobrenome||"",user:P.user||"",bairro:P.bairro||"",cidade:P.cidade||"",email:P.email||"",via:P.via||"email"},fav:[...fav],checkins:ST.checkins||{},rev:ST.rev||{},at:Date.now()};if(ST.gostos)o.gostos=ST.gostos;return JSON.parse(JSON.stringify(o))};
+function cloudPushSoon(){if(!ST.profile||!ST.profile.uid||!fbOn())return;clearTimeout(cpT);cpT=setTimeout(cloudPush,2500)}
+async function cloudPush(){const P=ST.profile;if(!P||!P.uid||!fbOn())return;try{const C=await fbCloud();if(!C)return;if(C.F.a.authStateReady)await C.F.a.authStateReady();const u=C.F.a.currentUser;if(!u||u.uid!==P.uid)return;await C.S.setDoc(C.S.doc(C.db,"usuarios",u.uid),cloudBody())}catch(e){console.warn("sync nuvem:",e&&e.code||e)}}
+async function cloudPull(uid,troca){const C=await fbCloud();if(!C)return false;if(C.F.a.authStateReady)await C.F.a.authStateReady();if(!C.F.a.currentUser||C.F.a.currentUser.uid!==uid)return false;const s=await C.S.getDoc(C.S.doc(C.db,"usuarios",uid));if(!s.exists())return false;const d=s.data(),p=d.perfil||{};
+  if(troca){fav.clear();ST.checkins={};ST.rev={};delete ST.gostos}
+  ST.profile={...p,uid,via:p.via||"email"};(d.fav||[]).forEach(x=>fav.add(x));ST.checkins=Object.assign({},d.checkins||{},ST.checkins);ST.rev=Object.assign({},d.rev||{},ST.rev);if(d.gostos&&!ST.gostos)ST.gostos=d.gostos;save();return true}
 const GICON='<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
 const bairroOpts=(cid,bai)=>`<option value="">Escolha seu bairro</option>`+Object.entries(BAIRROS).map(([c,L])=>`<optgroup label="${c}">${L.map(n=>`<option value="${esc(c+"|"+n)}"${c===cid&&n===bai?" selected":""}>${esc(n)}</option>`).join("")}</optgroup>`).join("");
 function contaForm(P){
@@ -996,6 +1005,7 @@ const aerr=e=>toast(AERR[e&&e.code]||"Não deu pra entrar agora. Tente de novo."
 async function googleLogin(){const F=await fbAuth().catch(()=>null);if(!F){toast("O login com Google ainda não está ativado neste app.");return}
   try{const r=await F.A.signInWithPopup(F.a,new F.A.GoogleAuthProvider()),u=r.user,parts=(u.displayName||"").trim().split(/\s+/);
     if(ST.profile&&ST.profile.uid===u.uid){renderPerfil();return}
+    if(await cloudPull(u.uid,!!(ST.profile&&ST.profile.uid)).catch(()=>false)){authMode="criar";renderPerfil();renderConv();toast("Bem-vindo de volta!");return}
     GPRE={via:"google",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")};authMode="criar";renderPerfil()}catch(e){aerr(e)}}
 async function saveConta(){const g=id=>$(id)?$(id).value.trim():"",P=ST.profile,user=g("pf-user").replace(/^@/,"").toLowerCase(),[cid,bai]=(g("pf-bairro")||"|").split("|");
   if(!/^[a-z0-9._]{3,24}$/.test(user)){toast("Usuário: 3 a 24 letras minúsculas, números, ponto ou _");$("pf-user").focus();return}
@@ -1006,7 +1016,8 @@ async function saveConta(){const g=id=>$(id)?$(id).value.trim():"",P=ST.profile,
   ST.profile={...base,uid,via};GPRE=null;editing=false;save();syncPerfil();renderPerfil();renderConv();top0();toast(P?"Perfil salvo":"Perfil criado")}
 async function loginEmail(){const F=await fbAuth().catch(()=>null);if(!F){toast("O login ainda não está ativado neste app. Crie o perfil neste aparelho.");return}
   try{const r=await F.A.signInWithEmailAndPassword(F.a,$("pl-email").value.trim(),$("pl-senha").value);const u=r.user,parts=(u.displayName||"").split(/\s+/);
-    if(!(ST.profile&&ST.profile.uid===u.uid)){GPRE={via:"email",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")}}authMode="criar";renderPerfil()}catch(e){aerr(e)}}
+    if(!(ST.profile&&ST.profile.uid===u.uid)){if(await cloudPull(u.uid,!!(ST.profile&&ST.profile.uid)).catch(()=>false)){authMode="criar";renderPerfil();renderConv();toast("Bem-vindo de volta!");return}GPRE={via:"email",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")}}authMode="criar";renderPerfil()}catch(e){aerr(e)}}
+if(ST.profile&&ST.profile.uid&&fbOn())setTimeout(()=>{cloudPull(ST.profile.uid).then(ok=>{if(ok){renderPerfil();renderConv()}}).catch(()=>{})},1500);
 function renderPerfil(){
   const P=ST.profile,b=$("perfil");
   if(!P||editing==="perfil"){
