@@ -227,7 +227,7 @@
     "Artesanato",
     "Eventos temáticos"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/jardim_carambolada/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jardim+Carambolada+Belem",
    "telefone": null,
@@ -243,6 +243,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -856,7 +860,7 @@
     "Passeio",
     "Encontros sociais"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/parquedacidade.pa/",
    "site_url": "https://www.secult.pa.gov.br/espacosecultpag/20/parques/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+da+Cidade+Belem+PA",
    "telefone": null,
@@ -876,6 +880,10 @@
     {
      "campo": "entrada_gratuita",
      "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -970,7 +978,7 @@
     "Natureza",
     "Fotografia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/parquedoutingabelem/",
    "site_url": "https://www.parquedoutinga.com.br/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parque+Estadual+do+Utinga+Belem",
    "telefone": null,
@@ -994,6 +1002,10 @@
     {
      "campo": "entrada_gratuita",
      "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "verified",
@@ -1091,7 +1103,7 @@
     "Natureza",
     "Caminhada"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/bosque_rodriguesalves/",
    "site_url": "https://semma.belem.pa.gov.br/bosque/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bosque+Rodrigues+Alves+Belem",
    "telefone": null,
@@ -1115,6 +1127,10 @@
     {
      "campo": "entrada_gratuita",
      "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "verified",
@@ -1211,7 +1227,7 @@
     "Encontros sociais",
     "Cultura"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/pracadarepublicabelem/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Praca+da+Republica+Belem",
    "telefone": null,
@@ -1235,6 +1251,10 @@
     {
      "campo": "entrada_gratuita",
      "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "verified",
@@ -1445,7 +1465,7 @@
     "Fotografia",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/onzejanelas/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Casa+das+Onze+Janelas+Belem",
    "telefone": null,
@@ -1469,6 +1489,10 @@
     {
      "campo": "entrada_gratuita",
      "origem": "Base de lugares do app Rolezinhos (lista PL)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "verified",
@@ -1811,7 +1835,7 @@
    "tipos_de_role": [
     "Encontros sociais"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/aquarium.eventos/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aquarium+Eventos+Ananindeua",
    "telefone": null,
@@ -1827,6 +1851,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -1865,7 +1893,7 @@
     "Encontros sociais",
     "Natureza"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/sitiomeusonhobelempa/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sitio+Meu+Sonho+Belem+PA",
    "telefone": null,
@@ -1877,6 +1905,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -1972,7 +2004,7 @@
     "Pagode",
     "Roda de samba"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/botecodobilao/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boteco+do+Bil%C3%A3o+Belem",
    "telefone": null,
@@ -1984,6 +2016,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -2113,7 +2149,7 @@
     "Samba",
     "Roda de samba"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/sambatuquefeiradoacai/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Samba+Batuque+da+Feira+do+A%C3%A7a%C3%AD+Belem",
    "telefone": "(91) 98124-1363",
@@ -2125,6 +2161,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -2160,7 +2200,7 @@
     "Samba",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/bardakatedral/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bar+da+Katedral+Belem",
    "telefone": null,
@@ -2172,6 +2212,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -2255,7 +2299,7 @@
     "Brega",
     "Sertanejo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/galpao.500/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Galp%C3%A3o+500+Belem",
    "telefone": "(91) 98352-7016",
@@ -2267,6 +2311,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -2449,7 +2497,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/botecoseusaint/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seu+Saint+Boteco+%26+Mercearia+Belem",
    "telefone": null,
@@ -2461,6 +2509,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2497,7 +2549,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/kioskbelem/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kiosk+Bel%C3%A9m+Belem",
    "telefone": null,
@@ -2509,6 +2561,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2545,7 +2601,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/momentumbarresto/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Momentum+Bar+e+Rest%C3%B4+Belem",
    "telefone": null,
@@ -2557,6 +2613,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2593,7 +2653,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/marambar_/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marambar+Belem",
    "telefone": null,
@@ -2605,6 +2665,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2689,7 +2753,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/baiucanomercado/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bai%C3%BAca+no+Mercado+Belem",
    "telefone": null,
@@ -2701,6 +2765,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2737,7 +2805,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/stadiumboliche/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Stadium+Boliche+Belem",
    "telefone": null,
@@ -2749,6 +2817,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2833,7 +2905,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/raizgastrobaroficial/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Raiz+Boteco+e+Gastronomia+Belem",
    "telefone": null,
@@ -2845,6 +2917,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -2881,7 +2957,7 @@
     "Samba",
     "Pagode"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/srbiruta_/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sr.+Biruta+Belem",
    "telefone": null,
@@ -2893,6 +2969,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "address_pending",
@@ -3184,7 +3264,7 @@
     "Artesanato",
     "Cultura"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/alinefolhaatelier/",
    "site_url": "https://alinefolha.com.br/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aline+Folha+Atelier+Belem",
    "telefone": "(91) 98146-9324",
@@ -3196,6 +3276,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -3289,7 +3373,7 @@
     "Encontros sociais",
     "Eventos temáticos"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/exp_cardstore/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=EXP+Card+Store+Belem",
    "telefone": "(11) 99347-0004",
@@ -3301,6 +3385,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -3316,7 +3404,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "confirmar telefone",
     "jogos",
     "agenda de torneios"
@@ -3344,7 +3431,7 @@
     "Eventos temáticos",
     "Pokémon TCG"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/supracards_/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supra+Cards+Belem",
    "telefone": "(91) 2121-8752",
@@ -3356,6 +3443,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -3371,7 +3462,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "agenda de partidas"
    ],
    "correcoes": []
@@ -3662,7 +3752,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balnearioisaac/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Isaac+Ananindeua+PA",
    "telefone": "(91) 98511-7399",
@@ -3674,6 +3764,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -3689,7 +3783,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "coordenadas",
     "confirmar horário e valor"
    ],

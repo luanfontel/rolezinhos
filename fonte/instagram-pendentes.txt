@@ -1,0 +1,377 @@
+Locais sem Instagram conferido (359). Cole o @ ao lado do nome e me mande.
+
+
+== Ananindeua ==
+loc134 | Bio | Academia | @
+loc139 | BlueFit Cidade Nova | Academia | @
+loc140 | BodyTeen Academia | Unidade Arterial 18 | Academia | @
+loc135 | Carmen Academia Cidade Nova | Academia | @
+loc138 | Dragon Fitness | Academia | @
+loc132 | LA FIT | Academia | @
+loc137 | Power Trainer | Academia | @
+loc136 | Selfit Academias Ananindeua | Academia | @
+loc133 | Sumerian Academia | Academia | @
+loc131 | Virtus Academia | Academia | @
+loc70 | Balneário Paraíso da Família | Balneário | @
+loc111 | Alternativa Pub | Bar | @
+loc117 | Bar e Restaurante O Pátio | Bar | @
+loc114 | Black Pub | Bar | @
+loc113 | Estatus conveniência | Bar | @
+loc115 | Hoppy Pig Ananindeua | Bar | @
+loc112 | Kassahara Boteco | Bar | @
+loc116 | Sertanejo Bar | Bar | @
+loc151 | Balada City | Casa de eventos | @
+loc152 | Bougainville Eventos - Ananindeua | Casa de eventos | @
+loc153 | Casa Bella Recepções e Eventos | Casa de eventos | @
+loc157 | Casa das primas Ananindeua | Casa de eventos | @
+loc156 | Lua De Prata - Casa de Shows | Casa de eventos | @
+loc154 | New City Hall | Casa de eventos | @
+loc155 | No Setor - Casa de Shows | Casa de eventos | @
+loc31 | Bougainville Eventos | Centro de eventos | @
+loc162 | Barracão de São João (Ponto de Cultura) | Espaço cultural | @
+loc161 | CEU das Artes - Centro de Artes Esportes Unificado de Ananindeua | Espaço cultural | @
+loc163 | Centro Cultural Estrela Dalva | Espaço cultural | @
+loc160 | Centro Cultural Rosa Luxemburgo | Espaço cultural | @
+loc164 | Centro de Cultura e Educação Popular Paulo Freire | Espaço cultural | @
+loc158 | Parque Cultural Vila Maguary Zona Norte | Espaço cultural | @
+loc165 | SECRETARIA MUNICIPAL DE CULTURA DE ANANINDEUA - SECULT | Espaço cultural | @
+loc159 | Teatro Municipal de Ananindeua | Espaço cultural | @
+loc166 | arca cultural esportiva do estado do pará | Espaço cultural | @
+loc118 | CYBER SERVIÇOS ONLINE | Espaço de jogos | @
+loc120 | Ever GameHouse | Espaço de jogos | @
+loc123 | GAMA Serviços Digitais | Espaço de jogos | @
+loc119 | Happy Games | Espaço de jogos | @
+loc128 | Jix Cards | Espaço de jogos | @
+loc127 | Loja Domínio Nerd | Espaço de jogos | @
+loc125 | Ls Variedades | Espaço de jogos | @
+loc126 | Metropole Games | Espaço de jogos | @
+loc121 | RUSH LAN HOUSE | Espaço de jogos | @
+loc122 | TemDeTudo Tecnologia e Variedades | Espaço de jogos | @
+loc124 | Virtual Games Lan House | Espaço de jogos | @
+loc71 | Parque Seringal | Parque público | @
+loc72 | Revis Metrópole da Amazônia | Parque público | @
+loc129 | Trilha Da Samambaia | Parque público | @
+loc130 | Grão Ipá - Ecoturismo | Passeio | @
+loc142 | Churrascaria Boi D'ouro - Mário Covas | Restaurante | @
+loc148 | Churrascaria Laçador | Restaurante | @
+loc147 | Churrascaria Sabor do Sul | Restaurante | @
+loc146 | Churrascaria Seringal | Restaurante | @
+loc141 | Dom Pedro Restaurante | Restaurante | @
+loc144 | Espetaria Dom Duarte | Restaurante | @
+loc145 | Ochalé - Culinária, Melodia e Celebração | Restaurante | @
+loc143 | Paladar Gi | Restaurante | @
+loc149 | Restaurante Yamaga | Restaurante | @
+loc150 | TIPITI Peixaria & Restaurante | Ananindeua | Restaurante | @
+
+== Belém ==
+loc73 | Parque dos Igarapés | Balneário | @
+loc37 | Canto do Zé | Bar | @
+loc49 | Coreto Gastrobar | Bar | @
+loc36 | NaBêra Gastronomia e Cultura | Bar | @
+loc08 | Centenário Centro de Convenções | Centro de convenções | @
+loc10 | Centro de Convenções Benedito Nunes | Centro de convenções | @
+loc12 | Belém Hall Eventos | Centro de eventos | @
+loc26 | Estação Cultural de Icoaraci | Espaço cultural | @
+loc61 | Marivaldo Arte Cerâmica | Espaço cultural | @
+loc56 | Teatro do Sesi | Espaço cultural | @
+loc64 | Lontra Oriental Card Games TCG | Espaço de jogos | @
+loc66 | Universo Pokémon | Espaço de jogos | @
+loc22 | Complexo do Ver-o-Peso | Mercado e feira | @
+loc20 | Portal da Amazônia | Parque público | @
+loc411 | Amazon Star Turismo | Passeio | @
+loc410 | Iate Borari | Passeio | @
+loc412 | Lancha Nemo - aluguel de lancha e Jet | Passeio | @
+loc408 | Nazaré Rolim Excursões Saindo de Belém - Excursões e Passeios de Ônibus - Pacotes de Viagens - Turismo Regional | Passeio | @
+loc415 | Porto Bom Jesus | Passeio | @
+loc414 | Porto da Balsa de Icoaraci | Passeio | @
+loc409 | Samaúma Eco Experiências | Passeio | @
+loc413 | Valeverde Turismo - Loja Estação das Docas | Passeio | @
+
+== Benevides ==
+loc239 | ACADEMIA BENFICA FITNESS | Academia | @
+loc231 | ACADEMIA TEAM SPARTAN | Academia | @
+loc234 | ACADEMIA TOP FITNESS | Academia | @
+loc236 | Academia Black House Sport Fit | Academia | @
+loc232 | Academia Saúde & Vigor | Academia | @
+loc238 | Academia crossboxe | Academia | @
+loc230 | BenFit Academia | Academia | @
+loc235 | Body Health Benevides | Academia | @
+loc237 | Box top shape | Academia | @
+loc233 | CT Olimpo Fitness | Academia | @
+loc80 | Balneário Alvorada | Balneário | @
+loc81 | Balneário Ideias | Balneário | @
+loc78 | Balneário Paraíso do Vale | Balneário | @
+loc79 | Balneário do Groselha | Balneário | @
+loc82 | Chácara Laqua Bianca | Balneário | @
+loc214 | Alex Bar | Bar | @
+loc217 | Aquino's Bar | Bar | @
+loc222 | BOTECO DO PÉ DE PANO | Bar | @
+loc218 | Bar Da Paz | Bar | @
+loc216 | Bar Pé de Pano | Bar | @
+loc215 | Bar chicago | Bar | @
+loc223 | Bar da loira | Bar | @
+loc219 | Buteco Prime | Bar | @
+loc221 | Canto do Coréu | Bar | @
+loc220 | Clube JL Pub Bar | Bar | @
+loc256 | Club Barcelona | Casa de eventos | @
+loc252 | Emílio eventos | Casa de eventos | @
+loc255 | Espaço Donna Salete | Casa de eventos | @
+loc254 | Espaço Walmir Prime | Casa de eventos | @
+loc251 | Leila Recepções e Eventos | Casa de eventos | @
+loc253 | Mozão Eventos e Recepções Bar e Restaurante | Casa de eventos | @
+loc250 | Sítio Ágape | Casa de eventos | @
+loc258 | Casarão das Artes | Espaço cultural | @
+loc257 | Centro Mariápolis Glória | Espaço cultural | @
+loc260 | Katumarã "Estímulos Neuropsipedagogico e Cultura Paraense" | Espaço cultural | @
+loc259 | SECULT - Secretaria de Cultura de Benevides | Espaço cultural | @
+loc227 | Banca Duas Irmas | Espaço de jogos | @
+loc224 | Cyber Joy | Espaço de jogos | @
+loc225 | Cyber da Paula | Espaço de jogos | @
+loc226 | Nethouse Internet Cafe | Espaço de jogos | @
+loc85 | AmazonThay Park Temático | Parque público | @
+loc229 | Eco - Sítio dos Pinheiros | Parque público | @
+loc84 | Orla de Benfica | Parque público | @
+loc83 | Parque Águas Claras | Parque público | @
+loc86 | Praça Central de Murinin | Parque público | @
+loc228 | TAI-ECOTUR | Parque público | @
+loc240 | Churrascaria Bella Florença Benevides | Restaurante | @
+loc245 | Churrascaria Reis | Restaurante | @
+loc242 | Fogão Goiano | Restaurante | @
+loc243 | Lá no Jorge Benevides - Restaurante e Pizzaria | Restaurante | @
+loc247 | O Ponto do Goiano | Restaurante | @
+loc246 | Restaurante Do Japonês | Restaurante | @
+loc249 | Restaurante O Japonês Fruteira Rural II | Restaurante | @
+loc248 | Restaurante O Nordestão | Restaurante | @
+loc241 | Restaurante Sabor do Nordeste | Restaurante | @
+loc244 | TEMPERO CABANO | Restaurante | @
+
+== Castanhal ==
+loc351 | ACADEMIA physicos | Academia | @
+loc348 | Academia Machida Fight Fit | Castanhal | Academia | @
+loc350 | Academia Olimpo | Academia | @
+loc355 | Advance Fitspo Club | Academia | @
+loc347 | Bony Fit | Academia | @
+loc352 | Foxgym | Academia | @
+loc354 | Gaia Team | Academia | @
+loc349 | Megafit | Academia | @
+loc353 | POWER GYM | Academia | @
+loc96 | Balneário Encontro das Águas | Balneário | @
+loc95 | Balneário Jamaica | Balneário | @
+loc94 | Balneário do Hirley e Piscicultura Estrela Dalva | Balneário | @
+loc100 | Club Náutico Castanhal | Balneário | @
+loc98 | Vila do Apeú | Balneário | @
+loc329 | Bar Do Alirio | Bar | @
+loc331 | Bar Do Cowboy | Bar | @
+loc330 | Boteco Junto Misturado Oficial | Bar | @
+loc325 | Boteco Matapi | Bar | @
+loc328 | Boteco do Zé Carlos | Bar | @
+loc326 | Confra Gastro Pub | Bar | @
+loc332 | Locomotiva Beer | Bar | @
+loc333 | MANO'S BAR | Bar | @
+loc327 | Novos Baianos | Bar | @
+loc367 | Bistrô 1973 | Casa de eventos | @
+loc370 | Casa De Shows E Eventos Paraíso | Casa de eventos | @
+loc372 | Casa de Eventos Belíssima | Casa de eventos | @
+loc373 | DIWALLI EXCLUSIVE CLUB | Casa de eventos | @
+loc371 | ESPAÇO NIKKEI | Casa de eventos | @
+loc369 | Espaço Multi Eventos | Casa de eventos | @
+loc368 | Nossa Casa | Casa de eventos | @
+loc366 | World Play Eventos | Casa de eventos | @
+loc374 | Associação cultural de capoeira herança africana | Espaço cultural | @
+loc375 | Casa da Cultura | Espaço cultural | @
+loc377 | Centro Cultural Foskaluz | Espaço cultural | @
+loc378 | Centro de Convenções de Castanhal | Espaço cultural | @
+loc379 | Estação Cultural Ery Holanda | Espaço cultural | @
+loc376 | MANSÃO INDIRA | Espaço cultural | @
+loc343 | BM STORE | Espaço de jogos | @
+loc338 | Bol Games | Espaço de jogos | @
+loc341 | Cyber Flagames (segundo) | Espaço de jogos | @
+loc336 | Cyber Space Game House. | Espaço de jogos | @
+loc334 | Detona Games Castanhal | Espaço de jogos | @
+loc339 | Empório da Telminha | Espaço de jogos | @
+loc344 | Jota`s Geek | Espaço de jogos | @
+loc340 | Lucí Mix | Espaço de jogos | @
+loc335 | Play Games | Espaço de jogos | @
+loc337 | RS CYBER | Espaço de jogos | @
+loc342 | TRYB@L Serviços Digitais | Espaço de jogos | @
+loc346 | Parque das Águas Castanhal | Parque público | @
+loc99 | Praça do Cristo Redentor | Parque público | @
+loc345 | Agência Narmy Viagens e Turismo | Passeio | @
+loc361 | Carne De Sol Nosso Nordeste | Restaurante | @
+loc364 | Churrascaria Panela de Barro | Restaurante | @
+loc362 | Fogo Santo Churrascaria | Restaurante | @
+loc357 | O Caseiro Restaurante | Restaurante | @
+loc363 | PARAUARA - Açaí e Restaurante | Restaurante | @
+loc356 | Peixaria do Tubarão | Castanhal | Restaurante | @
+loc359 | Picanha Bistrô | Restaurante | @
+loc360 | Point da Picanha - Churrascaria e Choperia | Restaurante | @
+loc358 | Restaurante Chapéu de Couro | Castanhal - PA | Restaurante | @
+loc365 | Restaurante Nagasaka | Restaurante | @
+
+== Marituba ==
+loc181 | Academia Boa Forma fitness | Academia | @
+loc183 | Academia Evolution Fit | Academia | @
+loc184 | Academia Mais Fitness Imperial | Academia | @
+loc180 | Academia Milenium Fitness | Academia | @
+loc186 | Academia Titanium (C.T) | Academia | @
+loc182 | Academia Vitally Fitness | Academia | @
+loc188 | CITTÁ FIT ACADEMIA | Academia | @
+loc187 | Centro de Treinamento Exclusive | Academia | @
+loc189 | LaBum Fit | Academia | @
+loc185 | SkyFit Academia | Academia | @
+loc74 | Chácara Pedacinho do Céu (Balneário do Leal) | Balneário | @
+loc76 | Floresta Park Balneário e Restaurante | Balneário | @
+loc75 | Marituba Tropical | Balneário | @
+loc77 | Paraíso das Pedras | Balneário | @
+loc170 | Arena Fest Show | Bar | @
+loc173 | Bar Dos Bragantinos | Bar | @
+loc175 | Bar Sertanejo | Bar | @
+loc168 | Bar cabeça fria | Bar | @
+loc171 | Bar da Ruth | Bar | @
+loc167 | Bar. POINT DA PRAÇA | Bar | @
+loc169 | Barracão da saudade em Marituba | Bar | @
+loc174 | Rota Club | Bar | @
+loc172 | Égua da Adega! | Bar | @
+loc204 | Barca Mix | Casa de eventos | @
+loc202 | Castellum beach club | Casa de eventos | @
+loc206 | Clube Fazenda | Casa de eventos | @
+loc205 | L'S Vip Recepções- Marituba | Casa de eventos | @
+loc203 | Psitas Oficial | Casa de eventos | @
+loc201 | VW Fest Recepcão | Casa de eventos | @
+loc200 | Villa Palms | Casa de eventos | @
+loc209 | BATALHA DO VIVER | Espaço cultural | @
+loc210 | Centro Cultural Casa Verde | Espaço cultural | @
+loc211 | Espeço Cultural Casa Verde Oficial | Espaço cultural | @
+loc213 | MONTELO PRODUÇÃO E GESTÃO CULTURAL | Espaço cultural | @
+loc212 | Ponto de Cultura Boi Precioso | Espaço cultural | @
+loc207 | Praça Matriz de Marituba | Espaço cultural | @
+loc208 | Secretaria Municipal de Cultura de Marituba | Espaço cultural | @
+loc178 | ArtePrint | Espaço de jogos | @
+loc176 | Cyber Shalom | Espaço de jogos | @
+loc177 | KW Serviços/ filial | Espaço de jogos | @
+loc179 | cyber do moises | Espaço de jogos | @
+loc192 | AMAZON COMPANY CHURRASCARIA | Restaurante | @
+loc196 | Churrascaria Espaço Verde | Restaurante | @
+loc195 | Churrascaria Marituba | Restaurante | @
+loc190 | Churrascaria do Nahin | Restaurante | @
+loc193 | PANELA BLACK | Restaurante | @
+loc191 | Papa Xibé - Cozinha Paraense | Restaurante | @
+loc198 | Restaurante Açai Quero Mais | Restaurante | @
+loc197 | Restô e Churrascaria do Joel | Restaurante | @
+loc199 | Sabor D' CASA Restaurante | Restaurante | @
+loc194 | TERRA DO MEIO - Restaurante Rural | Restaurante | @
+
+== Mosqueiro ==
+loc401 | AVP Academia | Academia | @
+loc403 | Academia BoxFit 16 | Academia | @
+loc402 | Academia Estação 636 | Academia | @
+loc399 | Academia Fruto do Karatê Mosqueiro | Academia | @
+loc396 | Academia PFC | Academia | @
+loc395 | Claudia Academia | Academia | @
+loc398 | Evo Gym | Academia | @
+loc394 | INTENSIVEFIT | Academia | @
+loc397 | KORPUS ACADEMIA | Academia | @
+loc400 | Studio Galileu Academia | Academia | @
+loc383 | BAR SÓ LATINHA | Bar | @
+loc382 | Bar e Restaurante OASIS Mosqueiro | Bar | @
+loc381 | Estação do Chopp | Bar | @
+loc380 | Kayla Beer | Bar | @
+loc406 | Canecão - Casa de Shows | Casa de eventos | @
+loc405 | Casa Bonita Eventos - PA | Casa de eventos | @
+loc404 | Chalé Cardoso | Casa de eventos | @
+loc407 | Sede Social do Parazinho Esporte Clube | Casa de eventos | @
+loc110 | Vila de Mosqueiro | Espaço turístico | @
+loc393 | Parque Municipal de Mosqueiro | Parque público | @
+loc109 | Praia da Baía do Sol | Praia | @
+loc107 | Praia de Carananduba | Praia | @
+loc108 | Praia de Porto Arthur | Praia | @
+loc106 | Praia do Ariramba | Praia | @
+loc102 | Praia do Chapéu Virado | Praia | @
+loc101 | Praia do Farol (Ilha do Amor) | Praia | @
+loc104 | Praia do Marahú | Praia | @
+loc103 | Praia do Murubira | Praia | @
+loc105 | Praia do Paraíso | Praia | @
+loc389 | Jurubeba Marahu | Restaurante | @
+loc386 | Jurubeba Mosqueiro | Restaurante | @
+loc385 | Lambretta 62 | Restaurante | @
+loc390 | RESTAURANTE O COMILÃO | Restaurante | @
+loc384 | Restaurante Casa Moqueio | Mosqueiro - Pará | Restaurante | @
+loc387 | Restaurante Clube da Ilha | Mosqueiro - Pará | Restaurante | @
+loc388 | Restaurante Mosqueiro Beach | Restaurante | @
+loc392 | Restaurante Paulo Lima | Restaurante | @
+loc391 | Resto da prainha | Restaurante | @
+
+== Santa Bárbara do Pará ==
+loc272 | Academia Fitnees Celma | Academia | @
+loc274 | Academia Milla Fit | Academia | @
+loc271 | Academia Supremo Fitness | Academia | @
+loc273 | Bárbaros Academia | Academia | @
+loc270 | CT Diegão Strike Team | Academia | @
+loc278 | Ginasio De Esporte Assis Baia | Academia | @
+loc277 | HK Fight Team | Academia | @
+loc276 | Maximus academia | Academia | @
+loc275 | Studio D.s Alta Performance | Academia | @
+loc87 | Balneário Fazendinha | Balneário | @
+loc88 | Balneário Lagoinha | Balneário | @
+loc89 | Balneário Meu Xodó | Balneário | @
+loc266 | Balneário e restaurante prainha | Bar | @
+loc265 | Bar & Lanchonete da Jane | Bar | @
+loc264 | Bar Maresia | Bar | @
+loc262 | Deposito M&M Bebidas | Bar | @
+loc261 | Depósito De Bebidas Do Jairo | Bar | @
+loc267 | J.A Bar & Depósito | Bar | @
+loc268 | REVOADA ADEGA E CONVENIÊNCIA | Bar | @
+loc263 | Restaurate e Balneário Fazendinha. | Bar | @
+loc287 | Sitio da Noca | Casa de eventos | @
+loc288 | Biblioteca Pública Municipal Prof Jorge Eron Baia de Souza | Espaço cultural | @
+loc269 | Gear Game Informática | Espaço de jogos | @
+loc283 | Balneário Descanso do Guerreiro | Restaurante | @
+loc280 | Bom Sabor Delivery | Restaurante | @
+loc285 | Prime restô | Restaurante | @
+loc279 | Rancho sabia | Restaurante | @
+loc286 | Restaurante E Lanchonete Canto Verde | Restaurante | @
+loc282 | Restaurante Lá no Jorge - Santa Bárbara | Restaurante | @
+loc281 | Restaurante Shekinah | Restaurante | @
+loc284 | SKINÃO | Restaurante | @
+
+== Santa Izabel do Pará ==
+loc313 | Academia Alpha Fitness | Academia | @
+loc309 | Academia PowerFit | Academia | @
+loc305 | Arnold Academia | Academia | @
+loc312 | Estação Fitness | Academia | @
+loc307 | GRECUS PERFORMANCE - ACADEMIA | Academia | @
+loc308 | Garagym Academ | Academia | @
+loc306 | Physical Academia | Academia | @
+loc310 | Three fitness academia | Academia | @
+loc311 | Volt Academia | Academia | @
+loc90 | Balneário Caraparu | Balneário | @
+loc91 | Balneário Porto de Minas | Balneário | @
+loc92 | Eco Park Ouro Branco | Balneário | @
+loc295 | BAR TOKAIA | Bar | @
+loc292 | BLACK HOUSE BAR | Bar | @
+loc291 | Bar e Comercio do Caboco | Bar | @
+loc290 | Bar e Restaurante Zero Grau | Bar | @
+loc294 | Distribuidora de bebidas faro | Bar | @
+loc289 | Faro distribuidora e conveniência | Bar | @
+loc293 | Restaurante e Bar | Bar | @
+loc324 | Casa De Shows Jurunense | Casa de eventos | @
+loc323 | Yamada Eventos | Casa de eventos | @
+loc296 | AMAZONIK LOJA INTERNET E DIGITAlS. | Espaço de jogos | @
+loc297 | Cyber Garagem | Espaço de jogos | @
+loc299 | Edd Arts camisetas | Espaço de jogos | @
+loc298 | Mjota Cyber Digital | Espaço de jogos | @
+loc93 | Guará Acqua Park | Parque aquático | @
+loc303 | Centro Cultural e Biblioteca Silvio Nascimento | Parque público | @
+loc300 | Haras FC 3 estrelas | Parque público | @
+loc301 | Parque Ambiental Yasuhide Watanabe | Parque público | @
+loc304 | Parque urbano florestal | Parque público | @
+loc302 | Vila Cupuaçu | Parque público | @
+loc318 | Bella Florença | Restaurante | @
+loc322 | Churrascaria e Pizzaria Gourmet | Restaurante | @
+loc320 | Churrascaria e restaurante do Jorjão | Restaurante | @
+loc316 | Lan restaurante | Restaurante | @
+loc314 | Mansão do Patifão | Casa de Show | Restaurante | @
+loc315 | Monarca | Restaurante | @
+loc321 | Restaurante Elite | Restaurante | @
+loc317 | Restaurante Saiko | Restaurante | @
+loc319 | Restaurante e Pizzaria Central | Restaurante | @
