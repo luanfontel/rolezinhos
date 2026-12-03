@@ -6260,7 +6260,7 @@
     "Lan house",
     "Videogame"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/happygamesananindeua/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.36957%2C-48.40673",
    "telefone": null,
@@ -6268,6 +6268,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"lan house games em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -6283,7 +6287,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
