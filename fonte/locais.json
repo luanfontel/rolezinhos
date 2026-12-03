@@ -1,6 +1,6 @@
 {
  "atualizadoEm": "2026-12-03",
- "total": 415,
+ "total": 465,
  "locais": [
   {
    "id": "loc01",
@@ -3805,7 +3805,7 @@
     "Piscina",
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/balnearioparaisodafamilia/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Balne%C3%A1rio+Para%C3%ADso+da+Fam%C3%ADlia+Ananindeua+PA",
    "telefone": null,
@@ -3817,6 +3817,10 @@
     {
      "campo": "google_maps_url",
      "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -3833,7 +3837,6 @@
    "foto": null,
    "pendencias": [
     "confirmar bairro e número",
-    "instagram oficial",
     "coordenadas",
     "confirmar valor"
    ],
@@ -5871,7 +5874,7 @@
     "Encontros sociais",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/kassaharaboteco/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.37203%2C-48.41045",
    "telefone": null,
@@ -5879,6 +5882,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"bares em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -5894,7 +5901,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -5961,7 +5967,7 @@
     "Encontros sociais",
     "Música ao vivo"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/blackpuboficial/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.35255%2C-48.40638",
    "telefone": null,
@@ -5969,6 +5975,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"bares em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -5984,7 +5994,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -7173,7 +7182,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/dompedrorestaurante_/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.35278%2C-48.40656",
    "telefone": null,
@@ -7181,6 +7190,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -7196,7 +7209,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -7217,7 +7229,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/boidouro/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.38193%2C-48.41207",
    "telefone": null,
@@ -7225,6 +7237,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -7240,7 +7256,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -7393,7 +7408,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/churrascariaseringal/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.35971%2C-48.41086",
    "telefone": null,
@@ -7401,6 +7416,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -7416,7 +7435,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -7437,7 +7455,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/sabordosulofc/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.37896%2C-48.39683",
    "telefone": null,
@@ -7445,6 +7463,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -7460,7 +7482,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -7481,7 +7502,7 @@
    "tipos_de_role": [
     "Gastronomia"
    ],
-   "instagram_url": null,
+   "instagram_url": "https://www.instagram.com/lacadoroficial/",
    "site_url": null,
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.37268%2C-48.38362",
    "telefone": null,
@@ -7489,6 +7510,10 @@
     {
      "campo": "nome/endereço/coordenadas/nota",
      "origem": "Google Maps (busca \"restaurante em Ananindeua\"), consultado em 03/12/2026"
+    },
+    {
+     "campo": "instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
     }
    ],
    "status_de_verificacao": "social_pending",
@@ -7504,7 +7529,6 @@
    "relacionados": [],
    "foto": null,
    "pendencias": [
-    "instagram oficial",
     "horário e valores"
    ],
    "correcoes": []
@@ -19357,6 +19381,2127 @@
    "foto": null,
    "pendencias": [
     "instagram oficial",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc416",
+   "nome": "Black Pub Prime",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/blackpubprime/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc417",
+   "nome": "A Cabana Gastropub",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/acabana_ananindeua/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc418",
+   "nome": "Nova Anani Beer",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/nova.anani.beer/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc419",
+   "nome": "O Curtume Bar",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/ocurtume.bar/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc420",
+   "nome": "Londres Lounge & Bistrô",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/londres.lounge/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc421",
+   "nome": "Maluco Beleza Bar",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/malucobeleza.bar/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc422",
+   "nome": "Rio Vibe Carioca",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/rio.vibecarioca_ananindeua/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc423",
+   "nome": "Meu Sertão Restaurante Clube",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/meusertaooficiall/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc424",
+   "nome": "Inkasa Wine Bar",
+   "descricao": "Bar ou casa de shows em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Bar",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Bar",
+    "Encontros sociais",
+    "Música ao vivo"
+   ],
+   "instagram_url": "https://www.instagram.com/inkasawine_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc425",
+   "nome": "Paladar Gi - Arterial 18",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/paladargii/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc426",
+   "nome": "Paladar Gi - Três Corações",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/paladargi3coracoes/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc427",
+   "nome": "Ahô! Burger & Pratos",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ahoburger/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc428",
+   "nome": "Amazon Bosq Restô",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/amazonbosq/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc429",
+   "nome": "Banzai Sushi",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/banzaisushierestaurante/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc430",
+   "nome": "Churrascaria Clara Grill",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/claragrillbr/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc431",
+   "nome": "Churrascaria do Goiano",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/churrascodogoianodelivery/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc432",
+   "nome": "Churrascaria Sofiatti",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/churrascaria_sofiatti/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc433",
+   "nome": "CIA Paulista de Pizza",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ciapaulistacidadenova/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc434",
+   "nome": "Comida Típica da Dora",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/doracomidastipicas/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc435",
+   "nome": "Comntato Verde",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/comntatoverde/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc436",
+   "nome": "Corecha's Cafés & Doces",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/corechas_cafesedoces/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc437",
+   "nome": "Damata Sorvetes",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/damatasorvetes/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc438",
+   "nome": "Delícias da Lene",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/deliciasdaleneoficiall/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc439",
+   "nome": "D'Lene Pizzaria & Restô",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/deliciasdalenesantafe/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc440",
+   "nome": "Dr. Pizza",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/doutor_pizza/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc441",
+   "nome": "Du'Café",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ducafe_31/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc442",
+   "nome": "Famiglia da Pizza",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/famigliadapizza/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc443",
+   "nome": "Forno Expresso",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/fornoexpresso/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc444",
+   "nome": "Galeto da BR",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/galetodabroficial_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc445",
+   "nome": "Green Door Burger",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/greendoorburger/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc446",
+   "nome": "Kintai Restaurante",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/kintai.restaurante/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc447",
+   "nome": "Kyoto Sushi",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/kyotosushi_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc448",
+   "nome": "Maioca Sorvetes e Café",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/sorvetesmaioca/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc449",
+   "nome": "Manguita Café",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/manguitacafe/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc450",
+   "nome": "Nukanto Burger",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/nukanto534/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc451",
+   "nome": "Ô Chalé",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ochale.mb/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc452",
+   "nome": "O Português 24h",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/oportugues24h/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc453",
+   "nome": "Pizza do Fabio",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/pizzadofabio/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc454",
+   "nome": "Ragnar Burger",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ragnarburger/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc455",
+   "nome": "Restaurante do Picolé",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/restaurante_do_picole/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc456",
+   "nome": "Restô da Ilha Sal da Terra",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/saldaterraresto/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc457",
+   "nome": "Ryôri Sushi Bar",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/ryorisushibar_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc458",
+   "nome": "Saint Espresso Barreto",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/saintespressobarreto/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc459",
+   "nome": "Sil & Cia",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/sileciaprime/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc460",
+   "nome": "Sr. Forneria Pizzas",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/srforneriapizzas/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc461",
+   "nome": "Srta. Kim Korean Food",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/srta.kim_koreanfood/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc462",
+   "nome": "Tacacá da Elvina",
+   "descricao": "Restaurante, café ou hamburgueria em Ananindeua, listado em levantamento de perfis.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Restaurante",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Gastronomia"
+   ],
+   "instagram_url": "https://www.instagram.com/tacaca_da_elvina/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc463",
+   "nome": "Equoterapia A Fazendinha",
+   "descricao": "Experiência ou espaço de natureza em Ananindeua, listado no inventário de turismo. Detalhes a confirmar.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Passeio",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/equoterapia_afazendinha/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc464",
+   "nome": "Rancho Imperador",
+   "descricao": "Experiência ou espaço de natureza em Ananindeua, listado no inventário de turismo. Detalhes a confirmar.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Passeio",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/rancho_imperador_/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
+    "horário e valores"
+   ],
+   "correcoes": []
+  },
+  {
+   "id": "loc465",
+   "nome": "Amazônia Aventura",
+   "descricao": "Experiência ou espaço de natureza em Ananindeua, listado no inventário de turismo. Detalhes a confirmar.",
+   "cidade": "Ananindeua",
+   "bairro": null,
+   "endereco": null,
+   "latitude": null,
+   "longitude": null,
+   "categoria_principal": "Passeio",
+   "categorias_secundarias": [],
+   "tipos_de_role": [
+    "Natureza",
+    "Passeio"
+   ],
+   "instagram_url": "https://www.instagram.com/amazonia_aventura/",
+   "site_url": null,
+   "google_maps_url": null,
+   "telefone": null,
+   "fonte_de_dados": [
+    {
+     "campo": "nome/instagram_url",
+     "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+    }
+   ],
+   "status_de_verificacao": "social_pending",
+   "aceita_eventos_publicos": null,
+   "possui_programacao_recorrente": null,
+   "entrada_gratuita": null,
+   "observacoes": "Sem endereço e sem coordenadas no cadastro. Confirme se o perfil está ativo e é do estabelecimento antes de ir.",
+   "data_da_ultima_verificacao": "2026-12-03",
+   "acesso": "privado",
+   "uso": "visita",
+   "pl_id": null,
+   "unidade_de": null,
+   "relacionados": [],
+   "foto": null,
+   "pendencias": [
+    "endereço e coordenadas",
     "horário e valores"
    ],
    "correcoes": []

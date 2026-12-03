@@ -1,4 +1,4 @@
-Locais sem Instagram conferido (359). Cole o @ ao lado do nome e me mande.
+Locais sem Instagram conferido (351). Cole o @ ao lado do nome e me mande.
 
 
 == Ananindeua ==
@@ -12,13 +12,10 @@ loc137 | Power Trainer | Academia | @
 loc136 | Selfit Academias Ananindeua | Academia | @
 loc133 | Sumerian Academia | Academia | @
 loc131 | Virtus Academia | Academia | @
-loc70 | Balneário Paraíso da Família | Balneário | @
 loc111 | Alternativa Pub | Bar | @
 loc117 | Bar e Restaurante O Pátio | Bar | @
-loc114 | Black Pub | Bar | @
 loc113 | Estatus conveniência | Bar | @
 loc115 | Hoppy Pig Ananindeua | Bar | @
-loc112 | Kassahara Boteco | Bar | @
 loc116 | Sertanejo Bar | Bar | @
 loc151 | Balada City | Casa de eventos | @
 loc152 | Bougainville Eventos - Ananindeua | Casa de eventos | @
@@ -52,11 +49,6 @@ loc71 | Parque Seringal | Parque público | @
 loc72 | Revis Metrópole da Amazônia | Parque público | @
 loc129 | Trilha Da Samambaia | Parque público | @
 loc130 | Grão Ipá - Ecoturismo | Passeio | @
-loc142 | Churrascaria Boi D'ouro - Mário Covas | Restaurante | @
-loc148 | Churrascaria Laçador | Restaurante | @
-loc147 | Churrascaria Sabor do Sul | Restaurante | @
-loc146 | Churrascaria Seringal | Restaurante | @
-loc141 | Dom Pedro Restaurante | Restaurante | @
 loc144 | Espetaria Dom Duarte | Restaurante | @
 loc145 | Ochalé - Culinária, Melodia e Celebração | Restaurante | @
 loc143 | Paladar Gi | Restaurante | @
