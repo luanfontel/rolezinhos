@@ -1,6 +1,6 @@
 {
   "atualizadoEm": "2026-12-04",
-  "total": 549,
+  "total": 558,
   "locais": [
     {
       "id": "loc01",
@@ -25250,7 +25250,7 @@
       "descricao": "Rooftop com Sunset aos sábados (até 19/12).",
       "cidade": "Belém",
       "bairro": "Campina",
-      "endereco": "Rua Gaspar Viana, 485",
+      "endereco": "Rua Gaspar Viana, 485 (Tivoli Maiorana)",
       "latitude": null,
       "longitude": null,
       "categoria_principal": "Rooftop",
@@ -25270,7 +25270,7 @@
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço informado pelo dono do app. Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25279,8 +25279,358 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc550",
+      "nome": "ROLÊ Entretenimento",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/roleentretenimento/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc551",
+      "nome": "Tropykaos",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/tropykaos/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc552",
+      "nome": "Cabanus",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/cabanusrev/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc553",
+      "nome": "Nabera",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/oficialnabera/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc554",
+      "nome": "Bonazo Entretenimento",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/bonazo_entretenimento/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc555",
+      "nome": "Baiuca",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/baiucaoficial/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc556",
+      "nome": "Pagode do Bilão",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/pagodedobilao/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc557",
+      "nome": "Diretoria do Samba",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/diretoriadosambabelem/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc558",
+      "nome": "Roma Eventos",
+      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [],
+      "instagram_url": "https://www.instagram.com/romaeventos/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
       ],
       "correcoes": []
     }
