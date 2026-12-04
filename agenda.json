@@ -1645,6 +1645,22 @@
    "vibe": "c"
   },
   {
+   "id": "junhao-samba-20261206",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Roda de samba ao vivo aos domingos, a partir das 19h. Av. Conselheiro Furtado, 3915.",
+   "data": "2026-12-06",
+   "fonte": "https://www.instagram.com/p/DgS1FSSBb1d/",
+   "fonteNome": "@boteco_do_junhao",
+   "g": "Samba",
+   "hora": "19h",
+   "lugar": "Boteco do Junhão",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Roda de samba no Boteco do Junhão",
+   "vibe": "b"
+  },
+  {
    "id": "kiosk-domingueira-20261206",
    "bairro": "",
    "cat": "musica",
@@ -2425,6 +2441,22 @@
    "preco": "Ingressos na Aura Pass",
    "sit": "p",
    "t": "Geekzada 26.2 (2º dia)",
+   "vibe": "b"
+  },
+  {
+   "id": "junhao-prereveillon-20261213",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Pré-réveillon do Boteco do Junhão, com o melhor do samba e pagode. Horário e atrações não aparecem no post (a roda de domingo costuma começar às 19h). Av. Conselheiro Furtado, 3915.",
+   "data": "2026-12-13",
+   "fonte": "https://www.instagram.com/p/DggY0DJxjOd/",
+   "fonteNome": "@boteco_do_junhao",
+   "g": "Samba e pagode",
+   "hora": "Confira",
+   "lugar": "Boteco do Junhão",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Pré-Réveillon do Boteco do Junhão",
    "vibe": "b"
   },
   {
