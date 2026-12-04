@@ -736,6 +736,22 @@
    "vibe": "c"
   },
   {
+   "id": "uriboca-vitrolacumbia-20261204",
+   "bairro": "Belém",
+   "cat": "musica",
+   "d": "Vitrola Noite especial na Cervejaria Uriboca: o DJ, jornalista e produtor cultural peruano @lucho.pacora comanda uma noite de cúmbia 100% em vinil. Happy Uri até 20h e entrada grátis a noite toda.",
+   "data": "2026-12-04",
+   "fonte": "https://www.instagram.com/cervejariauriboca/p/DgYV_WwIYQy/",
+   "fonteNome": "@cervejariauriboca",
+   "g": "Vitrola",
+   "hora": "Confira",
+   "lugar": "Cervejaria Uriboca",
+   "preco": "Grátis",
+   "sit": "a",
+   "t": "Vitrola Noite: cúmbia em vinil com Lucho Pacora",
+   "vibe": "b"
+  },
+  {
    "id": "amazon-bbq-fest-20261205",
    "bairro": "Val-de-Cans",
    "cat": "gastro",
@@ -1039,6 +1055,22 @@
    "sit": "a",
    "t": "Feira do Artesanato de Ananindeua",
    "vibe": "c"
+  },
+  {
+   "id": "feiraodourado-20261205",
+   "bairro": "Cidade Velha",
+   "cat": "cultura",
+   "d": "Feirão Dourado na Casa Dourada: programação, marcas e produções independentes, esquenta para o Festival Psica e lançamento da coleção \"Nosso tempo é o Norte\" da Loja Psica. A Cervejaria Uriboca também estará lá. Rua Dr. Malcher, 15.",
+   "data": "2026-12-05",
+   "fonte": "https://www.instagram.com/lojapsica/p/DgI-67fNFj3/",
+   "fonteNome": "@lojapsica",
+   "g": "Feira",
+   "hora": "9h",
+   "lugar": "Casa Dourada",
+   "preco": "Confira",
+   "sit": "a",
+   "t": "Feirão Dourado",
+   "vibe": "b"
   },
   {
    "id": "festival-kids-20261205",
