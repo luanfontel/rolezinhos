@@ -24558,31 +24558,35 @@
     },
     {
       "id": "loc533",
-      "nome": "Espaço Cultural Woodstock",
+      "nome": "Woodstock (Espaço Cultural)",
       "descricao": "Perfil restrito por idade; não consegui ler a programação.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Nazaré",
+      "endereco": "Al. Lúcio Amaral, 364",
+      "latitude": -1.4546951,
+      "longitude": -48.4792683,
       "categoria_principal": "Espaço cultural",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/espacoculturalwoodstock/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Woodstock%20%28Espa%C3%A7o%20Cultural%29%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24591,7 +24595,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -24601,28 +24604,32 @@
       "nome": "Buchicho Bar",
       "descricao": "Terça a domingo, a partir das 17h30, com música ao vivo e DJ.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": "Av. Conselheiro Furtado (bio diz 115, post diz 1153; confirmar)",
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Batista Campos",
+      "endereco": "Av. Conselheiro Furtado, 1153",
+      "latitude": -1.4572112,
+      "longitude": -48.4884692,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/buchichobar/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Buchicho%20Bar%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24631,7 +24638,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -24641,28 +24647,32 @@
       "nome": "Cervejaria Uriboca",
       "descricao": "Cervejaria artesanal amazônica com programação de música (Vitrola, Bueiro da Saudade).",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Umarizal",
+      "endereco": "R. Bernal do Couto, 579",
+      "latitude": -1.4412362,
+      "longitude": -48.4852663,
       "categoria_principal": "Cervejaria",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/cervejariauriboca/",
       "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cervejaria%20Uriboca%2C%20Bel%C3%A9m%20-%20PA",
+      "telefone": "(91) 98431-4810",
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24671,38 +24681,41 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
     },
     {
       "id": "loc536",
-      "nome": "Rebuw",
+      "nome": "Rebuw Club",
       "descricao": "Bar de terça a domingo; happy hour das 17h às 19h e drinks pela metade até 22h (post de dezembro).",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Umarizal",
+      "endereco": "R. Bernal do Couto, 571",
+      "latitude": -1.441295,
+      "longitude": -48.4853718,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/rebuwclub/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rebuw%20Club%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24711,7 +24724,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -24721,28 +24733,32 @@
       "nome": "Bar Samaúma",
       "descricao": "Funciona todos os dias a partir das 19h, no centro de Belém.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": "Generalíssimo, 1354 (conforme a bio)",
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Nazaré",
+      "endereco": "Av. Generalíssimo Deodoro, 1354",
+      "latitude": -1.4529973,
+      "longitude": -48.4829617,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/barsamauma/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bar%20Sama%C3%BAma%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24751,7 +24767,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -24761,28 +24776,32 @@
       "nome": "Tuy Cultural",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Jurunas",
+      "endereco": "R. dos Tamoios, 1587",
+      "latitude": -1.4608007,
+      "longitude": -48.4916771,
       "categoria_principal": "Espaço cultural",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/tuy.cultural/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tuy%20Cultural%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24791,7 +24810,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -24838,31 +24856,35 @@
     },
     {
       "id": "loc540",
-      "nome": "O Bar Teodoro",
+      "nome": "Teodoro Bar",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Umarizal",
+      "endereco": "Av. Generalíssimo Deodoro, 283",
+      "latitude": -1.4427325,
+      "longitude": -48.4826997,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/obarteodoro/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Teodoro%20Bar%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24871,38 +24893,41 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
     },
     {
       "id": "loc541",
-      "nome": "Doc Ca Resto e Choperia",
+      "nome": "DOCCA Restô e Choperia",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Umarizal",
+      "endereco": "R. Bernal do Couto, 38",
+      "latitude": -1.4446614,
+      "longitude": -48.4884251,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/doccarestoechoperia/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DOCCA%20Rest%C3%B4%20e%20Choperia%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24911,7 +24936,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -25001,28 +25025,32 @@
       "nome": "Boteco do Junhão",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Guamá",
+      "endereco": "Av. Conselheiro Furtado, 3915",
+      "latitude": -1.4556733,
+      "longitude": -48.4637881,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/boteco_do_junhao/",
       "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boteco%20do%20Junh%C3%A3o%2C%20Bel%C3%A9m%20-%20PA",
+      "telefone": "(91) 98229-5702",
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25031,7 +25059,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -25081,28 +25108,32 @@
       "nome": "Seu Beja",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Nazaré",
+      "endereco": "Tv. Benjamin Constant, 1396 (entre Av. Cmte. Brás de Aguiar)",
+      "latitude": -1.4542797,
+      "longitude": -48.4885878,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/seubeja/",
       "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seu%20Beja%2C%20Bel%C3%A9m%20-%20PA",
+      "telefone": "(91) 98193-9544",
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25111,38 +25142,41 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
     },
     {
       "id": "loc547",
-      "nome": "Capital Lounge Bar",
+      "nome": "Capital Lounge e Bar",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Nazaré",
+      "endereco": "Av. Cmte. Brás de Aguiar, 420",
+      "latitude": -1.454846,
+      "longitude": -48.4879711,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/capitalloungebar/",
-      "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
+      "site_url": "https://capitalloungebar.com.br",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Capital%20Lounge%20e%20Bar%2C%20Bel%C3%A9m%20-%20PA",
+      "telefone": "(91) 98519-6864",
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25151,7 +25185,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -25161,28 +25194,32 @@
       "nome": "Mercatto Rooftop",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "São Brás",
+      "endereco": "Mercado de São Brás",
+      "latitude": -1.4515324,
+      "longitude": -48.4684448,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/mercattorooftop/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mercatto%20Rooftop%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas/telefone",
+          "origem": "Google Maps, conferido em 04/12/2026 pelo nome e cruzado com o Instagram"
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25191,7 +25228,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
