@@ -422,7 +422,9 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Grand Theft Comedy: último solo de 2026 no Black Pub",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_blackpub_comedy.png",
+   "img": "ev/print_blackpub_comedy.png"
   },
   {
    "id": "blackpubprime-dks-20261204",
@@ -701,7 +703,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Abertura das Confras no Seu Saint",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_seusaint.png",
+   "img": "ev/print_seusaint.png"
   },
   {
    "id": "studiopub-rodizio-20261204",
@@ -754,7 +758,9 @@
    "sit": "p",
    "t": "Tropykaos: última edição do ano",
    "vibe": "b",
-   "produtora": "Tropykaos"
+   "produtora": "Tropykaos",
+   "flyer": "ev/print_tropykaos.png",
+   "img": "ev/print_tropykaos.png"
   },
   {
    "id": "tuy-adelbert-20261204",
@@ -987,7 +993,9 @@
    "preco": "Entrada grátis a noite toda",
    "sit": "p",
    "t": "Revoada no Black Pub Prime",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_blackpubprime_revoada.png",
+   "img": "ev/print_blackpubprime_revoada.png"
   },
   {
    "id": "bonazo-pagoderock-20261205",
@@ -1104,34 +1112,37 @@
    "id": "feira-amazonia-natal-20261205",
    "bairro": "Jurunas",
    "cat": "festival",
-   "d": "Edição de Natal da Feira Amazônia, das 10h às 18h, com mais de 50 expositores de economia criativa (moda circular, artesanato, perfumaria), show de carimbó, espaço kids, flash tattoo, massagem, sorteio de vale-presente e gastronomia variada. Ambiente climatizado, ao lado da Praça Amazonas.",
+   "d": "Feira Amazônia de Natal, das 10h às 18h, no Polo Joalheiro (Espaço São José Liberto, Praça Amazonas), com ambiente climatizado. Churrasco gaúcho, festival de tortas, culinária regional, comida japonesa, cerveja gelada, mais de 50 expositores de economia criativa, flash tattoo, espaço kids, show de carimbó, massagem e sorteio de vale-presente de R$ 200. Entrada gratuita.",
    "data": "2026-12-05",
-   "fonte": "https://www.portalcitynews.com.br/noticias/belempa--feira-amazonia-anuncia-edicao-de-natal-no-polo-joalheiro",
-   "fonteNome": "Portal City News (Amazônia Brechó)",
+   "fonte": "https://www.instagram.com/p/DgVJvG1xYCs/",
+   "fonteNome": "@amazoniabrecho",
    "g": "Feira",
    "hora": "10h",
    "lugar": "Polo Joalheiro (Espaço São José Liberto)",
-   "preco": "Entrada gratuita",
+   "preco": "Grátis",
    "sit": "a",
    "t": "Feira Amazônia: edição de Natal",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DgVJvG1xYCs.jpg"
   },
   {
    "id": "feira-artesanato-ananindeua-20261205",
    "bairro": "Cidade Nova",
    "cat": "festival",
    "cidade": "Ananindeua",
-   "d": "Feira do Artesanato de Ananindeua, com artesãos locais, às sextas e sábados das 16h às 21h e aos domingos das 8h às 12h (horário informado pela prefeitura em janeiro de 2026; confira antes de ir).",
+   "d": "Feira do Artesanato de Ananindeua, em frente ao Terminal de Ônibus do Abacatão (Cidade Nova 7, Avenida Arterial 5). Artesanato, brechó, gastronomia e música ao vivo. Funciona sexta e sábado das 16h às 22h e domingo das 8h às 12h.",
    "data": "2026-12-05",
    "fonte": "https://www.ananindeua.pa.gov.br/sedec/noticia/9312/feira-do-artesanato-inicia-2026-com-incentivo-ao-empreendedorismo-em-ananindeua",
    "fonteNome": "Prefeitura de Ananindeua",
    "g": "Feira",
    "hora": "16h",
-   "lugar": "Feira do Artesanato de Ananindeua",
+   "lugar": "Feira do Artesanato de Ananindeua (Cidade Nova 7, Av. Arterial 5)",
    "preco": "Confira",
    "sit": "a",
    "t": "Feira do Artesanato de Ananindeua",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/ig_DdcWqBlsA4N.jpg",
+   "img": "ev/ig_DdcWqBlsA4N.jpg"
   },
   {
    "id": "feiraodourado-20261205",
@@ -1219,7 +1230,9 @@
    "preco": "Confira",
    "sit": "a",
    "t": "Lançamento do videoclipe Meu Ar no Kassahara",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_kassahara_meuar.png",
+   "img": "ev/print_kassahara_meuar.png"
   },
   {
    "id": "katedral-20261205",
@@ -1261,7 +1274,7 @@
    "id": "lightrun-20261205",
    "bairro": "Umarizal",
    "cat": "manha",
-   "d": "Corrida noturna de 7 km com largada e chegada no estacionamento da Academia Companhia Belém (Rua Municipalidade, perto da Doca). Depois da prova, set do DJ Gui Boratto. Inscrição pelo app TFSports.",
+   "d": "Corrida noturna de 7 km com largada e chegada no estacionamento da Academia Companhia Belém (Rua Municipalidade, perto da Doca). Depois da prova, set do DJ Gui Boratto. Inscrição pelo app TFSports. Corrida de 7 km com largada às 23h, com Gui Boratto na arena. Cupons de 15% de desconto na inscrição: CIABELEM15 e CIAFIT15. Realização: Track&Field Experience Running, Porto Saúde e Companhia Athletica.",
    "data": "2026-12-05",
    "fechado": true,
    "fonte": "https://diariodopara.com.br/cotidiano/light-run-corrida-noturna-de-7-km-promete-movimentar-belem-em-dezembro/",
@@ -1269,10 +1282,12 @@
    "g": "Corrida",
    "hora": "23h",
    "lugar": "Rua Municipalidade, perto da Doca",
-   "preco": "Confira",
+   "preco": "R$ 119,90 (1º lote)",
    "sit": "s",
    "t": "Light Run",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/lightrun.webp",
+   "img": "ev/lightrun.webp"
   },
   {
    "id": "luz-ana-unger-20261205",
@@ -1504,7 +1519,9 @@
    "preco": "Mulher na lista grátis até 01h; homem até 00h",
    "sit": "p",
    "t": "Projeto Nostalgia no Stadium",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_stadium.png",
+   "img": "ev/print_stadium.png"
   },
   {
    "id": "superfesta-jao-20261205",
@@ -1654,18 +1671,20 @@
    "bairro": "Bengui",
    "cat": "cultura",
    "cidade": "Belém",
-   "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem pela Usina da Paz do Bengui e pelo Shopping Grão Pará.",
+   "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem pela Usina da Paz do Bengui e pelo Shopping Grão Pará. Rota a partir das 17h, com acompanhamento ao vivo. Saída: Fábrica Solar Coca-Cola. Paradas: Usina da Paz do Bengui e Shopping Grão-Pará (+B Supermercados). Final: Parque das Cidades.",
    "data": "2026-12-06",
    "fechado": false,
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
    "hora": "17h",
-   "lugar": "Usina da Paz do Bengui e Shopping Grão Pará",
+   "lugar": "Rota pela Grande Belém (saída da Fábrica Solar Coca-Cola)",
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "casaapoena-circular-20261206",
@@ -1748,17 +1767,19 @@
    "bairro": "Cidade Nova",
    "cat": "festival",
    "cidade": "Ananindeua",
-   "d": "Feira do Artesanato de Ananindeua, com artesãos locais, às sextas e sábados das 16h às 21h e aos domingos das 8h às 12h (horário informado pela prefeitura em janeiro de 2026; confira antes de ir).",
+   "d": "Feira do Artesanato de Ananindeua, em frente ao Terminal de Ônibus do Abacatão (Cidade Nova 7, Avenida Arterial 5). Artesanato, brechó, gastronomia e música ao vivo. Funciona sexta e sábado das 16h às 22h e domingo das 8h às 12h.",
    "data": "2026-12-06",
    "fonte": "https://www.ananindeua.pa.gov.br/sedec/noticia/9312/feira-do-artesanato-inicia-2026-com-incentivo-ao-empreendedorismo-em-ananindeua",
    "fonteNome": "Prefeitura de Ananindeua",
    "g": "Feira",
    "hora": "8h",
-   "lugar": "Feira do Artesanato de Ananindeua",
+   "lugar": "Feira do Artesanato de Ananindeua (Cidade Nova 7, Av. Arterial 5)",
    "preco": "Confira",
    "sit": "a",
    "t": "Feira do Artesanato de Ananindeua",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/ig_DdcWqBlsA4N.jpg",
+   "img": "ev/ig_DdcWqBlsA4N.jpg"
   },
   {
    "id": "feira-nipo-natal-20261206",
@@ -1989,25 +2010,29 @@
    "preco": "Entrada gratuita, sem couvert e sem 10%",
    "sit": "p",
    "t": "Samba das Mangueiras no Baiúca do Mercado de São Brás",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_baiuca.png",
+   "img": "ev/print_baiuca.png"
   },
   {
    "id": "caravana-coca-belem-20261207",
    "bairro": "Icoaraci",
    "cat": "cultura",
    "cidade": "Belém",
-   "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem por Preço Baixo e Assaí da Augusto Montenegro e pela Casa Santa, em Icoaraci.",
+   "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem por Preço Baixo e Assaí da Augusto Montenegro e pela Casa Santa, em Icoaraci. Rota a partir das 17h, com acompanhamento ao vivo. Saída: Fábrica Solar Coca-Cola. Paradas: Preço Baixo (Av. Augusto Montenegro), Assaí Atacadista (Av. Augusto Montenegro), Casa Santa em Icoaraci e Atacadão (Av. Augusto Montenegro). Final: Fábrica Solar Coca-Cola.",
    "data": "2026-12-07",
    "fechado": false,
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
    "hora": "17h",
-   "lugar": "Icoaraci (Casa Santa) e Augusto Montenegro",
+   "lugar": "Rota pela Grande Belém (saída da Fábrica Solar Coca-Cola)",
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "cine-libero-20261207",
@@ -2122,7 +2147,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "caravana-coca-marituba-20261208",
@@ -2140,7 +2167,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "cine-libero-20261208",
@@ -2241,18 +2270,20 @@
    "bairro": "Guamá",
    "cat": "cultura",
    "cidade": "Belém",
-   "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem pela Usina da Paz do Guamá, pelo Jurunas e pelo Mateus Doca.",
+   "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem pela Usina da Paz do Guamá, pelo Jurunas e pelo Mateus Doca. Rota a partir das 16h, com acompanhamento ao vivo. Saída: Fábrica Solar Coca-Cola. Paradas: Usina da Paz do Guamá, Usina da Paz do Jurunas, Atacadão Portal e Econômico Umarizal. Final: Mateus Doca.",
    "data": "2026-12-09",
    "fechado": false,
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
-   "hora": "17h",
-   "lugar": "Usina da Paz do Guamá, Jurunas e Mateus Doca",
+   "hora": "16h",
+   "lugar": "Rota pela Grande Belém (saída da Fábrica Solar Coca-Cola)",
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "cine-libero-20261209",
@@ -2381,7 +2412,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "bb-baile-cupijo-20261211",
@@ -2453,7 +2486,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/caravana_coca.png",
+   "img": "ev/caravana_coca.png"
   },
   {
    "id": "psica-2026-20261211",
@@ -2561,7 +2596,9 @@
    "preco": "1º lote: R$ 30 individual, R$ 50 duplo",
    "sit": "a",
    "t": "Pré-Réveillon do Boteco do Bilão com Toninho Geraes",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/print_bilao_prereveillon.png",
+   "img": "ev/print_bilao_prereveillon.png"
   },
   {
    "id": "geekzada-262-20261212",
@@ -3039,29 +3076,32 @@
   },
   {
    "id": "cabanus-aftermatal-20261225",
-   "bairro": "",
+   "bairro": "Guanabara",
    "cat": "musica",
-   "d": "Primeiro after de Natal da Cabanus, com funk, prog, rock doido e psy: Pedro Sena, Sacra, Coytada, Nexx, Daksha e Uchoa. Os portões abrem às 0h30, logo após a ceia. O local não aparece na legenda: confira no perfil. Produção: Cabanus.",
+   "d": "A última Cabanus do ano, na virada de 24 para 25/12, das 0h às 6h, no BoxClub (Passagem Olinto Meira, 55B, Guanabara, Ananindeua). Abertura dos portões às 0h. Ingressos no Meaple. Produção: Cabanus.",
    "data": "2026-12-25",
-   "fonte": "https://www.instagram.com/p/DgbBinQpbh9/",
-   "fonteNome": "@cabanusrev",
+   "fonte": "https://meaple.com.br/cabanus/cabanus-vanguarda",
+   "fonteNome": "Meaple",
    "g": "Eletrônica",
-   "hora": "0h30",
-   "lugar": "Local no perfil @cabanusrev",
-   "preco": "Ingressos limitados (link no perfil)",
+   "hora": "00h",
+   "lugar": "BoxClub",
+   "preco": "R$ 20 (lote solidário, com 1 kg de alimento não perecível) ou R$ 25 (1º lote)",
    "sit": "p",
-   "t": "Cabanus: After de Natal",
+   "t": "Cabanus Vanguarda: a última do ano",
    "vibe": "b",
-   "produtora": "Cabanus"
+   "produtora": "Cabanus",
+   "cidade": "Ananindeua",
+   "flyer": "ev/cabanus_vanguarda.jpg",
+   "img": "ev/cabanus_vanguarda.jpg"
   },
   {
    "id": "afterfest-studiopub-20261226",
-   "bairro": "",
+   "bairro": "Batista Campos",
    "cat": "musica",
-   "d": "Afterfest no Studio Pub. Ingressos no Bilheteria Digital.",
+   "d": "Afterfest, celebração dos 3 anos da banda Afterlife Experience. Programação: 20h DJ Júnior Soares, 21h Tributo ao Evanescence com Larissa Nascimento, 23h Afterlife Experience (Avenged Sevenfold, álbum de 2007 na íntegra) e 1h Soldiers of a Down (System of a Down). Studio Pub, Rua Presidente Pernambuco, 277. Ingressos na Bilheteria Digital.",
    "data": "2026-12-26",
-   "fonte": "https://www.bilheteriadigital.com/afterfest-26-de-dezembro",
-   "fonteNome": "Bilheteria Digital",
+   "fonte": "https://www.instagram.com/p/Dgf8XfuKDNY/",
+   "fonteNome": "@studiopubbelem",
    "g": "Festa",
    "hora": "20h",
    "lugar": "Studio Pub",
@@ -3069,8 +3109,7 @@
    "sit": "p",
    "t": "Afterfest",
    "vibe": "b",
-   "flyer": "ev/web_ef13624b82.jpg",
-   "img": "ev/web_ef13624b82.jpg"
+   "img": "ev/ig_Dgf8XfuKDNY.jpg"
   },
   {
    "id": "bb-noelfestival-20261226",
