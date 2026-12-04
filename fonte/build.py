@@ -24,6 +24,7 @@ for e in ev:
     if not f:
         m=re.search(r'/(?:p|reel)/([\w-]+)/',e.get('fonte',''))
         if m and os.path.exists(os.path.join(OUT,'ev','ig_%s.jpg'%m.group(1))): f='ev/ig_%s.jpg'%m.group(1)
+    if not f and e.get('flyer') and os.path.exists(os.path.join(OUT,e['flyer'])): f=e['flyer']
     if f: e['img']=f
     else:
         if e.get('img'): miss.append(e['id'])

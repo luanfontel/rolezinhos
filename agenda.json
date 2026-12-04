@@ -190,7 +190,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "mangajambu-bregoso-20261203",
@@ -294,7 +295,8 @@
    "preco": "Confira",
    "sit": "p",
    "t": "The Body: Welcome Back to 2004, no Baiúca",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgYbYO8H-Qo.jpg"
   },
   {
    "id": "balacool-rodizio-20261204",
@@ -328,7 +330,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "De Mala e Cuia: teatro para crianças",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_c24440a838.jpg",
+   "img": "ev/web_c24440a838.jpg"
   },
   {
    "id": "bb-livro-regina-20261204",
@@ -360,7 +364,9 @@
    "preco": "R$ 40 (meia) e R$ 80 (inteira)",
    "sit": "s",
    "t": "Odisseu, o musical",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_7b242726db.jpg",
+   "img": "ev/web_7b242726db.jpg"
   },
   {
    "id": "bilao-samba-20261204",
@@ -377,7 +383,8 @@
    "preco": "Confira",
    "sit": "a",
    "t": "Samba & Pagodinho no Boteco do Bilão",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgcvVzjhyym.jpg"
   },
   {
    "id": "blackdog-redhot-20261204",
@@ -431,7 +438,8 @@
    "preco": "Confira (camarote R$ 300 para até 10 pessoas)",
    "sit": "p",
    "t": "DKS no Submundo 2K26, Black Pub Prime",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dgc6PSsFkDD.jpg"
   },
   {
    "id": "bonazo-divasbrega-20261204",
@@ -447,7 +455,8 @@
    "preco": "Lista Pix unissex: 1º lote R$ 10 (até 0h de hoje)",
    "sit": "p",
    "t": "As Divas do Brega no Novo Bonazo",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgZ7hI0pT_v.jpg"
   },
   {
    "id": "bruno-sutter-ozzy-20261204",
@@ -488,7 +497,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "galpao500-sextou-20261204",
@@ -504,7 +514,8 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Sexta no Galpão 500: Vaguinho DB e Samba New",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgfCAn3R1KR.jpg"
   },
   {
    "id": "hot-classics-20261204",
@@ -539,7 +550,8 @@
    "preco": "Lista PIX R$ 20; lista free até 23h",
    "sit": "p",
    "t": "Rock Doido no Kiösk",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgabtsWNIJm.jpg"
   },
   {
    "id": "mangajambu-sertaneja-20261204",
@@ -593,7 +605,8 @@
    "preco": "Grátis (inscrição no Sympla)",
    "sit": "s",
    "t": "Oficina Pará na Cuia: artesanato amazônico",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_0c5ad41a0b.png"
   },
   {
    "id": "ovibe-nacasinha-20261204",
@@ -733,7 +746,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Adelbert Carneiro lança \"De Cara pro Mato\" no Tuy",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DgYjoysh_-w.jpg"
   },
   {
    "id": "uriboca-vitrolacumbia-20261204",
@@ -749,7 +763,8 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Vitrola Noite: cúmbia em vinil com Lucho Pacora",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgYV_WwIYQy.jpg"
   },
   {
    "id": "amazon-bbq-fest-20261205",
@@ -782,7 +797,9 @@
    "preco": "R$ 269 (inclui transporte e café)",
    "sit": "a",
    "t": "AERÁ Pouso: yoga, lira e DJ em Cotijuba",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_04cf12fb7b.jpg",
+   "img": "ev/web_04cf12fb7b.jpg"
   },
   {
    "id": "bb-arte-de-rua-20261205",
@@ -798,7 +815,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Amazônia Arte de Rua na Casa Dourada",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_3440232c1f.jpg",
+   "img": "ev/web_3440232c1f.jpg"
   },
   {
    "id": "bb-aventura-passeios-20261205",
@@ -814,7 +833,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Passeios da Amazônia Aventura: trilhas e arvorismo",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_ce4add380d.jpg",
+   "img": "ev/web_ce4add380d.jpg"
   },
   {
    "id": "bb-demalaecuia-20261205",
@@ -830,7 +851,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "De Mala e Cuia: teatro para crianças",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_c24440a838.jpg",
+   "img": "ev/web_c24440a838.jpg"
   },
   {
    "id": "bb-museuamazonias-20261205",
@@ -846,7 +869,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "Museu das Amazônias: programação de dezembro",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_1dc16bf15f.jpg",
+   "img": "ev/web_1dc16bf15f.jpg"
   },
   {
    "id": "bb-pandeiro-20261205",
@@ -862,7 +887,9 @@
    "preco": "Grátis",
    "sit": "s",
    "t": "Oficina gratuita de pandeiro com Netinho Albuquerque",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_57b5f80d71.jpg",
+   "img": "ev/web_57b5f80d71.jpg"
   },
   {
    "id": "bb-percyjackson-20261205",
@@ -878,7 +905,9 @@
    "preco": "R$ 45 (promocional) a R$ 80",
    "sit": "s",
    "t": "Percy Jackson: o espetáculo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_e43100463b.jpg",
+   "img": "ev/web_e43100463b.jpg"
   },
   {
    "id": "bb-toro-20261205",
@@ -894,7 +923,9 @@
    "preco": "Confira",
    "sit": "a",
    "t": "Toró: Festival Audiovisual Universitário de Belém",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ffecd2df11.jpg",
+   "img": "ev/web_ffecd2df11.jpg"
   },
   {
    "id": "blackdog-sabado-20261205",
@@ -947,7 +978,8 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Pagode Rock Doido no Bonazo",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgfdO6bxo3K.jpg"
   },
   {
    "id": "casaapoena-marcantes-20261205",
@@ -986,7 +1018,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "corrida-marinheiro-20261205",
@@ -1070,7 +1103,8 @@
    "preco": "Confira",
    "sit": "a",
    "t": "Feirão Dourado",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgI-67fNFj3.jpg"
   },
   {
    "id": "festival-kids-20261205",
@@ -1105,7 +1139,8 @@
    "preco": "Entrada free até 23h",
    "sit": "p",
    "t": "Sábado no Galpão 500: Erick Pirô, Daniel Dantas e Pagode do Mirim",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dgfg8tyxRWD.jpg"
   },
   {
    "id": "hitlegends-academy-20261205",
@@ -1157,7 +1192,8 @@
    "preco": "Ingressos no site katedral.com.br (valor: confira)",
    "sit": "p",
    "t": "Noite de pagode e nostalgia no Katedral",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgXreMAEY7X.jpg"
   },
   {
    "id": "kiosk-sabadao-20261205",
@@ -1174,7 +1210,8 @@
    "preco": "Lista free até 23h (nomes até 21h)",
    "sit": "p",
    "t": "Sabadão sem Juízo no Kiösk",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dga4tW6hHm0.jpg"
   },
   {
    "id": "lightrun-20261205",
@@ -1314,7 +1351,8 @@
    "preco": "Feijuca a R$ 39,99",
    "sit": "s",
    "t": "Feijuca no Quintal da Rizzo",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_Dgbop34BIHQ.jpg"
   },
   {
    "id": "seen-sunset-20261205",
@@ -1330,7 +1368,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Sunset SEEN",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DggQez9DRTW.jpg"
   },
   {
    "id": "sescgeek-linkinpark-20261205",
@@ -1417,7 +1456,8 @@
    "preco": "R$ 15 (sujeito a alteração)",
    "sit": "p",
    "t": "Ocupa Tuy: edição Samba Reggae",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgbEd0YlfpS.jpg"
   },
   {
    "id": "wildcats-party-20261205",
@@ -1451,7 +1491,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Yoga na Fazenda",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DgX7AdeIfL2.jpg"
   },
   {
    "id": "bb-batucada-beco-20261206",
@@ -1467,7 +1508,9 @@
    "preco": "Grátis",
    "sit": "p",
    "t": "Batucada Beco do Carmo",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_1a1c6702ba.jpg",
+   "img": "ev/web_1a1c6702ba.jpg"
   },
   {
    "id": "bb-circular-20261206",
@@ -1483,7 +1526,9 @@
    "preco": "Grátis",
    "sit": "p",
    "t": "64º Circular Campina Cidade Velha",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_a0b8d95eb5.jpg",
+   "img": "ev/web_a0b8d95eb5.jpg"
   },
   {
    "id": "bb-cosplaycon-20261206",
@@ -1499,7 +1544,9 @@
    "preco": "1 brinquedo novo por pessoa",
    "sit": "a",
    "t": "Cosplay Con Belém",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_ad2426be24.jpg",
+   "img": "ev/web_ad2426be24.jpg"
   },
   {
    "id": "bb-demalaecuia-20261206",
@@ -1515,7 +1562,9 @@
    "preco": "Grátis",
    "sit": "a",
    "t": "De Mala e Cuia: teatro para crianças",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_c24440a838.jpg",
+   "img": "ev/web_c24440a838.jpg"
   },
   {
    "id": "bilao-tardezinha-20261206",
@@ -1532,7 +1581,8 @@
    "preco": "Confira",
    "sit": "a",
    "t": "Tardezinha do Boteco do Bilão: Dia Nacional do Samba",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgfVgCqB5JI.jpg"
   },
   {
    "id": "caravana-coca-belem-20261206",
@@ -1588,7 +1638,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "cosplaycon-doca-20261206",
@@ -1674,7 +1725,8 @@
    "preco": "Entrada free até 23h",
    "sit": "p",
    "t": "After do Galpão 500",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgdXfCDgPlU.jpg"
   },
   {
    "id": "gilson-sambadahoragrande-20261206",
@@ -1690,7 +1742,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Samba da Hora Grande na Casa do Gilson",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DgTATP6yR8V.jpg"
   },
   {
    "id": "junhao-samba-20261206",
@@ -1706,7 +1759,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Roda de samba no Boteco do Junhão",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgS1FSSBb1d.jpg"
   },
   {
    "id": "kiosk-domingueira-20261206",
@@ -1723,7 +1777,8 @@
    "preco": "Entrada liberada",
    "sit": "p",
    "t": "Domingueira do Kiösk",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgbEApqJFyC.jpg"
   },
   {
    "id": "mangajambu-pagode-20261206",
@@ -1757,7 +1812,8 @@
    "preco": "Ingressos na Tickzi (lotes; 3º lote em venda)",
    "sit": "p",
    "t": "Sunset do Maneva + convidados no NaBêra",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgduP7-OX7B.jpg"
   },
   {
    "id": "pokebelempa-trocas-20261206",
@@ -1793,7 +1849,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Samba com Mariza Black no Quintal da Rizzo",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgboBhThD22.jpg"
   },
   {
    "id": "studiopub-somniva-20261206",
@@ -1866,7 +1923,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "ovibe-onda-20261207",
@@ -1919,7 +1977,9 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Labiosa: stand-up com Livona",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_bf0d38516b.jpg",
+   "img": "ev/web_bf0d38516b.jpg"
   },
   {
    "id": "brasil-encantado-20261208",
@@ -1996,7 +2056,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "katedral-3anos-20261208",
@@ -2013,7 +2074,8 @@
    "preco": "Confira",
    "sit": "p",
    "t": "3 anos do Katedral",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgYNpoImgOw.jpg"
   },
   {
    "id": "marambar-rallydosamba-20261208",
@@ -2030,7 +2092,8 @@
    "preco": "Confira (ingresso pelo Sympla)",
    "sit": "a",
    "t": "Rally do Samba no Marambar",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DgaZ1BDxucl.jpg"
   },
   {
    "id": "rolee-aniversario-poppshow-20261208",
@@ -2046,7 +2109,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Aniversário da Banda Pop Show",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_ab838799fa.jpg",
+   "img": "ev/web_ab838799fa.jpg"
   },
   {
    "id": "bb-zonafranca-20261209",
@@ -2062,7 +2127,9 @@
    "preco": "R$ 10 (meia) e R$ 20 (inteira)",
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_35fc37e168.jpg",
+   "img": "ev/web_35fc37e168.jpg"
   },
   {
    "id": "caravana-coca-belem-20261209",
@@ -2100,7 +2167,8 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_ed7ab8e56d.jpg"
   },
   {
    "id": "bb-corporio-20261210",
@@ -2116,7 +2184,9 @@
    "preco": "Grátis",
    "sit": "s",
    "t": "Corpo-Rio: espetáculo de cultura ballroom",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_68920b7961.jpg",
+   "img": "ev/web_68920b7961.jpg"
   },
   {
    "id": "bb-extremonorte-20261210",
@@ -2132,7 +2202,9 @@
    "preco": "R$ 10 (meia) e R$ 20 (inteira)",
    "sit": "s",
    "t": "Extremo Norte: Rios e Ruínas (Dalcídio Jurandir)",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_b2335e67ff.jpg",
+   "img": "ev/web_b2335e67ff.jpg"
   },
   {
    "id": "bb-marcelino-20261210",
@@ -2148,7 +2220,9 @@
    "preco": "Grátis, sem couvert",
    "sit": "a",
    "t": "Marcelino à Noite com Nat Esquema",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_d28bcfb84b.jpg",
+   "img": "ev/web_d28bcfb84b.jpg"
   },
   {
    "id": "bb-ultimacaliente-20261210",
@@ -2164,7 +2238,9 @@
    "preco": "R$ 20 (solo) e R$ 35 (duplo)",
    "sit": "p",
    "t": "La Última Caliente del Año: festa latina",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_ca9a5ccc1d.jpg",
+   "img": "ev/web_ca9a5ccc1d.jpg"
   },
   {
    "id": "bb-zonafranca-20261210",
@@ -2180,7 +2256,9 @@
    "preco": "R$ 10 (meia) e R$ 20 (inteira)",
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_35fc37e168.jpg",
+   "img": "ev/web_35fc37e168.jpg"
   },
   {
    "id": "caravana-coca-benevides-20261210",
@@ -2214,7 +2292,9 @@
    "preco": "Grátis",
    "sit": "p",
    "t": "Baile do Mestre Cupijó com Elói Iglesias (abertura do Psica)",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_8d00cdec75.jpg",
+   "img": "ev/web_8d00cdec75.jpg"
   },
   {
    "id": "bb-erauma-vez-20261211",
@@ -2230,7 +2310,9 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Era uma vez: dança com contos de fadas",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_a7d45aa7ee.jpg",
+   "img": "ev/web_a7d45aa7ee.jpg"
   },
   {
    "id": "bb-zonafranca-20261211",
@@ -2246,7 +2328,9 @@
    "preco": "R$ 10 (meia) e R$ 20 (inteira)",
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_35fc37e168.jpg",
+   "img": "ev/web_35fc37e168.jpg"
   },
   {
    "id": "caravana-coca-castanhal-20261211",
@@ -2300,7 +2384,8 @@
    "preco": "R$ 250",
    "sit": "s",
    "t": "Workshop de Bolas de Natal",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DgdPjh0p306.jpg"
   },
   {
    "id": "bb-aventura-passeios-20261212",
@@ -2316,7 +2401,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Amazônia Aventura: Trilha Breu Branco e Combo Maguari",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_ce4add380d.jpg",
+   "img": "ev/web_ce4add380d.jpg"
   },
   {
    "id": "bb-nossotom-20261212",
@@ -2332,7 +2419,9 @@
    "preco": "Grátis",
    "sit": "p",
    "t": "Nosso Tom pelas Ruas de Belém",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_6bf63a8298.jpg",
+   "img": "ev/web_6bf63a8298.jpg"
   },
   {
    "id": "bb-zonafranca-20261212",
@@ -2348,7 +2437,9 @@
    "preco": "R$ 10 (meia) e R$ 20 (inteira)",
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_35fc37e168.jpg",
+   "img": "ev/web_35fc37e168.jpg"
   },
   {
    "id": "bilao-prereveillon-20261212",
@@ -2437,7 +2528,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Sunset SEEN",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DggQez9DRTW.jpg"
   },
   {
    "id": "bb-batucada-beco-20261213",
@@ -2453,7 +2545,9 @@
    "preco": "Grátis",
    "sit": "p",
    "t": "Batucada Beco do Carmo",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_1a1c6702ba.jpg",
+   "img": "ev/web_1a1c6702ba.jpg"
   },
   {
    "id": "bb-hilda-20261213",
@@ -2469,7 +2563,9 @@
    "preco": "R$ 45 (promocional) a R$ 80",
    "sit": "s",
    "t": "As Vidas de Hilda Furacão",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_1a0acabc9b.jpg",
+   "img": "ev/web_1a0acabc9b.jpg"
   },
   {
    "id": "bb-zonafranca-20261213",
@@ -2485,7 +2581,9 @@
    "preco": "R$ 10 (meia) e R$ 20 (inteira)",
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_35fc37e168.jpg",
+   "img": "ev/web_35fc37e168.jpg"
   },
   {
    "id": "geekzada-262-20261213",
@@ -2521,7 +2619,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Pré-Réveillon do Boteco do Junhão",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_DggY0DJxjOd.jpg"
   },
   {
    "id": "lago-dos-cisnes-20261215",
@@ -2558,7 +2657,9 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Elas Cantam Elas: anos 70, 80 e 90",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_50b808fbc5.jpg",
+   "img": "ev/web_50b808fbc5.jpg"
   },
   {
    "id": "bb-marcelino-20261217",
@@ -2574,7 +2675,9 @@
    "preco": "Grátis, sem couvert",
    "sit": "a",
    "t": "Marcelino à Noite com Nat Esquema",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_d28bcfb84b.jpg",
+   "img": "ev/web_d28bcfb84b.jpg"
   },
   {
    "id": "raiz-bailedaflow-20261218",
@@ -2609,7 +2712,8 @@
    "preco": "Ingressos no Sympla",
    "sit": "p",
    "t": "Studio Pub Rock Festival – Celebration Days (dia 1)",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dgd6pbut3yi.jpg"
   },
   {
    "id": "balacool-6anos-20261219",
@@ -2640,7 +2744,9 @@
    "preco": "A partir de R$ 23",
    "sit": "p",
    "t": "Surf Club 008: Rush",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_5a272579e9.jpg",
+   "img": "ev/web_5a272579e9.jpg"
   },
   {
    "id": "bonazo-botecodocf-20261219",
@@ -2708,7 +2814,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Sunset SEEN",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DggQez9DRTW.jpg"
   },
   {
    "bairro": "Batista Campos",
@@ -2727,7 +2834,8 @@
    "preco": "Ingressos no Sympla",
    "sit": "p",
    "t": "Studio Pub Rock Festival – Celebration Days (dia 2)",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dgd6pbut3yi.jpg"
   },
   {
    "id": "bb-corrida-papainoel-20261220",
@@ -2743,7 +2851,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "31ª Corrida do Papai Noel",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_2f3e6c1c62.jpg",
+   "img": "ev/web_2f3e6c1c62.jpg"
   },
   {
    "bairro": "Batista Campos",
@@ -2762,7 +2872,8 @@
    "preco": "Ingressos no Sympla",
    "sit": "p",
    "t": "Studio Pub Rock Festival – Celebration Days (dia 3)",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dgd6pbut3yi.jpg"
   },
   {
    "id": "washoku-matsuri-20261220",
@@ -2796,7 +2907,9 @@
    "preco": "R$ 35 (até 15/12) e R$ 40",
    "sit": "s",
    "t": "São Amores: Romeu e Julieta entre Remo e Paysandu",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_e23186f2ef.jpg",
+   "img": "ev/web_e23186f2ef.jpg"
   },
   {
    "id": "cabanus-aftermatal-20261225",
@@ -2828,7 +2941,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Noel Festival 2026",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_e74ffc369c.jpg",
+   "img": "ev/web_e74ffc369c.jpg"
   },
   {
    "id": "rolee-lento-distante-20261227",
@@ -2844,7 +2959,9 @@
    "preco": "R$ 18 a R$ 28,13",
    "sit": "p",
    "t": "Show: Lento, Distante + Jobsorato",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_bd08248f69.webp",
+   "img": "ev/web_bd08248f69.webp"
   },
   {
    "id": "artefazenda-reveillon-20261231",
@@ -2861,7 +2978,8 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Virada na Arte Fazenda Renascer",
-   "vibe": "c"
+   "vibe": "c",
+   "img": "ev/ig_DgNXswaRjBq.jpg"
   },
   {
    "id": "casanaareia-reveillon-20261231",
@@ -2878,7 +2996,8 @@
    "preco": "Ingressos à venda (link na bio)",
    "sit": "a",
    "t": "Réveillon Amazônia Atlântica 2027, na Casa na Areia",
-   "vibe": "b"
+   "vibe": "b",
+   "img": "ev/ig_Dga5_Z4Po8T.jpg"
   },
   {
    "id": "rolee-carnalate-20270116",
@@ -2894,7 +3013,9 @@
    "preco": "R$ 45 a R$ 135",
    "sit": "p",
    "t": "Carnalate! 2027",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_ea3fe54397.webp",
+   "img": "ev/web_ea3fe54397.webp"
   },
   {
    "id": "rolee-latinetudes-20270116",
@@ -2910,7 +3031,9 @@
    "preco": "A partir de R$ 33,75",
    "sit": "p",
    "t": "Latinetudes: edição Carnaval",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_90f40f75bc.webp",
+   "img": "ev/web_90f40f75bc.webp"
   },
   {
    "id": "networking-miyashita-20270306",
@@ -2926,7 +3049,9 @@
    "preco": "Gratuito no Eventbrite, confira",
    "sit": "a",
    "t": "Curso de Networking e Marketing Pessoal",
-   "vibe": "c"
+   "vibe": "c",
+   "flyer": "ev/web_a101589d2b.jpg",
+   "img": "ev/web_a101589d2b.jpg"
   },
   {
    "id": "rolee-anacarolina-20270319",
@@ -2942,7 +3067,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Ana Carolina: Turnê 25 Anas",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_e214d6d1a2.jpg",
+   "img": "ev/web_e214d6d1a2.jpg"
   },
   {
    "id": "rolee-multiversogeek-20270327",
@@ -2958,7 +3085,9 @@
    "preco": "Confira",
    "sit": "a",
    "t": "Multiverso Geek: tributo a Akira Toriyama",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_d3c2678275.jpg",
+   "img": "ev/web_d3c2678275.jpg"
   },
   {
    "id": "rolee-lambadafest-20270402",
@@ -2974,7 +3103,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Lambada Fest",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_e8968946e1.jpg",
+   "img": "ev/web_e8968946e1.jpg"
   },
   {
    "id": "rolee-festamichael2-20270417",
@@ -3006,7 +3137,9 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Geraldo Azevedo",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_7f939af008.jpg",
+   "img": "ev/web_7f939af008.jpg"
   },
   {
    "id": "rolee-tarja-20270530",
@@ -3022,7 +3155,9 @@
    "preco": "Confira",
    "sit": "p",
    "t": "Tarja Turunen: Frisson Live 2027",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_9ac3924f90.jpg",
+   "img": "ev/web_9ac3924f90.jpg"
   },
   {
    "id": "rolee-jonsecada-20270617",
@@ -3038,7 +3173,9 @@
    "preco": "Confira",
    "sit": "s",
    "t": "Jon Secada: Festival Antagônico",
-   "vibe": "b"
+   "vibe": "b",
+   "flyer": "ev/web_d7fc370bfa.jpg",
+   "img": "ev/web_d7fc370bfa.jpg"
   }
  ],
  "meta": {
