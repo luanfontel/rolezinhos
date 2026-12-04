@@ -24819,28 +24819,32 @@
       "nome": "Bar da Bica",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Umarizal",
+      "endereco": "Tv. Almirante Wandenkolk, 1225",
+      "latitude": -1.4472442,
+      "longitude": -48.485507,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/bardabica2026/",
       "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bar%20da%20Bica%2C%20Bel%C3%A9m%20-%20PA",
+      "telefone": "(91) 2003-0058",
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas",
+          "origem": "Google Maps, 04/12/2026. Unidade da Wandenkolk escolhida pelo dono do app (a outra, na Rua dos Bancários, está fechada)."
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Unidade da Wandenkolk escolhida pelo dono do app (a outra, na Rua dos Bancários, está fechada). Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24849,7 +24853,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -24945,28 +24948,32 @@
       "nome": "Palácio dos Bares",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Centro",
+      "endereco": "Praça Princesa Izabel, 5",
+      "latitude": -1.476574,
+      "longitude": -48.4754143,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/palaciodosbares/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pal%C3%A1cio%20dos%20Bares%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas",
+          "origem": "Google Maps, 04/12/2026. Confirmado pelo dono do app."
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Confirmado pelo dono do app. Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -24975,38 +24982,41 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
     },
     {
       "id": "loc543",
-      "nome": "Point Gelada",
+      "nome": "Point Da Gelada FC",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Marco",
+      "endereco": "Tv. Vileta, 2457 A",
+      "latitude": -1.4388736,
+      "longitude": -48.4637683,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/pointgelada/",
       "site_url": null,
-      "google_maps_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Point%20Da%20Gelada%20FC%2C%20Bel%C3%A9m%20-%20PA",
       "telefone": null,
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas",
+          "origem": "Google Maps, 04/12/2026. Cruzado pelo Instagram @pointgelada, que aparece no resultado do Google."
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Cruzado pelo Instagram @pointgelada, que aparece no resultado do Google. Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25015,7 +25025,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
@@ -25065,31 +25074,35 @@
     },
     {
       "id": "loc545",
-      "nome": "Bodega Prime Belém",
+      "nome": "Bodega Bar",
       "descricao": "Perfil enviado pelo dono do app.",
       "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "bairro": "Cremação",
+      "endereco": "Av. Conselheiro Furtado, 2799",
+      "latitude": -1.4563329,
+      "longitude": -48.4738113,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [],
       "instagram_url": "https://www.instagram.com/bodegaprimebelemoficial/",
       "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bodega%20Bar%2C%20Bel%C3%A9m%20-%20PA",
+      "telefone": "(91) 98921-0640",
       "fonte_de_dados": [
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        },
+        {
+          "campo": "endereco/coordenadas",
+          "origem": "Google Maps, 04/12/2026. Local na Conselheiro Furtado indicado pelo dono do app; nome no Maps é Bodega Bar."
         }
       ],
       "status_de_verificacao": "social_pending",
       "aceita_eventos_publicos": null,
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
-      "observacoes": "Sem endereço e coordenadas confirmados. Confirme antes de ir.",
+      "observacoes": "Endereço e coordenadas do Google Maps (04/12/2026). Local na Conselheiro Furtado indicado pelo dono do app; nome no Maps é Bodega Bar. Confirme horário e valores.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
@@ -25098,7 +25111,6 @@
       "relacionados": [],
       "foto": null,
       "pendencias": [
-        "endereço e coordenadas",
         "horário e valores"
       ],
       "correcoes": []
