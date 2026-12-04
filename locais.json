@@ -1,6 +1,6 @@
 {
   "atualizadoEm": "2026-12-04",
-  "total": 558,
+  "total": 562,
   "locais": [
     {
       "id": "loc01",
@@ -25622,6 +25622,174 @@
       "possui_programacao_recorrente": null,
       "entrada_gratuita": null,
       "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc559",
+      "nome": "Amazônia Pop (Hub da Cultura Pop)",
+      "descricao": "Hub da cultura pop paraense: festas geek, K-pop e parcerias em eventos como o Sesc Geek.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [
+        "Cultura pop",
+        "Geek"
+      ],
+      "instagram_url": "https://www.instagram.com/amazoniapopoficial/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou grupo sem endereço fixo. Os eventos levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc560",
+      "nome": "Nerd Shoow Pará",
+      "descricao": "Produtora de eventos geek de Belém, como a Cosplay Con.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [
+        "Cultura pop",
+        "Geek"
+      ],
+      "instagram_url": "https://www.instagram.com/nerdshoowpara/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou grupo sem endereço fixo. Os eventos levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc561",
+      "nome": "Estrelas do Norte",
+      "descricao": "Grupo de dança K-pop e cultura pop de Belém.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [
+        "Cultura pop",
+        "Geek"
+      ],
+      "instagram_url": "https://www.instagram.com/estrelasdopa/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou grupo sem endereço fixo. Os eventos levam o nome da produtora.",
+      "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc562",
+      "nome": "Liga Cosplay Pará",
+      "descricao": "Grupo de cosplay do Pará.",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [
+        "Cultura pop",
+        "Geek"
+      ],
+      "instagram_url": "https://www.instagram.com/ligacosplaypara/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 04/12/2026 (lido em fonte pública)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Produtora ou grupo sem endereço fixo. Os eventos levam o nome da produtora.",
       "data_da_ultima_verificacao": "2026-12-04",
       "acesso": "privado",
       "uso": "visita",
