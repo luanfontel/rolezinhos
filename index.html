@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolezinhos · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolêzinhos"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolê Belém · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolê Belém"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>
 <meta charset="utf-8">
-<title>Rolezinhos</title>
+<title>Rolê Belém</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -405,6 +405,7 @@ h3 small{font:600 13px Montserrat;color:var(--hi)}
 .btn.maps{background:#176ff2;border-radius:16px}
 .turbtn{padding-left:8px;gap:6px}.turbtn .ti{width:24px;height:24px;flex:none;transition:transform .25s}.turbtn .ti-bag,.turbtn.on .ti-loc{display:none}.turbtn.on .ti-bag{display:block;animation:tipop .35s ease}.turbtn:not(.on) .ti-loc{animation:tipop .35s ease}@keyframes tipop{0%{transform:scale(.4) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:none}}@media(prefers-reduced-motion:reduce){.turbtn .ti{animation:none!important}}
 .top{display:grid;gap:10px;margin:4px 0 6px}
+.igtop{grid-column:1/-1;margin:2px 0 0;text-align:center;font:500 11.5px/1.2 Inter,system-ui,sans-serif;color:#8a8a94}.igtop a{color:#6b6b76;font-weight:600;text-decoration:none}.igtop a:hover{text-decoration:underline}
 .brand{text-align:center;font:800 38px/1 Montserrat,sans-serif;letter-spacing:-.04em;margin:8px 0 6px}.brand img{display:block;width:min(82%,300px);height:auto;margin:0 auto}
 .trow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}.infop{padding-inline:12px}.trow>.turbtn{height:100%}
 .infop{background:var(--soft);border-radius:24px;padding:12px 14px;display:grid;gap:3px;align-content:center}
@@ -488,7 +489,7 @@ h3{font-size:18px;margin-top:30px}
 
 <div class="stage">
   <div class="aside">
-    <h1>Rolezinhos</h1>
+    <h1>Rolê Belém</h1>
     <p>Tudo que está rolando na cidade, com busca guiada, avaliações dos amigos e convites para chamar a galera.</p>
     <p>Crie seu perfil, dê estrelas aos lugares que você foi e indique rolês direto no chat. Quem não é de Belém monta um roteiro no Buscar rolê.</p>
     <small>Protótipo navegável. Eventos, amigos e alguns lugares são exemplos; os dados ficam só neste navegador.</small>
@@ -499,7 +500,8 @@ h3{font-size:18px;margin-top:30px}
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
         <header class="top">
-          <h2 class="brand"><img src="img/logo-h.webp" alt="Rolêzinhos" width="1200" height="245"></h2>
+          <p class="igtop">siga <a href="https://www.instagram.com/role.belem/" target="_blank" rel="noopener noreferrer">@role.belem</a> no Instagram</p>
+          <h2 class="brand"><img src="img/logo-h.webp" alt="Rolê Belém" width="1200" height="245"></h2>
           <div class="trow">
             <div class="infop"><button type="button" class="loc" id="locbtn" data-trocacid aria-label="Trocar de cidade" style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span id="loctxt">Belém e região</span><span aria-hidden="true">▾</span></button><span class="dt" id="hoje"></span></div>
             <button class="turbtn modep" id="turbtn" data-turista role="switch" aria-checked="false" aria-label="Modo viagem"><span class="tsw"><span class="knob"><svg class="ti ti-loc" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="58" rx="11" ry="3" fill="#23232333"/><path d="M32 5C21.5 5 13 13 13 23.5 13 37 32 57 32 57s19-20 19-33.5C51 13 42.5 5 32 5z" fill="#1683d8" stroke="#232323" stroke-width="3.5" stroke-linejoin="round"/><path d="M22 16a12 12 0 0 1 8-5" fill="none" stroke="#7cc0f5" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="24" r="7.5" fill="#fff" stroke="#232323" stroke-width="3.5"/></svg><svg class="ti ti-bag" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-14 32 34)" stroke="#232323" stroke-width="3.5" stroke-linejoin="round"><path d="M24 20v-6a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v6" fill="none" stroke-width="9" stroke-linecap="round"/><path d="M24 20v-6a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v6" fill="none" stroke="#4b505a" stroke-width="3.5" stroke-linecap="round"/><rect x="21" y="17" width="6" height="5" rx="1" fill="#f3d873" stroke-width="2.5"/><rect x="37" y="17" width="6" height="5" rx="1" fill="#f3d873" stroke-width="2.5"/><rect x="6" y="21" width="52" height="34" rx="7" fill="#d4957f"/><rect x="15" y="21" width="7" height="34" fill="#f6ead2" stroke-width="2.5"/><rect x="42" y="21" width="7" height="34" fill="#f6ead2" stroke-width="2.5"/><path d="M6 30v-2a7 7 0 0 1 7-7h2v9z" fill="#f2bd7f" stroke-width="2.5"/><path d="M58 30v-2a7 7 0 0 0-7-7h-2v9z" fill="#f2bd7f" stroke-width="2.5"/><path d="M6 46v2a7 7 0 0 0 7 7h2v-9z" fill="#f2bd7f" stroke-width="2.5"/><path d="M58 46v2a7 7 0 0 1-7 7h-2v-9z" fill="#f2bd7f" stroke-width="2.5"/><rect x="26" y="27" width="11" height="6" rx="2" fill="#f3d873" stroke-width="2.5"/><circle cx="32" cy="43" r="5" fill="#6a9fdb" stroke-width="2.5"/><rect x="25" y="47" width="0" height="0"/></g></svg></span><span class="tswl" id="tswl" aria-hidden="true">Ativar modo viagem</span></span><b id="tml">Sou local</b></button>
@@ -678,7 +680,7 @@ const av=(k,cls)=>k==="me"?`<span class="av ${cls||""}" style="--c:#5b1670">${es
 const first=k=>k==="me"?"Você":FR[k].n.split(" ")[0];
 const stars=n=>`<span class="stars" aria-label="${n} de 5 estrelas">${[1,2,3,4,5].map(i=>i<=Math.round(n)?STAR:STAR0).join("")}</span>`;
 const mapsUrl=e=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([e.lugar,e.bairro,"Belém - PA"].filter(Boolean).join(", "));
-const shareText=e=>`Bora? ${e.t}, ${e.dia} às ${e.hora}, em ${e.lugar} (${e.bairro}). ${e.preco}. Vi no Rolezinhos. Local: ${mapsUrl(e)}`;
+const shareText=e=>`Bora? ${e.t}, ${e.dia} às ${e.hora}, em ${e.lugar} (${e.bairro}). ${e.preco}. Vi no Rolê Belém. Local: ${mapsUrl(e)}`;
 
 const GLYPH={geek:'<rect x="28" y="24" width="38" height="54" rx="6" fill="#fff" opacity=".8" transform="rotate(-12 47 51)"/><rect x="50" y="22" width="38" height="54" rx="6" fill="#fff" transform="rotate(8 69 49)"/><circle cx="69" cy="49" r="12" fill="#e03131"/><path d="M57 49h24" stroke="#fff" stroke-width="3"/><circle cx="69" cy="49" r="4.5" fill="#fff" stroke="#2b0b33" stroke-width="2"/>',
 musica:'<circle cx="42" cy="66" r="11" fill="#fff"/><circle cx="72" cy="58" r="11" fill="#fff"/><path d="M51 66V28l32-8v38" stroke="#fff" stroke-width="6" fill="none"/>',
@@ -1019,11 +1021,11 @@ const evDate=e=>e.data&&/^\d{4}-\d{2}-\d{2}$/.test(e.data)?e.data:(d=>`${d.getFu
 const evHM=e=>{const m=String(e.hora||"").match(/(\d{1,2})\s*h\s*(\d{2})?/i);return m?[+m[1],+(m[2]||0)]:null};
 function evSpan(e){const d=evDate(e).replace(/-/g,""),hm=evHM(e);if(!hm){const n=new Date(evDate(e)+"T12:00:00");n.setDate(n.getDate()+1);const d2=`${n.getFullYear()}${String(n.getMonth()+1).padStart(2,"0")}${String(n.getDate()).padStart(2,"0")}`;return {allDay:true,a:d,b:d2}}
   const p=v=>String(v).padStart(2,"0"),st=new Date(`${evDate(e)}T${p(hm[0])}:${p(hm[1])}:00`),en=new Date(st.getTime()+3*36e5),f=x=>`${x.getFullYear()}${p(x.getMonth()+1)}${p(x.getDate())}T${p(x.getHours())}${p(x.getMinutes())}00`;return {allDay:false,a:f(st),b:f(en)}}
-const evDesc=e=>[e.d,"Valor: "+e.preco,e.hora&&!evHM(e)?"Horário: "+e.hora:"",e.fonte?"Mais info: "+e.fonte:"","Convite pelo Rolêzinhos"].filter(Boolean).join("\n");
+const evDesc=e=>[e.d,"Valor: "+e.preco,e.hora&&!evHM(e)?"Horário: "+e.hora:"",e.fonte?"Mais info: "+e.fonte:"","Convite pelo Rolê Belém"].filter(Boolean).join("\n");
 const evLoc=e=>[e.lugar,e.bairro,"Belém - PA"].filter(Boolean).join(", ");
 const gcalUrl=e=>{const S=evSpan(e);return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(e.t)+"&dates="+S.a+"/"+S.b+"&details="+encodeURIComponent(evDesc(e))+"&location="+encodeURIComponent(evLoc(e))+(S.allDay?"":"&ctz=America/Belem")};
 function icsOf(e){const S=evSpan(e),x=t=>String(t).replace(/\\/g,"\\\\").replace(/;/g,"\;").replace(/,/g,"\\,").replace(/\n/g,"\\n"),st=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
-  return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Rolezinhos//PT-BR","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:role-"+e.id+"@rolezinhos","DTSTAMP:"+st,S.allDay?"DTSTART;VALUE=DATE:"+S.a:"DTSTART;TZID=America/Belem:"+S.a,S.allDay?"DTEND;VALUE=DATE:"+S.b:"DTEND;TZID=America/Belem:"+S.b,"SUMMARY:"+x(e.t),"LOCATION:"+x(evLoc(e)),"DESCRIPTION:"+x(evDesc(e)),"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+x(e.t),"TRIGGER:-PT2H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n")}
+  return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Role Belem//PT-BR","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:role-"+e.id+"@rolezinhos","DTSTAMP:"+st,S.allDay?"DTSTART;VALUE=DATE:"+S.a:"DTSTART;TZID=America/Belem:"+S.a,S.allDay?"DTEND;VALUE=DATE:"+S.b:"DTEND;TZID=America/Belem:"+S.b,"SUMMARY:"+x(e.t),"LOCATION:"+x(evLoc(e)),"DESCRIPTION:"+x(evDesc(e)),"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+x(e.t),"TRIGGER:-PT2H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n")}
 async function saveIcs(e){const data=icsOf(e),name=("role-"+nrm(e.t).replace(/[^a-z0-9]+/g,"-").slice(0,40)+".ics").replace(/-+\.ics$/,".ics");
   try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:name,data:new Blob([data],{type:"text/calendar"})});toast("Lembrete salvo. Abra o arquivo pra adicionar à agenda.");return}}catch(err){if(err&&/declin|cancel|dismiss/i.test(String(err.code||err.message)))return}
   const u=URL.createObjectURL(new Blob([data],{type:"text/calendar;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast("Abrindo na agenda do celular…")}
@@ -1505,7 +1507,7 @@ renderAll();renderStatus();
 #pwa .x{background:transparent;color:#777;font-size:20px;padding:4px 8px}
 @media (min-width:900px){#pwa{left:auto;right:20px;bottom:20px;margin:0}}
 </style>
-<div id="pwa" hidden><img src="icons/icon-192.png" alt=""><div class="t"><b>Instalar o Rolêzinhos</b><span id="pwa-s">Abre direto da tela inicial, em tela cheia.</span></div><button class="go" id="pwa-go" type="button">Instalar</button><button class="x" id="pwa-x" type="button" aria-label="Fechar">×</button></div>
+<div id="pwa" hidden><img src="icons/icon-192.png" alt=""><div class="t"><b>Instalar o Rolê Belém</b><span id="pwa-s">Abre direto da tela inicial, em tela cheia.</span></div><button class="go" id="pwa-go" type="button">Instalar</button><button class="x" id="pwa-x" type="button" aria-label="Fechar">×</button></div>
 <script>
 (()=>{
 if(!/^https?:$/.test(location.protocol)||/claude\.ai$|claudeusercontent\.com$/.test(location.hostname))return;
