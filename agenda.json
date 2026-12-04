@@ -434,6 +434,22 @@
    "vibe": "b"
   },
   {
+   "id": "bonazo-divasbrega-20261204",
+   "bairro": "Marco",
+   "cat": "musica",
+   "d": "Noite de brega com Vitória Lins. PIX e informações: (91) 98029-7949. Av. Rômulo Maiorana, 1251 (esquina com Tv. Mariz e Barros).",
+   "data": "2026-12-04",
+   "fonte": "https://www.instagram.com/p/DgZ7hI0pT_v/",
+   "fonteNome": "@bonazo_entretenimento",
+   "g": "Brega",
+   "hora": "Confira",
+   "lugar": "Novo Bonazo",
+   "preco": "Lista Pix unissex: 1º lote R$ 10 (até 0h de hoje)",
+   "sit": "p",
+   "t": "As Divas do Brega no Novo Bonazo",
+   "vibe": "b"
+  },
+  {
    "id": "bruno-sutter-ozzy-20261204",
    "bairro": "Batista Campos",
    "cat": "musica",
@@ -473,6 +489,22 @@
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
    "vibe": "c"
+  },
+  {
+   "id": "galpao500-sextou-20261204",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Vaguinho DB, DJ André Pegado e Samba New. O Galpão abre de sexta a domingo a partir das 20h. Rua Gaspar Viana, 500.",
+   "data": "2026-12-04",
+   "fonte": "https://www.instagram.com/p/DgfCAn3R1KR/",
+   "fonteNome": "@galpao.500",
+   "g": "Pagode",
+   "hora": "20h",
+   "lugar": "Galpão 500",
+   "preco": "Confira",
+   "sit": "p",
+   "t": "Sexta no Galpão 500: Vaguinho DB e Samba New",
+   "vibe": "b"
   },
   {
    "id": "hot-classics-20261204",
@@ -688,6 +720,22 @@
    "vibe": "b"
   },
   {
+   "id": "tuy-adelbert-20261204",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Show de lançamento do álbum \"De Cara pro Mato\", com participações de João Daibes, Jambuti, Cauã e Thaís Carneiro. Mesas e ingressos: (91) 98123-2866. R. dos Tamoios, 1587.",
+   "data": "2026-12-04",
+   "fonte": "https://www.instagram.com/p/DgYjoysh_-w/",
+   "fonteNome": "@tuy.cultural",
+   "g": "MPB paraense",
+   "hora": "21h",
+   "lugar": "Tuy Cultural",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Adelbert Carneiro lança \"De Cara pro Mato\" no Tuy",
+   "vibe": "c"
+  },
+  {
    "id": "amazon-bbq-fest-20261205",
    "bairro": "Val-de-Cans",
    "cat": "gastro",
@@ -870,6 +918,22 @@
    "vibe": "b"
   },
   {
+   "id": "bonazo-pagoderock-20261205",
+   "bairro": "Marco",
+   "cat": "musica",
+   "d": "Climatizou e Muller Sound (O Embaixador) comandam a noite. Reservas e lista Pix: (91) 98029-7949. Av. Rômulo Maiorana, 1251.",
+   "data": "2026-12-05",
+   "fonte": "https://www.instagram.com/p/DgfdO6bxo3K/",
+   "fonteNome": "@bonazo_entretenimento",
+   "g": "Pagode",
+   "hora": "Confira",
+   "lugar": "Novo Bonazo",
+   "preco": "Confira",
+   "sit": "p",
+   "t": "Pagode Rock Doido no Bonazo",
+   "vibe": "b"
+  },
+  {
    "id": "casaapoena-marcantes-20261205",
    "bairro": "Cidade Velha",
    "cat": "musica",
@@ -994,6 +1058,22 @@
    "preco": "R$ 45 (promocional)",
    "imgn": "@teatromargaridaschivasappa",
    "img": "ev/logo_margarida.jpg"
+  },
+  {
+   "id": "galpao500-sabado-20261205",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Erick Pirô, Daniel Dantas e Pagode do Mirim, a partir das 20h. Cerveja de 600 ml até 23h. Rua Gaspar Viana, 500.",
+   "data": "2026-12-05",
+   "fonte": "https://www.instagram.com/p/Dgfg8tyxRWD/",
+   "fonteNome": "@galpao.500",
+   "g": "Pagode",
+   "hora": "20h",
+   "lugar": "Galpão 500",
+   "preco": "Entrada free até 23h",
+   "sit": "p",
+   "t": "Sábado no Galpão 500: Erick Pirô, Daniel Dantas e Pagode do Mirim",
+   "vibe": "b"
   },
   {
    "id": "hitlegends-academy-20261205",
@@ -1189,6 +1269,22 @@
    "img": "ev/acai_biruta.jpg"
   },
   {
+   "id": "rizzo-feijuca-20261205",
+   "bairro": "Batista Campos",
+   "cat": "gastro",
+   "d": "Neste sábado a casa abre só para o almoço, a partir das 11h30, com feijoada e cerveja gelada. Rua dos Mundurucus, 1595.",
+   "data": "2026-12-05",
+   "fonte": "https://www.instagram.com/p/Dgbop34BIHQ/",
+   "fonteNome": "@quintaldarizzo",
+   "g": "Feijoada",
+   "hora": "11h30",
+   "lugar": "Quintal da Rizzo",
+   "preco": "Feijuca a R$ 39,99",
+   "sit": "s",
+   "t": "Feijuca no Quintal da Rizzo",
+   "vibe": "c"
+  },
+  {
    "id": "sescgeek-linkinpark-20261205",
    "bairro": "",
    "cat": "geek",
@@ -1258,6 +1354,22 @@
    "vibe": "b",
    "imgn": "@cafecomarte",
    "img": "ev/cafe_com_arte.jpg"
+  },
+  {
+   "id": "tuy-sambareggae-20261205",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Casa abre às 16h30; 18h Marina e os Leones; 20h30 Roda de Samba Fé no Batuque. Aperol e gin tônica em dobro até as 19h. R. dos Tamoios, 1587.",
+   "data": "2026-12-05",
+   "fonte": "https://www.instagram.com/p/DgbEd0YlfpS/",
+   "fonteNome": "@tuy.cultural",
+   "g": "Samba e reggae",
+   "hora": "16h30",
+   "lugar": "Tuy Cultural",
+   "preco": "R$ 15 (sujeito a alteração)",
+   "sit": "p",
+   "t": "Ocupa Tuy: edição Samba Reggae",
+   "vibe": "b"
   },
   {
    "id": "wildcats-party-20261205",
@@ -1501,6 +1613,38 @@
    "vibe": "c"
   },
   {
+   "id": "galpao500-after-20261206",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Janilson, Msynck, Lorran, Vem pro Rolê e André Pegado. Cerveja de 600 ml até 23h e shot de Ballena na entrada para elas. Informações: (91) 99307-5654. Rua Gaspar Viana, 500.",
+   "data": "2026-12-06",
+   "fonte": "https://www.instagram.com/p/DgdXfCDgPlU/",
+   "fonteNome": "@galpao.500",
+   "g": "Pagode",
+   "hora": "Confira",
+   "lugar": "Galpão 500",
+   "preco": "Entrada free até 23h",
+   "sit": "p",
+   "t": "After do Galpão 500",
+   "vibe": "b"
+  },
+  {
+   "id": "gilson-sambadahoragrande-20261206",
+   "bairro": "Condor",
+   "cat": "musica",
+   "d": "Todo domingo, a partir das 12h, com feijoada, bebida gelada e samba, com direção musical de Marcelo Ramos e Mestre Gilson Rodrigues. Travessa Padre Eutiquio, 3172.",
+   "data": "2026-12-06",
+   "fonte": "https://www.instagram.com/p/DgTATP6yR8V/",
+   "fonteNome": "@sambadahoragrande",
+   "g": "Samba",
+   "hora": "12h",
+   "lugar": "Casa do Gilson",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Samba da Hora Grande na Casa do Gilson",
+   "vibe": "c"
+  },
+  {
    "id": "kiosk-domingueira-20261206",
    "bairro": "",
    "cat": "musica",
@@ -1536,6 +1680,22 @@
    "vibe": "b"
   },
   {
+   "id": "nabera-sunsetmaneva-20261206",
+   "bairro": "",
+   "cat": "musica",
+   "d": "Maneva, Banda Reggae Town, Marina e os Leones e DJ Vitor Pedra Roots, com pôr do sol. Camarote fechado: (91) 97400-9750. Rua São Boaventura, 268.",
+   "data": "2026-12-06",
+   "fonte": "https://www.instagram.com/p/DgduP7-OX7B/",
+   "fonteNome": "@oficialnabera",
+   "g": "Reggae",
+   "hora": "16h",
+   "lugar": "NaBêra Bar",
+   "preco": "Ingressos na Tickzi (lotes; 3º lote em venda)",
+   "sit": "p",
+   "t": "Sunset do Maneva + convidados no NaBêra",
+   "vibe": "b"
+  },
+  {
    "id": "pokebelempa-trocas-20261206",
    "bairro": "Campina",
    "cat": "geek",
@@ -1556,6 +1716,22 @@
    "vibe": "b"
   },
   {
+   "id": "rizzo-marizablack-20261206",
+   "bairro": "Batista Campos",
+   "cat": "musica",
+   "d": "Domingo de samba com Mariza Black, a partir das 14h. Rua dos Mundurucus, 1595.",
+   "data": "2026-12-06",
+   "fonte": "https://www.instagram.com/p/DgboBhThD22/",
+   "fonteNome": "@quintaldarizzo",
+   "g": "Samba",
+   "hora": "14h",
+   "lugar": "Quintal da Rizzo",
+   "preco": "Confira",
+   "sit": "s",
+   "t": "Samba com Mariza Black no Quintal da Rizzo",
+   "vibe": "b"
+  },
+  {
    "id": "studiopub-somniva-20261206",
    "bairro": "Batista Campos",
    "cat": "musica",
@@ -1572,6 +1748,22 @@
    "preco": "Chopp R$ 8,99 até 21h",
    "sit": "p",
    "t": "Somniva: covers de Bullet For My Valentine e mais",
+   "vibe": "b"
+  },
+  {
+   "id": "baiuca-sambamangueiras-20261207",
+   "bairro": "São Brás",
+   "cat": "musica",
+   "d": "Segunda também é dia de samba, com uma \"grande surpresa\" anunciada pela organização.",
+   "data": "2026-12-07",
+   "fonte": "https://www.instagram.com/p/Dgfs_TBgo6t/",
+   "fonteNome": "@sambadasmangueiras",
+   "g": "Samba",
+   "hora": "18h",
+   "lugar": "Baiúca no Mercado de São Brás",
+   "preco": "Entrada gratuita, sem couvert e sem 10%",
+   "sit": "p",
+   "t": "Samba das Mangueiras no Baiúca do Mercado de São Brás",
    "vibe": "b"
   },
   {
@@ -2336,6 +2528,22 @@
    "preco": "A partir de R$ 23",
    "sit": "p",
    "t": "Surf Club 008: Rush",
+   "vibe": "b"
+  },
+  {
+   "id": "bonazo-botecodocf-20261219",
+   "bairro": "Marco",
+   "cat": "musica",
+   "d": "Celebração dos seis anos do Boteco do CF no Bonazo Entretenimento. Contato: (91) 98029-7949. Av. Rômulo Maiorana, 1251.",
+   "data": "2026-12-19",
+   "fonte": "https://www.instagram.com/p/DgfL-jaMRrz/",
+   "fonteNome": "@damascenoprodutor",
+   "g": "Resenha e samba",
+   "hora": "Confira",
+   "lugar": "Novo Bonazo",
+   "preco": "Confira",
+   "sit": "p",
+   "t": "6 anos do Boteco do CF no Bonazo",
    "vibe": "b"
   },
   {
