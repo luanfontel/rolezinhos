@@ -1,4 +1,4 @@
-﻿# Bora (antes Rolêzinhos): notas para o Claude
+﻿# Rolêzinhos: notas para o Claude
 
 App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framework.
 
