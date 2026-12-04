@@ -1,5 +1,5 @@
-/* Service worker do Rolê Belém. O build.py troca 6dead52e61 por um hash do index.html. */
-const V = "rolezinhos-6dead52e61";
+/* Service worker do Rolê Belém. O build.py troca 193146d175 por um hash do index.html. */
+const V = "rolezinhos-193146d175";
 const SHELL = ["./", "index.html", "agenda.json", "locais.json", "manifest.webmanifest", "icons/icon-192.png", "img/logo-h.webp"];
 
 self.addEventListener("install", e => {
