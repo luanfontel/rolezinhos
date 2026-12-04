@@ -658,17 +658,13 @@ const qlist=()=>QS;
 const txt=e=>[e.t,e.g,e.d].join(" ");
 const CALM={"Oficina de artesanato":e=>e.cat==="oficina","Jogos e Pokémon TCG":e=>e.cat==="geek"&&/pok[eé]mon|tcg|carta|jogo|board|tabuleiro/i.test(txt(e)),"Cinema":e=>/cinema|cine |filme|mostra de cinema/i.test(txt(e)),"Teatro e dança":e=>/teatro|pe[çc]a|musical|bal[eé]|dan[çc]a|espet[aá]culo|quebra-nozes/i.test(e.g+" "+e.t)&&!/cinema/i.test(e.g),"Natureza e passeio":e=>e.cat==="manha"||e.cat==="feira","Tanto faz":()=>true};
 const QF=[["perto","Lugares próximos","pin"],["acess","Acessíveis","acess"],["fechado","Ambiente fechado","roof"],["gratis","Entrada grátis","free"]];
-let pfs="todos",pall=false,dsel=0,step=0,ans={},qf=new Set(),cat=null,cur=null,editing=false,chatId=null,typing=null,tab="inicio",ptab="fav",pendPh;
+let pfs="todos",pall=false,dsel=0,step=0,ans={},qf=new Set(),cat=null,cur=null,editing=false,chatId=null,typing=null,tab="inicio",ptab="fav",pendPh,amRes=null;
 
-const DEF={fav:[2,7,12,15],profile:null,rev:{},checkins:{},unread:{bia:1,grupo:1},chats:{
-bia:[{f:"bia",evi:0,st:"pend",h:"17:02"}],
-rafa:[{f:"me",evi:3,st:"ok",h:"ontem"}],
-ju:[{f:"ju",evi:6,st:"pend",h:"seg"}],
-grupo:[{f:"rafa",evi:2,st:"pend",h:"10:15",resp:{bia:"ok",ju:"ok"}}]}};
+const DEF={fav:[2,7,12,15],profile:null,rev:{},checkins:{},unread:{},chats:{bia:[],rafa:[],ju:[],grupo:[]}};
 let ST=JSON.parse(JSON.stringify(DEF));
 try{const s=JSON.parse(localStorage.getItem("roles-v2")||"null");if(s&&s.chats)ST=Object.assign(ST,s)}catch(e){}
 ST.checkins=ST.checkins||{};ST.turista=false;
-if(ST.chatv!==3||!Object.values(ST.chats).every(L=>L.every(m=>!m.t))){ST.chats=JSON.parse(JSON.stringify(DEF.chats));ST.unread=Object.assign({},DEF.unread);ST.chatv=3}
+if(ST.chatv!==4||!Object.values(ST.chats).every(L=>L.every(m=>!m.t))){ST.chats=JSON.parse(JSON.stringify(DEF.chats));ST.unread=Object.assign({},DEF.unread);ST.chatv=4}
 const fav=new Set(ST.fav);
 const save=()=>{ST.fav=[...fav];try{cloudPushSoon()}catch(e){}try{localStorage.setItem("roles-v2",JSON.stringify(ST));return true}catch(e){return false}};
 const fmt=ts=>new Date(ts).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(","," às");
@@ -978,7 +974,7 @@ function favGrid(){
 }
 const evOf=m=>m.ev!=null?byId(m.ev):(EV.length?EV[m.evi%EV.length]:SAMPLE[0]);
 const fixEv=m=>{if(m.ev==null){const e=evOf(m);if(e)m.ev=e.id}};
-const lastLine=k=>{const m=ST.chats[k].at(-1);if(!m)return"";const e=evOf(m),w=m.f==="me"?"Você: ":first(m.f)+": ";if(!e)return"";
+const lastLine=k=>{const m=ST.chats[k].at(-1);if(!m)return"Nenhum convite ainda";const e=evOf(m),w=m.f==="me"?"Você: ":first(m.f)+": ";if(!e)return"";
   if(m.rem)return (m.f==="me"?"Você enviou um lembrete":first(m.f)+" enviou um lembrete")+(m.st==="ok"?" ✓":"");
   return m.st==="ok"?(m.f==="me"?(k==="grupo"?"Convite aceito 👍":first(k)+" aceitou 👍"):"Você aceitou 👍"):m.st==="no"?(m.f==="me"?first(k)+" recusou 👎":"Você recusou 👎"):w+"convite pra "+e.t};
 function renderConv(){
@@ -1040,7 +1036,7 @@ let FBS=null,cpT=null;
 async function fbCloud(){const F=await fbAuth().catch(()=>null);if(!F)return null;if(FBS)return FBS;const S=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");FBS={S,db:S.getFirestore(F.a.app),F};return FBS}
 const cloudBody=()=>{const P=ST.profile,o={perfil:{nome:P.nome||"",nome1:P.nome1||"",sobrenome:P.sobrenome||"",user:P.user||"",bairro:P.bairro||"",cidade:P.cidade||"",email:P.email||"",via:P.via||"email"},fav:[...fav],checkins:ST.checkins||{},rev:ST.rev||{},at:Date.now()};if(ST.gostos)o.gostos=ST.gostos;return JSON.parse(JSON.stringify(o))};
 function cloudPushSoon(){if(!ST.profile||!ST.profile.uid||!fbOn())return;clearTimeout(cpT);cpT=setTimeout(cloudPush,2500)}
-async function cloudPush(){const P=ST.profile;if(!P||!P.uid||!fbOn())return;try{const C=await fbCloud();if(!C)return;if(C.F.a.authStateReady)await C.F.a.authStateReady();const u=C.F.a.currentUser;if(!u||u.uid!==P.uid)return;await C.S.setDoc(C.S.doc(C.db,"usuarios",u.uid),cloudBody())}catch(e){console.warn("sync nuvem:",e&&e.code||e)}}
+async function cloudPush(){const P=ST.profile;if(!P||!P.uid||!fbOn())return;try{const C=await fbCloud();if(!C)return;if(C.F.a.authStateReady)await C.F.a.authStateReady();const u=C.F.a.currentUser;if(!u||u.uid!==P.uid)return;await C.S.setDoc(C.S.doc(C.db,"usuarios",u.uid),cloudBody());amPublish()}catch(e){console.warn("sync nuvem:",e&&e.code||e)}}
 async function cloudPull(uid,troca){const C=await fbCloud();if(!C)return false;if(C.F.a.authStateReady)await C.F.a.authStateReady();if(!C.F.a.currentUser||C.F.a.currentUser.uid!==uid)return false;const s=await C.S.getDoc(C.S.doc(C.db,"usuarios",uid));if(!s.exists())return false;const d=s.data(),p=d.perfil||{};
   if(troca){fav.clear();ST.checkins={};ST.rev={};delete ST.gostos}
   ST.profile={...p,uid,via:p.via||"email"};(d.fav||[]).forEach(x=>fav.add(x));ST.checkins=Object.assign({},d.checkins||{},ST.checkins);ST.rev=Object.assign({},d.rev||{},ST.rev);if(d.gostos&&!ST.gostos)ST.gostos=d.gostos;save();return true}
@@ -1065,11 +1061,42 @@ AERR["auth/invalid-credential"]=AERR["auth/wrong-password"]="Usuário (ou email)
 const UEMAIL=u=>u+"@usuarios.rolezinhos.app";
 AERR["auth/popup-blocked"]="O navegador bloqueou a janela do Google. Libere pop-ups para este site e tente de novo.";AERR["auth/cancelled-popup-request"]="Login com Google cancelado.";AERR["auth/network-request-failed"]="Sem conexão com o login. Verifique a internet.";AERR["auth/unauthorized-domain"]="Este endereço não está autorizado para login.";
 const aerr=e=>{console.warn("login:",e&&e.code||e);toast(AERR[e&&e.code]||"Não deu pra entrar agora"+(e&&e.code?" ("+e.code+")":"")+". Tente de novo.")};
-async function googleLogin(){const F=await fbAuth().catch(()=>null);if(!F){toast("O login com Google ainda não está ativado neste app.");return}
-  try{const r=await F.A.signInWithPopup(F.a,new F.A.GoogleAuthProvider()),u=r.user,parts=(u.displayName||"").trim().split(/\s+/);
-    if(ST.profile&&ST.profile.uid===u.uid){renderPerfil();return}
-    if(await cloudPull(u.uid,!!(ST.profile&&ST.profile.uid)).catch(()=>false)){authMode="criar";renderPerfil();renderConv();toast("Bem-vindo de volta!");return}
-    GPRE={via:"google",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")};authMode="criar";renderPerfil()}catch(e){aerr(e)}}
+async function afterGoogle(u){const parts=(u.displayName||"").trim().split(/\s+/);
+  if(ST.profile&&ST.profile.uid===u.uid){renderPerfil();return}
+  if(await cloudPull(u.uid,!!(ST.profile&&ST.profile.uid)).catch(()=>false)){authMode="criar";renderPerfil();renderConv();toast("Bem-vindo de volta!");return}
+  GPRE={via:"google",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")};authMode="criar";renderPerfil()}
+/* O Firebase é carregado antes (fbWarm) para o popup abrir dentro do toque: se esperar o download primeiro, o navegador (Safari/iPhone) bloqueia a janela. */
+async function googleLogin(){const F=FBA||await fbAuth().catch(()=>null);if(!F){toast("O login com Google ainda não está ativado neste app.");return}
+  const prov=new F.A.GoogleAuthProvider();
+  try{const r=await F.A.signInWithPopup(F.a,prov);await afterGoogle(r.user)}
+  catch(e){if(e&&(e.code==="auth/popup-blocked"||e.code==="auth/operation-not-supported-in-this-environment")){try{await F.A.signInWithRedirect(F.a,prov);return}catch(e2){aerr(e2);return}}aerr(e)}}
+function fbWarm(){if(!fbOn())return;fbAuth().then(F=>F&&F.A.getRedirectResult(F.a).then(r=>{if(r&&r.user)afterGoogle(r.user)}).then(()=>{amPublish();amPull()})).catch(e=>console.warn("login:",e&&e.code||e))}
+/* Amigos: a busca usa a coleção "usernames" (@ -> uid e nome) e a conexão fica em usuarios/{uid}/amigos. Precisa das regras novas de fonte/firestore.rules. */
+async function amCloud(){const C=await fbCloud();if(!C)return null;if(C.F.a.authStateReady)await C.F.a.authStateReady();const u=C.F.a.currentUser;return u?{C,u}:null}
+async function amPublish(){const P=ST.profile;if(!P||!P.uid||!P.user)return;try{const X=await amCloud();if(!X||X.u.uid!==P.uid)return;await X.C.S.setDoc(X.C.S.doc(X.C.db,"usernames",P.user),{uid:P.uid,nome:P.nome||P.user})}catch(e){console.warn("amigos:",e&&e.code||e)}}
+async function amPull(){if(!ST.profile||!ST.profile.uid)return;try{const X=await amCloud();if(!X||X.u.uid!==ST.profile.uid)return;const s=await X.C.S.getDocs(X.C.S.collection(X.C.db,"usuarios",X.u.uid,"amigos"));const L=ST.amigos||(ST.amigos=[]);let n=0;s.docs.forEach(d=>{const a=d.data();if(a&&a.uid&&a.user&&!L.some(x=>x.uid===a.uid)){L.push({uid:a.uid,user:a.user,nome:a.nome||a.user});n++}});if(n){save();if(tab==="perfil"&&ptab==="ami")renderPerfil()}}catch(e){console.warn("amigos:",e&&e.code||e)}}
+async function amSearch(){const el=$("amq"),u=(el?el.value:"").trim().replace(/^@/,"").toLowerCase();
+  if(!/^[a-z0-9._]{3,24}$/.test(u)){toast("Digite o @ do seu amigo");return}
+  if(ST.profile&&ST.profile.user===u){amRes={err:"Esse é o seu próprio @."};return renderPerfil()}
+  if(!ST.profile||!ST.profile.uid){amRes={err:"Entre na sua conta para buscar amigos."};return renderPerfil()}
+  amRes={busy:1};renderPerfil();
+  try{const X=await amCloud();if(!X){amRes={err:"Entre na sua conta para buscar amigos."};return renderPerfil()}
+    const s=await X.C.S.getDoc(X.C.S.doc(X.C.db,"usernames",u));
+    amRes=s.exists()?{user:u,uid:s.data().uid,nome:s.data().nome||u}:{err:"Não achamos ninguém com @"+u+". Confira o @ com seu amigo."}}
+  catch(e){console.warn("amigos:",e&&e.code||e);amRes={err:e&&e.code==="permission-denied"?"A busca de amigos ainda está sendo ativada. Tente mais tarde.":"Não deu pra buscar agora. Tente de novo."}}
+  renderPerfil()}
+async function amAdd(){const r=amRes;if(!r||!r.uid)return;const L=ST.amigos||(ST.amigos=[]);if(!L.some(a=>a.uid===r.uid))L.push({uid:r.uid,user:r.user,nome:r.nome});save();amRes=null;renderPerfil();toast("Você se conectou com "+r.nome);
+  try{const X=await amCloud();if(X)await X.C.S.setDoc(X.C.S.doc(X.C.db,"usuarios",X.u.uid,"amigos",r.uid),{uid:r.uid,user:r.user,nome:r.nome})}catch(e){console.warn("amigos:",e&&e.code||e)}}
+async function amDel(uid){ST.amigos=(ST.amigos||[]).filter(a=>a.uid!==uid);save();renderPerfil();
+  try{const X=await amCloud();if(X)await X.C.S.deleteDoc(X.C.S.doc(X.C.db,"usuarios",X.u.uid,"amigos",uid))}catch(e){console.warn("amigos:",e&&e.code||e)}}
+function amBody(){const L=ST.amigos||[],r=amRes,card=(a,btn)=>`<div class="conv" style="cursor:default"><span class="av" style="--c:#176ff2">${esc(ini(a.nome))}</span><span class="txt"><strong>${esc(a.nome)}</strong><span class="sub">@${esc(a.user)}</span></span>${btn}</div>`;
+  let res="";
+  if(r&&r.busy)res=`<p class="note">Buscando…</p>`;
+  else if(r&&r.err)res=`<p class="note" style="color:#e0245e">${esc(r.err)}</p>`;
+  else if(r&&r.uid)res=card(r,L.some(a=>a.uid===r.uid)?`<span class="sub">Já é seu amigo</span>`:`<button class="btn sm" data-amadd>Conectar</button>`);
+  return `<div class="field"><label for="amq">Adicionar amigos</label><div style="display:flex;gap:8px"><input id="amq" type="text" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="@usuario do seu amigo" style="flex:1"><button class="btn sm" data-amsearch>Buscar</button></div></div>${res}<h3 style="margin-top:18px">Seus amigos</h3>${L.length?L.map(a=>card(a,`<button class="btn sm" data-amdel="${esc(a.uid)}">Remover</button>`)).join(""):`<div class="empty"><b>Nenhum amigo ainda</b>Digite o @ de quem você quer ter por perto e toque em Buscar.</div>`}`}
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target&&e.target.id==="amq"){e.preventDefault();amSearch()}});
+setTimeout(fbWarm,600);
 async function saveConta(){const g=id=>$(id)?$(id).value.trim():"",P=ST.profile,user=g("pf-user").replace(/^@/,"").toLowerCase(),[cid,bai]=(g("pf-bairro")||"|").split("|");
   if(!/^[a-z0-9._]{3,24}$/.test(user)){toast("Usuário: 3 a 24 letras minúsculas, números, ponto ou _");$("pf-user").focus();return}
   if(!bai){toast("Escolha seu bairro");$("pf-bairro").focus();return}
@@ -1092,12 +1119,12 @@ function renderPerfil(){
   const ex=l=>byLugar(l);
   const cks=Object.entries(ST.checkins).sort((a,c)=>c[1]-a[1]);
   const empty=(t,s)=>`<div class="empty"><b>${t}</b>${s}</div>`;
-  const T=[["fav","Favoritos",fav.size],["com","Comentários",mine.length],["ck","Check-ins",cks.length],["ami","Amigos",3]];
+  const T=[["fav","Favoritos",fav.size],["com","Comentários",mine.length],["ck","Check-ins",cks.length],["ami","Amigos",(ST.amigos||[]).length]];
   let body;
   if(ptab==="fav")body=`<div class="grid">${favGrid()}</div>`;
   else if(ptab==="com")body=mine.length?mine.map(([l,r])=>`<div class="rv mine" role="button" data-open="${ex(l).id}"><header>${esc(l)}${stars(r.s)}</header><p>${esc(r.c)}</p>${r.ph?`<img src="${r.ph}" alt="Sua foto em ${esc(l)}">`:""}</div>`).join(""):empty("Nenhum comentário ainda","Abra um rolê que você foi, dê estrelas e conte como foi. Dá pra anexar uma foto.");
   else if(ptab==="ck")body=cks.length?`<div class="list">${cks.map(([id,ts])=>{const e=byId(+id);return `<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}</span><span class="when">Check-in ${fmt(ts)}</span></span></button>`}).join("")}</div>`:empty("Nenhum check-in","Chegou num rolê? Abra ele e toque em Check-in.");
-  else body=["bia","rafa","ju"].map(k=>`<button class="conv" data-chat="${k}">${av(k)}<span class="txt"><strong>${esc(FR[k].n)}</strong><span class="sub">${reviewsBy(k)} avaliações</span></span><span class="btn sm">Conversar</span></button>`).join("");
+  else body=amBody();
   const GP=ST.gostos?persona(ST.gostos).p:null;
   const gbtn=`<button class="gbtn${ptab==="gos"?" on":""}" data-ptab="gos" role="tab" aria-selected="${ptab==="gos"}"><span class="ge">${GP?GP.e:"✨"}</span><span style="flex:1">${GP?esc(GP.n):"Pesquisa de gostos"}<small>${GP?"Sua persona · rolês e gente que combina com você":"Descubra sua persona de rolê em 1 minuto"}</small></span></button>`;
   b.innerHTML=`<div class="prof"><span class="av lg">${esc(ini(P.nome))}</span><div><h2>${esc(P.nome)}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button><div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}`;
@@ -1376,6 +1403,9 @@ $("phone").addEventListener("click",ev=>{
   if(D.cat){cat=cat===D.cat?null:D.cat;return renderSearch()}
   if(D.catgo){cat=D.catgo;step=QS.length;renderSearch();return top()}
   if(D.ptab){ptab=D.ptab;return renderPerfil()}
+  if(has("amsearch"))return amSearch();
+  if(has("amadd"))return amAdd();
+  if(D.amdel)return amDel(D.amdel);
   if(D.day){dsel=+D.day;return renderHome()}
   if(has("xshuffle")){xseed=Math.floor(Math.random()*1e6);return renderExplorar()}
   if(has("gshare")){ST.gshare=t.checked;save();syncPerfil();toast(t.checked?"Seu perfil aparece pra quem curte o mesmo.":"Seu perfil saiu da lista.");return}
@@ -1514,14 +1544,15 @@ if(!/^https?:$/.test(location.protocol)||/claude\.ai$|claudeusercontent\.com$/.t
 if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 const box=document.getElementById("pwa"),go=document.getElementById("pwa-go"),sub=document.getElementById("pwa-s");
 const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
-const KEY="pwa-dispensado",dism=()=>{try{return Date.now()-(+localStorage.getItem(KEY)||0)<14*864e5}catch(e){return false}};
+const KEY="pwa-dispensado",dism=()=>{try{return Date.now()-(+localStorage.getItem(KEY)||0)<3*864e5}catch(e){return false}};
 if(standalone||dism())return;
 let ev=null;
 const show=()=>{box.hidden=false};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;setTimeout(show,4000)});
 addEventListener("appinstalled",()=>{box.hidden=true});
-const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
-if(ios){sub.textContent="Toque em Compartilhar e depois em Adicionar à Tela de Início.";go.hidden=true;setTimeout(show,6000)}
+const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua),android=/android/i.test(ua);
+if(ios){sub.textContent="Toque em Compartilhar (□↑) e depois em Adicionar à Tela de Início.";go.hidden=true;setTimeout(show,4000)}
+else if(android){setTimeout(()=>{if(!ev){sub.textContent="Abra o menu ⋮ do navegador e toque em Instalar app ou Adicionar à tela inicial.";go.hidden=true;show()}},7000)}
 go.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;box.hidden=true};
 document.getElementById("pwa-x").onclick=()=>{box.hidden=true;try{localStorage.setItem(KEY,Date.now())}catch(e){}};
 })();

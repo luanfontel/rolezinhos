@@ -63,14 +63,15 @@ if(!/^https?:$/.test(location.protocol)||/claude\.ai$|claudeusercontent\.com$/.t
 if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 const box=document.getElementById("pwa"),go=document.getElementById("pwa-go"),sub=document.getElementById("pwa-s");
 const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
-const KEY="pwa-dispensado",dism=()=>{try{return Date.now()-(+localStorage.getItem(KEY)||0)<14*864e5}catch(e){return false}};
+const KEY="pwa-dispensado",dism=()=>{try{return Date.now()-(+localStorage.getItem(KEY)||0)<3*864e5}catch(e){return false}};
 if(standalone||dism())return;
 let ev=null;
 const show=()=>{box.hidden=false};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;setTimeout(show,4000)});
 addEventListener("appinstalled",()=>{box.hidden=true});
-const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
-if(ios){sub.textContent="Toque em Compartilhar e depois em Adicionar à Tela de Início.";go.hidden=true;setTimeout(show,6000)}
+const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua),android=/android/i.test(ua);
+if(ios){sub.textContent="Toque em Compartilhar (□↑) e depois em Adicionar à Tela de Início.";go.hidden=true;setTimeout(show,4000)}
+else if(android){setTimeout(()=>{if(!ev){sub.textContent="Abra o menu ⋮ do navegador e toque em Instalar app ou Adicionar à tela inicial.";go.hidden=true;show()}},7000)}
 go.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;box.hidden=true};
 document.getElementById("pwa-x").onclick=()=>{box.hidden=true;try{localStorage.setItem(KEY,Date.now())}catch(e){}};
 })();
