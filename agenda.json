@@ -101,17 +101,16 @@
    "cat": "gastro",
    "d": "Todo dia a partir das 18h: pizzas salgadas e doces, fettuccine de filé, penne com camarões, carbonara e mais. Refil de refrigerante R$ 19,90.",
    "data": "2026-12-02",
-   "fonte": "https://www.instagram.com/studiopubbelem/p/DgbIJQ0FoIj/",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/DgdAA02q-1r/",
    "fonteNome": "@studiopubbelem",
    "g": "Pizza",
    "hora": "18h",
-   "img": "ev/logo_studiopub.jpg",
+   "img": "ev/ig_DgdAA02q-1r.jpg",
    "lugar": "Studio Pub Parque da Cidade",
    "preco": "R$ 49,90",
    "sit": "s",
    "t": "Rodízio de massas e pizzas no Studio Pub",
-   "vibe": "c",
-   "imgn": "@studiopubbelem"
+   "vibe": "c"
   },
   {
    "id": "apoena-lambateria-20261203",
@@ -179,6 +178,7 @@
    "d": "Sessões: 14h O Ser Querido · 16h30 Josephine: Fragmentos de um Crime · 18h55 Tudo Pode Ser Visto. Bilheteria abre 1h antes.",
    "data": "2026-12-03",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -190,8 +190,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "mangajambu-bregoso-20261203",
@@ -232,17 +231,16 @@
    "d": "Suba no palco e solte a voz, das 18h à 1h. Happy hour com chopp R$ 8,99 até 21h.",
    "data": "2026-12-03",
    "fechado": true,
-   "fonte": "https://www.instagram.com/studiopubbelem/p/DgbIJQ0FoIj/",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/DgfrdRFqqyQ/",
    "fonteNome": "@studiopubbelem",
    "g": "Karaokê",
    "hora": "18h",
-   "img": "ev/logo_studiopub.jpg",
+   "img": "ev/ig_DgfrdRFqqyQ.jpg",
    "lugar": "Studio Pub",
    "preco": "Chopp R$ 8,99 até 21h",
    "sit": "s",
    "t": "Karaokê no Palco!",
-   "vibe": "b",
-   "imgn": "@studiopubbelem"
+   "vibe": "b"
   },
   {
    "id": "animedreams-spaceclub-20261204",
@@ -257,10 +255,10 @@
    "hora": "22h",
    "lugar": "Space Club (Av. Nazaré, 731)",
    "preco": "Confira",
+   "produtora": "Amazônia Pop",
    "sit": "s",
    "t": "Anime Dreams: Christmas Edition",
    "vibe": "b",
-   "produtora": "Amazônia Pop",
    "img": "ev/ig_DfQiYr-ptYN.jpg"
   },
   {
@@ -323,6 +321,7 @@
    "cat": "cultura",
    "d": "A palhaça Xulipa revisita memórias antes de uma grande viagem, em espetáculo gratuito do Coletivo Brincar é Urgente.",
    "data": "2026-12-04",
+   "flyer": "ev/web_c24440a838.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=de-mala-e-cuia-teatro-para-criancas-na-praca-das-criancas-11",
    "fonteNome": "Busca Belém",
    "g": "Teatro infantil",
@@ -332,7 +331,6 @@
    "sit": "a",
    "t": "De Mala e Cuia: teatro para crianças",
    "vibe": "c",
-   "flyer": "ev/web_c24440a838.jpg",
    "img": "ev/web_c24440a838.jpg"
   },
   {
@@ -357,6 +355,7 @@
    "cat": "cultura",
    "d": "Montagem de formatura da turma de teatro musical da Escola Catarse reconta a volta de Odisseu para casa. Última sessão.",
    "data": "2026-12-04",
+   "flyer": "ev/web_7b242726db.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=odisseu-o-musical-no-teatro-waldemar-henrique-7",
    "fonteNome": "Busca Belém",
    "g": "Teatro musical",
@@ -366,7 +365,6 @@
    "sit": "s",
    "t": "Odisseu, o musical",
    "vibe": "c",
-   "flyer": "ev/web_7b242726db.jpg",
    "img": "ev/web_7b242726db.jpg"
   },
   {
@@ -414,6 +412,7 @@
    "d": "Noite de humor com a Black Comedy Art (BCA), o último solo do ano.",
    "data": "2026-12-04",
    "fechado": true,
+   "flyer": "ev/print_blackpub_comedy.png",
    "fonte": "https://www.instagram.com/p/DgaSTbEhFi8/",
    "fonteNome": "@blackpuboficial",
    "g": "Stand-up",
@@ -423,7 +422,6 @@
    "sit": "s",
    "t": "Grand Theft Comedy: último solo de 2026 no Black Pub",
    "vibe": "b",
-   "flyer": "ev/print_blackpub_comedy.png",
    "img": "ev/print_blackpub_comedy.png"
   },
   {
@@ -456,10 +454,10 @@
    "hora": "Confira",
    "lugar": "Novo Bonazo",
    "preco": "Lista Pix unissex: 1º lote R$ 10 (até 0h de hoje)",
+   "produtora": "Bonazo Entretenimento",
    "sit": "p",
    "t": "As Divas do Brega no Novo Bonazo",
    "vibe": "b",
-   "produtora": "Bonazo Entretenimento",
    "img": "ev/ig_DgZ7hI0pT_v.jpg"
   },
   {
@@ -490,6 +488,7 @@
    "d": "Sessões: 14h Jim Queen · 15h45 Tudo Pode Ser Visto · 19h Os Demônios (com debate depois). Bilheteria abre 1h antes.",
    "data": "2026-12-04",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -501,8 +500,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "cinemaqueer-caixa-20261204",
@@ -510,6 +508,7 @@
    "cat": "cultura",
    "d": "Mostra Cinema Queer na CAIXA Cultural Belém (Porto Futuro II, Armazém 6A). Sessões em 04/12: Copacabana (10h30), Um Clássico e Poeira de Estrelas (15h), Copacabana Mon Amour (17h) e Onda Nova (19h).",
    "data": "2026-12-04",
+   "flyer": "ev/web_65ae1bb396.jpg",
    "fonte": "https://www.bilheteriadigital.com/cinema-queer-onda-nova-04-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Cinema",
@@ -519,7 +518,6 @@
    "sit": "s",
    "t": "Cinema Queer na CAIXA Cultural",
    "vibe": "c",
-   "flyer": "ev/web_65ae1bb396.jpg",
    "img": "ev/web_65ae1bb396.jpg"
   },
   {
@@ -551,10 +549,10 @@
    "g": "Flashback",
    "hora": "23h",
    "lugar": "Hangar Centro de Convenções",
+   "preco": "R$ 100 a R$ 800, conforme setor",
    "sit": "p",
    "t": "Hot Classics com Kasino e Dalimas",
    "vibe": "b",
-   "preco": "R$ 100 a R$ 800, conforme setor",
    "imgn": "@hotclassics",
    "img": "ev/hot_classics.jpg"
   },
@@ -617,6 +615,7 @@
    "d": "Oficina gratuita do Coletivo Pará na Cuia sobre artesanato amazônico e materiais naturais, das 14h30 às 15h20, na biblioteca do museu. Vagas limitadas.",
    "data": "2026-12-04",
    "fechado": true,
+   "flyer": "ev/web_0c5ad41a0b.png",
    "fonte": "https://www.sympla.com.br/evento/oficina-para-na-cuia-arte-territorio-e-saberes/3659355",
    "fonteNome": "Sympla",
    "g": "Artesanato",
@@ -628,8 +627,7 @@
    "preco": "Grátis (inscrição no Sympla)",
    "sit": "s",
    "t": "Oficina Pará na Cuia: artesanato amazônico",
-   "vibe": "c",
-   "flyer": "ev/web_0c5ad41a0b.png"
+   "vibe": "c"
   },
   {
    "id": "ovibe-nacasinha-20261204",
@@ -676,6 +674,7 @@
    "d": "Marcos Sacramento com o Samba do Sacramento, ao lado do Samba Fé no Batuque e com Diego Xavier. Primeira parada da turnê do Circuito Pixinguinha (Funarte e Ministério da Cultura). Faz parte da turnê do Circuito Pixinguinha (Funarte e MinC), com Libras, área reservada para pessoas com deficiência, banheiros adaptados e abafadores de ruído.",
    "data": "2026-12-04",
    "fechado": true,
+   "flyer": "ev/ig_DggSOxQlcrv.jpg",
    "fonte": "https://www.instagram.com/p/DgYVDsIhXcX/",
    "fonteNome": "@sambatuquefeiradoacai",
    "g": "Samba e pagode",
@@ -685,7 +684,6 @@
    "sit": "a",
    "t": "Samba do Sacramento na Feira do Açaí (Circuito Pixinguinha)",
    "vibe": "b",
-   "flyer": "ev/ig_DggSOxQlcrv.jpg",
    "img": "ev/ig_DggSOxQlcrv.jpg"
   },
   {
@@ -695,6 +693,7 @@
    "d": "Show de Joelson Pantoja e Banda Nativos, a casa abre às 17h. Balde com 4 Skol por R$ 55 e caipirinha por R$ 10.",
    "data": "2026-12-04",
    "fechado": true,
+   "flyer": "ev/print_seusaint.png",
    "fonte": "https://www.instagram.com/p/DgYm5l6N_wL/",
    "fonteNome": "@botecoseusaint",
    "g": "Pagode",
@@ -704,7 +703,6 @@
    "sit": "p",
    "t": "Abertura das Confras no Seu Saint",
    "vibe": "b",
-   "flyer": "ev/print_seusaint.png",
    "img": "ev/print_seusaint.png"
   },
   {
@@ -713,17 +711,16 @@
    "cat": "gastro",
    "d": "Todo dia a partir das 18h: pizzas salgadas e doces, fettuccine de filé, penne com camarões, carbonara e mais. Refil de refrigerante R$ 19,90.",
    "data": "2026-12-04",
-   "fonte": "https://www.instagram.com/studiopubbelem/p/DgbIJQ0FoIj/",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/DgdAA02q-1r/",
    "fonteNome": "@studiopubbelem",
    "g": "Pizza",
    "hora": "18h",
-   "img": "ev/logo_studiopub.jpg",
+   "img": "ev/ig_DgdAA02q-1r.jpg",
    "lugar": "Studio Pub Parque da Cidade",
    "preco": "R$ 49,90",
    "sit": "s",
    "t": "Rodízio de massas e pizzas no Studio Pub",
-   "vibe": "c",
-   "imgn": "@studiopubbelem"
+   "vibe": "c"
   },
   {
    "id": "this-is-michael-20261204",
@@ -749,17 +746,17 @@
    "cat": "musica",
    "d": "Pop, funk, house e guaracha com UIU, Coytada, Sushinotucupi, Tiana e Ciano. Lista Trans/NB pelo link da bio. Última edição do ano. Produção: Tropykaos.",
    "data": "2026-12-04",
+   "flyer": "ev/print_tropykaos.png",
    "fonte": "https://www.instagram.com/p/Dga5AJjkuSW/",
    "fonteNome": "@tropykaos",
    "g": "Pop e funk",
    "hora": "Confira",
    "lugar": "Café com Arte",
    "preco": "Antecipado: individual R$ 30, duplo R$ 50 (Shotgun ou Pix)",
+   "produtora": "Tropykaos",
    "sit": "p",
    "t": "Tropykaos: última edição do ano",
    "vibe": "b",
-   "produtora": "Tropykaos",
-   "flyer": "ev/print_tropykaos.png",
    "img": "ev/print_tropykaos.png"
   },
   {
@@ -807,10 +804,10 @@
    "g": "Churrasco",
    "hora": "10h",
    "lugar": "Shopping Bosque Grão-Pará",
+   "preco": "R$ 59 a R$ 900, conforme ingresso",
    "sit": "a",
    "t": "Amazon BBQ Fest",
    "vibe": "b",
-   "preco": "R$ 59 a R$ 900, conforme ingresso",
    "imgn": "@amazonbbqfest",
    "img": "ev/amazon_bbq.jpg"
   },
@@ -820,6 +817,7 @@
    "cat": "manha",
    "d": "Saída de Icoaraci às 7h (volta até 12h) para yoga, café, aula de lira acrobática, DJ set e banho de ervas na Praia do Seringal.",
    "data": "2026-12-05",
+   "flyer": "ev/web_04cf12fb7b.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=aera-pouso-manha-de-yoga-lira-e-dj-na-ilha-de-cotijuba-17",
    "fonteNome": "Busca Belém",
    "g": "Yoga e DJ",
@@ -829,7 +827,6 @@
    "sit": "a",
    "t": "AERÁ Pouso: yoga, lira e DJ em Cotijuba",
    "vibe": "c",
-   "flyer": "ev/web_04cf12fb7b.jpg",
    "img": "ev/web_04cf12fb7b.jpg"
   },
   {
@@ -838,6 +835,7 @@
    "cat": "oficina",
    "d": "Último dia de cinco dias de cultura urbana amazônica na Casa Dourada (Rua Dr. Malcher, 15), com oficinas, workshop e rodas de conversa gratuitas.",
    "data": "2026-12-05",
+   "flyer": "ev/web_3440232c1f.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=amazonia-arte-de-rua-49",
    "fonteNome": "Busca Belém",
    "g": "Cultura urbana",
@@ -847,7 +845,6 @@
    "sit": "a",
    "t": "Amazônia Arte de Rua na Casa Dourada",
    "vibe": "c",
-   "flyer": "ev/web_3440232c1f.jpg",
    "img": "ev/web_3440232c1f.jpg"
   },
   {
@@ -856,6 +853,7 @@
    "cat": "manha",
    "d": "Trilhas, arvorismo, tirolesa e passeio de bicicleta no Utinga, no Maguari e na Ilha do Combu, em vários fins de semana de dezembro (até 27/12). Opções: Trilha da Mariana, Ciclo Ribeirinho e Combo Aventura (arvorismo, tirolesa e rapel). Reservas: (91) 98521-4934.",
    "data": "2026-12-05",
+   "flyer": "ev/web_ce4add380d.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=passeios-de-dezembro-da-amazonia-aventura-51",
    "fonteNome": "Busca Belém",
    "g": "Aventura",
@@ -865,7 +863,6 @@
    "sit": "p",
    "t": "Passeios da Amazônia Aventura: trilhas e arvorismo",
    "vibe": "b",
-   "flyer": "ev/web_ce4add380d.jpg",
    "img": "ev/web_ce4add380d.jpg"
   },
   {
@@ -874,6 +871,7 @@
    "cat": "cultura",
    "d": "A palhaça Xulipa revisita memórias antes de uma grande viagem, em espetáculo gratuito do Coletivo Brincar é Urgente.",
    "data": "2026-12-05",
+   "flyer": "ev/web_c24440a838.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=de-mala-e-cuia-teatro-para-criancas-na-praca-das-criancas-11",
    "fonteNome": "Busca Belém",
    "g": "Teatro infantil",
@@ -883,7 +881,6 @@
    "sit": "a",
    "t": "De Mala e Cuia: teatro para crianças",
    "vibe": "c",
-   "flyer": "ev/web_c24440a838.jpg",
    "img": "ev/web_c24440a838.jpg"
   },
   {
@@ -892,6 +889,7 @@
    "cat": "cultura",
    "d": "Teatro de bonecos ao pôr do sol, laboratório de jogos e Uma Noite no Museu, com inscrição gratuita no local. Programação de 5 a 18 de dezembro; confira os dias.",
    "data": "2026-12-05",
+   "flyer": "ev/web_1dc16bf15f.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=museu-das-amazonias-programacao-de-dezembro-47",
    "fonteNome": "Busca Belém",
    "g": "Museu",
@@ -901,7 +899,6 @@
    "sit": "a",
    "t": "Museu das Amazônias: programação de dezembro",
    "vibe": "c",
-   "flyer": "ev/web_1dc16bf15f.jpg",
    "img": "ev/web_1dc16bf15f.jpg"
   },
   {
@@ -910,6 +907,7 @@
    "cat": "oficina",
    "d": "Uma hora e meia de pandeiro brasileiro (14h às 15h30). Vagas limitadas, com inscrição. Rua Siqueira Mendes, 186.",
    "data": "2026-12-05",
+   "flyer": "ev/web_57b5f80d71.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=oficina-gratuita-de-pandeiro-com-netinho-albuquerque-18",
    "fonteNome": "Busca Belém",
    "g": "Percussão",
@@ -919,7 +917,6 @@
    "sit": "s",
    "t": "Oficina gratuita de pandeiro com Netinho Albuquerque",
    "vibe": "c",
-   "flyer": "ev/web_57b5f80d71.jpg",
    "img": "ev/web_57b5f80d71.jpg"
   },
   {
@@ -928,6 +925,7 @@
    "cat": "cultura",
    "d": "Adaptação teatral da saga de Percy Jackson, pela Casa de Artes Tiago de Pinho e o Siga Teatro.",
    "data": "2026-12-05",
+   "flyer": "ev/web_e43100463b.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=percy-jackson-o-espetaculo-no-teatro-margarida-schivasappa-15",
    "fonteNome": "Busca Belém",
    "g": "Teatro",
@@ -937,7 +935,6 @@
    "sit": "s",
    "t": "Percy Jackson: o espetáculo",
    "vibe": "c",
-   "flyer": "ev/web_e43100463b.jpg",
    "img": "ev/web_e43100463b.jpg"
   },
   {
@@ -946,6 +943,7 @@
    "cat": "cultura",
    "d": "Décima edição do festival de cinema universitário, com mostras, debates e encontros. Último dia.",
    "data": "2026-12-05",
+   "flyer": "ev/web_ffecd2df11.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=toro-festival-audiovisual-universitario-de-belem-42",
    "fonteNome": "Busca Belém",
    "g": "Cinema",
@@ -955,7 +953,6 @@
    "sit": "a",
    "t": "Toró: Festival Audiovisual Universitário de Belém",
    "vibe": "c",
-   "flyer": "ev/web_ffecd2df11.jpg",
    "img": "ev/web_ffecd2df11.jpg"
   },
   {
@@ -985,6 +982,7 @@
    "d": "Pagode 091, Swing do Panda, Thaís Souza e Will Adam (atrações às 22h). Torre Amstel R$ 29,90 até 22h; copão de Amstel R$ 9,99.",
    "data": "2026-12-05",
    "fechado": true,
+   "flyer": "ev/print_blackpubprime_revoada.png",
    "fonte": "https://www.instagram.com/p/Dgc0vFqFr1r/",
    "fonteNome": "@blackpubprime",
    "g": "Pagode",
@@ -994,7 +992,6 @@
    "sit": "p",
    "t": "Revoada no Black Pub Prime",
    "vibe": "b",
-   "flyer": "ev/print_blackpubprime_revoada.png",
    "img": "ev/print_blackpubprime_revoada.png"
   },
   {
@@ -1009,10 +1006,10 @@
    "hora": "Confira",
    "lugar": "Novo Bonazo",
    "preco": "Confira",
+   "produtora": "Bonazo Entretenimento",
    "sit": "p",
    "t": "Pagode Rock Doido no Bonazo",
    "vibe": "b",
-   "produtora": "Bonazo Entretenimento",
    "img": "ev/ig_DgfdO6bxo3K.jpg"
   },
   {
@@ -1041,6 +1038,7 @@
    "d": "Sessões: 14h30 Josephine: Fragmentos de um Crime · 16h45 Os Demônios · 18h55 Tudo Pode Ser Visto. Bilheteria abre 1h antes.",
    "data": "2026-12-05",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -1052,8 +1050,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "cinemaqueer-caixa-20261205",
@@ -1061,6 +1058,7 @@
    "cat": "cultura",
    "d": "Mostra Cinema Queer na CAIXA Cultural Belém (Porto Futuro II, Armazém 6A). Sessões em 05/12: Bahia de Todos os Santos (10h15), Rio Babilônia (13h), Amor Maldito (17h20) e Estranho Triângulo (19h).",
    "data": "2026-12-05",
+   "flyer": "ev/web_78806f3178.jpg",
    "fonte": "https://www.bilheteriadigital.com/cinema-queer-estranho-triangulo-05-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Cinema",
@@ -1070,7 +1068,6 @@
    "sit": "s",
    "t": "Cinema Queer na CAIXA Cultural",
    "vibe": "c",
-   "flyer": "ev/web_78806f3178.jpg",
    "img": "ev/web_78806f3178.jpg"
   },
   {
@@ -1132,6 +1129,7 @@
    "cidade": "Ananindeua",
    "d": "Feira do Artesanato de Ananindeua, em frente ao Terminal de Ônibus do Abacatão (Cidade Nova 7, Avenida Arterial 5). Artesanato, brechó, gastronomia e música ao vivo. Funciona sexta e sábado das 16h às 22h e domingo das 8h às 12h.",
    "data": "2026-12-05",
+   "flyer": "ev/ig_DdcWqBlsA4N.jpg",
    "fonte": "https://www.ananindeua.pa.gov.br/sedec/noticia/9312/feira-do-artesanato-inicia-2026-com-incentivo-ao-empreendedorismo-em-ananindeua",
    "fonteNome": "Prefeitura de Ananindeua",
    "g": "Feira",
@@ -1141,7 +1139,6 @@
    "sit": "a",
    "t": "Feira do Artesanato de Ananindeua",
    "vibe": "c",
-   "flyer": "ev/ig_DdcWqBlsA4N.jpg",
    "img": "ev/ig_DdcWqBlsA4N.jpg"
   },
   {
@@ -1173,10 +1170,10 @@
    "g": "Teatro",
    "hora": "16h30 e 19h30",
    "lugar": "Teatro Margarida Schivasappa (Centur)",
+   "preco": "R$ 45 (promocional)",
    "sit": "s",
    "t": "Festival Kids Percy Jackson",
    "vibe": "b",
-   "preco": "R$ 45 (promocional)",
    "imgn": "@teatromargaridaschivasappa",
    "img": "ev/logo_margarida.jpg"
   },
@@ -1222,6 +1219,7 @@
    "d": "Lançamento do videoclipe Meu Ar, com show ao vivo de Fábio Lima e participação de Dany Black. Travessa WE 9B, nº 231, Cidade Nova 1.",
    "data": "2026-12-05",
    "fechado": true,
+   "flyer": "ev/print_kassahara_meuar.png",
    "fonte": "https://www.instagram.com/p/DgOQT9IOSNF/",
    "fonteNome": "@kassaharaboteco",
    "g": "Ao vivo",
@@ -1231,7 +1229,6 @@
    "sit": "a",
    "t": "Lançamento do videoclipe Meu Ar no Kassahara",
    "vibe": "b",
-   "flyer": "ev/print_kassahara_meuar.png",
    "img": "ev/print_kassahara_meuar.png"
   },
   {
@@ -1277,6 +1274,7 @@
    "d": "Corrida noturna de 7 km com largada e chegada no estacionamento da Academia Companhia Belém (Rua Municipalidade, perto da Doca). Depois da prova, set do DJ Gui Boratto. Inscrição pelo app TFSports. Corrida de 7 km com largada às 23h, com Gui Boratto na arena. Cupons de 15% de desconto na inscrição: CIABELEM15 e CIAFIT15. Realização: Track&Field Experience Running, Porto Saúde e Companhia Athletica.",
    "data": "2026-12-05",
    "fechado": true,
+   "flyer": "ev/lightrun.webp",
    "fonte": "https://diariodopara.com.br/cotidiano/light-run-corrida-noturna-de-7-km-promete-movimentar-belem-em-dezembro/",
    "fonteNome": "Diário do Pará",
    "g": "Corrida",
@@ -1286,7 +1284,6 @@
    "sit": "s",
    "t": "Light Run",
    "vibe": "c",
-   "flyer": "ev/lightrun.webp",
    "img": "ev/lightrun.webp"
   },
   {
@@ -1425,9 +1422,9 @@
    "hora": "14h",
    "lugar": "Mairí",
    "preco": "Confira",
+   "sit": "a",
    "t": "Oficina de Pandeiro Brasileiro com Netinho Albuquerque",
    "vibe": "c",
-   "sit": "a",
    "img": "ev/ig_DggSOxQlcrv.jpg"
   },
   {
@@ -1454,6 +1451,7 @@
    "cidade": "Castanhal",
    "d": "Sensation Disco Clube, baile eletrônico no Kartódromo de Castanhal. Ingressos no Bilheteria Digital.",
    "data": "2026-12-05",
+   "flyer": "ev/web_031fd06503.jpg",
    "fonte": "https://www.bilheteriadigital.com/sensation-party-apresenta-bailao-eletronico-05-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Eletrônica",
@@ -1463,7 +1461,6 @@
    "sit": "p",
    "t": "Sensation Disco Clube",
    "vibe": "b",
-   "flyer": "ev/web_031fd06503.jpg",
    "img": "ev/web_031fd06503.jpg"
   },
   {
@@ -1479,10 +1476,10 @@
    "hora": "19h45",
    "lugar": "SESC Doca",
    "preco": "Grátis",
+   "produtora": "Amazônia Pop",
    "sit": "a",
    "t": "Linkin Park Cover no Sesc Geek",
    "vibe": "b",
-   "produtora": "Amazônia Pop",
    "img": "ev/ig_DgcvGz8tJsz.jpg"
   },
   {
@@ -1498,10 +1495,10 @@
    "hora": "16h",
    "lugar": "SESC Doca",
    "preco": "Confira",
+   "produtora": "Amazônia Pop",
    "sit": "a",
    "t": "Papo de Cinema: Vingadores Doomsday",
    "vibe": "b",
-   "produtora": "Amazônia Pop",
    "img": "ev/ig_Dgax2cPSWIy.jpg"
   },
   {
@@ -1511,6 +1508,7 @@
    "d": "Com DJ Diego Moreira, DJ Janilson, DJ Handley, Miro Marks e DJ Eduardo Lima. Av. Rodolfo Chermont, 1434. Lista e reservas: 99251-8557.",
    "data": "2026-12-05",
    "fechado": true,
+   "flyer": "ev/print_stadium.png",
    "fonte": "https://www.instagram.com/p/DgfYLqavI1y/",
    "fonteNome": "@stadiumboliche",
    "g": "Flashback",
@@ -1520,7 +1518,6 @@
    "sit": "p",
    "t": "Projeto Nostalgia no Stadium",
    "vibe": "b",
-   "flyer": "ev/print_stadium.png",
    "img": "ev/print_stadium.png"
   },
   {
@@ -1565,11 +1562,11 @@
    "d": "Festa especial High School Musical no Studio Pub, das 18h às 3h. Chopp R$ 8,99 até 21h + happy hour.",
    "data": "2026-12-05",
    "fechado": true,
-   "fonte": "https://www.instagram.com/studiopubbelem/p/DgbIJQ0FoIj/",
-   "fonteNome": "@studiopubbelem",
+   "fonte": "https://www.instagram.com/festasoundtrack/p/DgdggdQGyYi/",
+   "fonteNome": "@festasoundtrack",
    "g": "Pop",
    "hora": "18h",
-   "img": "ev/ig_DgbIJQ0FoIj.jpg",
+   "img": "ev/ig_DgdggdQGyYi.jpg",
    "lugar": "Studio Pub",
    "sit": "p",
    "t": "Wildcats Party: especial High School Musical",
@@ -1579,6 +1576,7 @@
    "id": "artefazenda-yoga-20261206",
    "bairro": "Apeú",
    "cat": "manha",
+   "cidade": "Castanhal",
    "d": "Yoga seguido de café da manhã natural e day use na Arte Fazenda Renascer, com lago, bica e igarapé. Reservas e informações pelo Instagram do local. Estrada do Pacuquara, km 1, Apeú, Castanhal (CEP 68740-970).",
    "data": "2026-12-06",
    "fechado": true,
@@ -1591,7 +1589,6 @@
    "sit": "s",
    "t": "Yoga na Fazenda",
    "vibe": "c",
-   "cidade": "Castanhal",
    "img": "ev/ig_DgX7AdeIfL2.jpg"
   },
   {
@@ -1600,6 +1597,7 @@
    "cat": "musica",
    "d": "Samba aos domingos no Beco do Carmo, com Vitrola Batuqueira e a roda Fé no Batuque.",
    "data": "2026-12-06",
+   "flyer": "ev/web_1a1c6702ba.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=batucada-beco-do-carmo-22",
    "fonteNome": "Busca Belém",
    "g": "Samba",
@@ -1609,7 +1607,6 @@
    "sit": "p",
    "t": "Batucada Beco do Carmo",
    "vibe": "b",
-   "flyer": "ev/web_1a1c6702ba.jpg",
    "img": "ev/web_1a1c6702ba.jpg"
   },
   {
@@ -1618,6 +1615,7 @@
    "cat": "cultura",
    "d": "Último Circular do ano: carimbó, shows, feiras, oficinas e roteiros históricos pela Campina e Cidade Velha.",
    "data": "2026-12-06",
+   "flyer": "ev/web_a0b8d95eb5.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=64o-circular-campina-cidade-velha-13-anos-de-projeto-20",
    "fonteNome": "Busca Belém",
    "g": "Cultura popular",
@@ -1627,7 +1625,6 @@
    "sit": "p",
    "t": "64º Circular Campina Cidade Velha",
    "vibe": "c",
-   "flyer": "ev/web_a0b8d95eb5.jpg",
    "img": "ev/web_a0b8d95eb5.jpg"
   },
   {
@@ -1636,6 +1633,7 @@
    "cat": "cultura",
    "d": "A palhaça Xulipa revisita memórias antes de uma grande viagem, em espetáculo gratuito do Coletivo Brincar é Urgente.",
    "data": "2026-12-06",
+   "flyer": "ev/web_c24440a838.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=de-mala-e-cuia-teatro-para-criancas-na-praca-das-criancas-11",
    "fonteNome": "Busca Belém",
    "g": "Teatro infantil",
@@ -1645,7 +1643,6 @@
    "sit": "a",
    "t": "De Mala e Cuia: teatro para crianças",
    "vibe": "c",
-   "flyer": "ev/web_c24440a838.jpg",
    "img": "ev/web_c24440a838.jpg"
   },
   {
@@ -1674,6 +1671,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem pela Usina da Paz do Bengui e pelo Shopping Grão Pará. Rota a partir das 17h, com acompanhamento ao vivo. Saída: Fábrica Solar Coca-Cola. Paradas: Usina da Paz do Bengui e Shopping Grão-Pará (+B Supermercados). Final: Parque das Cidades.",
    "data": "2026-12-06",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -1683,7 +1681,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -1711,6 +1708,7 @@
    "d": "Sessões: 14h O Ser Querido · 16h30 Tudo Pode Ser Visto · 20h Os Demônios. Bilheteria abre 1h antes.",
    "data": "2026-12-06",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -1722,8 +1720,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "cinemaqueer-caixa-20261206",
@@ -1731,6 +1728,7 @@
    "cat": "cultura",
    "d": "Mostra Cinema Queer na CAIXA Cultural Belém (Porto Futuro II, Armazém 6A). Sessões em 06/12: For All (10h15), A Lira do Delírio (13h), O Menino e o Vento (15h), Madame Satã (17h) e Amores Possíveis (19h).",
    "data": "2026-12-06",
+   "flyer": "ev/web_6823ee5aea.jpg",
    "fonte": "https://www.bilheteriadigital.com/cinema-queer-amores-possiveis-06-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Cinema",
@@ -1740,7 +1738,6 @@
    "sit": "s",
    "t": "Cinema Queer na CAIXA Cultural",
    "vibe": "c",
-   "flyer": "ev/web_6823ee5aea.jpg",
    "img": "ev/web_6823ee5aea.jpg"
   },
   {
@@ -1756,10 +1753,10 @@
    "hora": "9h",
    "lugar": "Doca, Porto Hidroviário de Belém (em frente ao Porto Futuro)",
    "preco": "1 brinquedo novo (evento solidário)",
+   "produtora": "Nerd Shoow Pará",
    "sit": "a",
    "t": "Cosplay Con (2ª edição)",
    "vibe": "b",
-   "produtora": "Nerd Shoow Pará",
    "img": "ev/ig_De9FkXLvQRc.jpg"
   },
   {
@@ -1769,6 +1766,7 @@
    "cidade": "Ananindeua",
    "d": "Feira do Artesanato de Ananindeua, em frente ao Terminal de Ônibus do Abacatão (Cidade Nova 7, Avenida Arterial 5). Artesanato, brechó, gastronomia e música ao vivo. Funciona sexta e sábado das 16h às 22h e domingo das 8h às 12h.",
    "data": "2026-12-06",
+   "flyer": "ev/ig_DdcWqBlsA4N.jpg",
    "fonte": "https://www.ananindeua.pa.gov.br/sedec/noticia/9312/feira-do-artesanato-inicia-2026-com-incentivo-ao-empreendedorismo-em-ananindeua",
    "fonteNome": "Prefeitura de Ananindeua",
    "g": "Feira",
@@ -1778,7 +1776,6 @@
    "sit": "a",
    "t": "Feira do Artesanato de Ananindeua",
    "vibe": "c",
-   "flyer": "ev/ig_DdcWqBlsA4N.jpg",
    "img": "ev/ig_DdcWqBlsA4N.jpg"
   },
   {
@@ -1915,18 +1912,20 @@
    "hora": "16h",
    "lugar": "NaBêra Bar",
    "preco": "Ingressos na Tickzi (lotes; 3º lote em venda)",
+   "produtora": "Nabera",
    "sit": "p",
    "t": "Sunset do Maneva + convidados no NaBêra",
    "vibe": "b",
-   "produtora": "Nabera",
    "img": "ev/ig_DgduP7-OX7B.jpg"
   },
   {
    "id": "planetamove-ranchoimperador-20261206",
    "bairro": "Aurá",
    "cat": "festival",
+   "cidade": "Ananindeua",
    "d": "Planeta Move, edição Goazônia, no Rancho do Imperador. Horário informado pela bilheteria: 6h. Ingressos no Bilheteria Digital. Balneário Rancho Imperador, Av. Principal do Aurá (passando o final da linha), Aurá, Ananindeua.",
    "data": "2026-12-06",
+   "flyer": "ev/web_6579818723.jpg",
    "fonte": "https://www.bilheteriadigital.com/planeta-move-06-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Festa",
@@ -1936,8 +1935,6 @@
    "sit": "p",
    "t": "Planeta Move: Goazônia",
    "vibe": "b",
-   "flyer": "ev/web_6579818723.jpg",
-   "cidade": "Ananindeua",
    "img": "ev/web_6579818723.jpg"
   },
   {
@@ -2002,6 +1999,7 @@
    "cat": "musica",
    "d": "Segunda também é dia de samba, com uma \"grande surpresa\" anunciada pela organização.",
    "data": "2026-12-07",
+   "flyer": "ev/print_baiuca.png",
    "fonte": "https://www.instagram.com/p/Dgfs_TBgo6t/",
    "fonteNome": "@sambadasmangueiras",
    "g": "Samba",
@@ -2011,7 +2009,6 @@
    "sit": "p",
    "t": "Samba das Mangueiras no Baiúca do Mercado de São Brás",
    "vibe": "b",
-   "flyer": "ev/print_baiuca.png",
    "img": "ev/print_baiuca.png"
   },
   {
@@ -2022,6 +2019,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem por Preço Baixo e Assaí da Augusto Montenegro e pela Casa Santa, em Icoaraci. Rota a partir das 17h, com acompanhamento ao vivo. Saída: Fábrica Solar Coca-Cola. Paradas: Preço Baixo (Av. Augusto Montenegro), Assaí Atacadista (Av. Augusto Montenegro), Casa Santa em Icoaraci e Atacadão (Av. Augusto Montenegro). Final: Fábrica Solar Coca-Cola.",
    "data": "2026-12-07",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -2031,7 +2029,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -2041,6 +2038,7 @@
    "d": "Sessões: 15h Tudo Pode Ser Visto · 18h10 Jim Queen. Bilheteria abre 1h antes.",
    "data": "2026-12-07",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -2052,8 +2050,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "ovibe-onda-20261207",
@@ -2098,6 +2095,7 @@
    "cat": "cultura",
    "d": "Primeiro show solo de stand-up de Livona, com histórias reais e interação com a plateia.",
    "data": "2026-12-08",
+   "flyer": "ev/web_bf0d38516b.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=labiosa-stand-up-comedy-com-livona-3",
    "fonteNome": "Busca Belém",
    "g": "Stand-up",
@@ -2107,7 +2105,6 @@
    "sit": "s",
    "t": "Labiosa: stand-up com Livona",
    "vibe": "b",
-   "flyer": "ev/web_bf0d38516b.jpg",
    "img": "ev/web_bf0d38516b.jpg"
   },
   {
@@ -2139,6 +2136,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Mesmo desfile de Marituba, que passa por Ananindeua no Parque Maguari e no Complexo do 8. Saída da Praça Matriz de Marituba.",
    "data": "2026-12-08",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -2148,7 +2146,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -2159,6 +2156,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da Praça Matriz de Marituba, com paradas como Mateus Marituba. Segue por Ananindeua (Parque Maguari e Complexo do 8).",
    "data": "2026-12-08",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -2168,7 +2166,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -2178,6 +2175,7 @@
    "d": "Sessões: 15h Josephine: Fragmentos de um Crime · 17h15 Jim Queen · 19h Tudo Pode Ser Visto. Bilheteria abre 1h antes.",
    "data": "2026-12-08",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -2189,8 +2187,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "katedral-3anos-20261208",
@@ -2234,17 +2231,17 @@
    "cat": "musica",
    "d": "Festa de aniversário da Banda Pop Show. Detalhes e ingressos na página do evento. Produção: ROLÊ Entretenimento.",
    "data": "2026-12-08",
+   "flyer": "ev/web_ab838799fa.jpg",
    "fonte": "https://roleentretenimento.com/agenda/aniversario-da-banda-pop-show",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Banda",
    "hora": "22h",
    "lugar": "Prime Eventos",
    "preco": "R$ 30 (meia) a R$ 60 (inteira), 1º lote",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Aniversário da Banda Pop Show",
    "vibe": "b",
-   "flyer": "ev/web_ab838799fa.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_ab838799fa.jpg"
   },
   {
@@ -2253,6 +2250,7 @@
    "cat": "cultura",
    "d": "Espetáculo de Alice Ripoll que mistura passinho, brega funk e afro-house com teatro e canto. Cinco sessões, de quarta a domingo.",
    "data": "2026-12-09",
+   "flyer": "ev/web_35fc37e168.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=zona-franca-da-cia-suave-na-caixa-cultural-4",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2262,7 +2260,6 @@
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
    "vibe": "c",
-   "flyer": "ev/web_35fc37e168.jpg",
    "img": "ev/web_35fc37e168.jpg"
   },
   {
@@ -2273,6 +2270,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da fábrica da Solar Coca-Cola, com passagem pela Usina da Paz do Guamá, pelo Jurunas e pelo Mateus Doca. Rota a partir das 16h, com acompanhamento ao vivo. Saída: Fábrica Solar Coca-Cola. Paradas: Usina da Paz do Guamá, Usina da Paz do Jurunas, Atacadão Portal e Econômico Umarizal. Final: Mateus Doca.",
    "data": "2026-12-09",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -2282,7 +2280,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -2292,6 +2289,7 @@
    "d": "Sessões: 14h Tudo Pode Ser Visto · 17h10 O Ser Querido · 19h40 Josephine: Fragmentos de um Crime. Bilheteria abre 1h antes.",
    "data": "2026-12-09",
    "fechado": true,
+   "flyer": "ev/web_ed7ab8e56d.jpg",
    "fonte": "https://palcobelem.com.br/evento/cine-libero-luxardo-programacao-3-a-9-de-dezembro-2026",
    "fonteNome": "Palco Belém",
    "g": "Cinema",
@@ -2303,8 +2301,7 @@
    "preco": "R$ 12 (meia R$ 6), só dinheiro",
    "sit": "s",
    "t": "Cinema no Cine Líbero Luxardo",
-   "vibe": "c",
-   "flyer": "ev/web_ed7ab8e56d.jpg"
+   "vibe": "c"
   },
   {
    "id": "bb-corporio-20261210",
@@ -2312,6 +2309,7 @@
    "cat": "cultura",
    "d": "A Casa de Maniva junta a cena ballroom e a cultura popular paraense num espetáculo gratuito. Av. Presidente Vargas, 645.",
    "data": "2026-12-10",
+   "flyer": "ev/web_68920b7961.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=corpo-rio-espetaculo-de-cultura-ballroom-23",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2321,7 +2319,6 @@
    "sit": "s",
    "t": "Corpo-Rio: espetáculo de cultura ballroom",
    "vibe": "c",
-   "flyer": "ev/web_68920b7961.jpg",
    "img": "ev/web_68920b7961.jpg"
   },
   {
@@ -2330,6 +2327,7 @@
    "cat": "cultura",
    "d": "A Escola de Teatro e Dança da UFPA adapta romances de Dalcídio Jurandir. Temporada de 10 a 20 de dezembro; confira os dias das sessões.",
    "data": "2026-12-10",
+   "flyer": "ev/web_b2335e67ff.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=extremo-norte-rios-e-ruinas-a-partir-de-dalcidio-jurandir-24",
    "fonteNome": "Busca Belém",
    "g": "Teatro",
@@ -2339,7 +2337,6 @@
    "sit": "s",
    "t": "Extremo Norte: Rios e Ruínas (Dalcídio Jurandir)",
    "vibe": "c",
-   "flyer": "ev/web_b2335e67ff.jpg",
    "img": "ev/web_b2335e67ff.jpg"
   },
   {
@@ -2348,6 +2345,7 @@
    "cat": "musica",
    "d": "Quintas de dezembro com DJ na calçada do Marcelino Café (Av. Braz de Aguiar, 653).",
    "data": "2026-12-10",
+   "flyer": "ev/web_d28bcfb84b.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=marcelino-a-noite-com-nat-esquema-50",
    "fonteNome": "Busca Belém",
    "g": "DJ",
@@ -2357,7 +2355,6 @@
    "sit": "a",
    "t": "Marcelino à Noite com Nat Esquema",
    "vibe": "b",
-   "flyer": "ev/web_d28bcfb84b.jpg",
    "img": "ev/web_d28bcfb84b.jpg"
   },
   {
@@ -2366,6 +2363,7 @@
    "cat": "musica",
    "d": "Última festa latina do ano, com reggaeton, perreo, dembow e sons amazônicos, numa quinta-feira.",
    "data": "2026-12-10",
+   "flyer": "ev/web_ca9a5ccc1d.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=la-ultima-caliente-del-ano-festa-latina-no-casarao-boulevard-5",
    "fonteNome": "Busca Belém",
    "g": "Latina",
@@ -2375,7 +2373,6 @@
    "sit": "p",
    "t": "La Última Caliente del Año: festa latina",
    "vibe": "b",
-   "flyer": "ev/web_ca9a5ccc1d.jpg",
    "img": "ev/web_ca9a5ccc1d.jpg"
   },
   {
@@ -2384,6 +2381,7 @@
    "cat": "cultura",
    "d": "Espetáculo de Alice Ripoll que mistura passinho, brega funk e afro-house com teatro e canto. Cinco sessões, de quarta a domingo.",
    "data": "2026-12-10",
+   "flyer": "ev/web_35fc37e168.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=zona-franca-da-cia-suave-na-caixa-cultural-4",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2393,7 +2391,6 @@
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
    "vibe": "c",
-   "flyer": "ev/web_35fc37e168.jpg",
    "img": "ev/web_35fc37e168.jpg"
   },
   {
@@ -2404,6 +2401,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Saída da Usina da Paz de Benevides, passando pela Praça do Leão, Supermercado Paraense e Supermercado Imperial. Ponto final no Ginásio de Esportes. O desfile também atende Santa Izabel do Pará.",
    "data": "2026-12-10",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -2413,7 +2411,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -2422,6 +2419,7 @@
    "cat": "musica",
    "d": "O siriá do Baixo Tocantins abre o Festival Psica no Píer das 11 Janelas, de graça.",
    "data": "2026-12-11",
+   "flyer": "ev/web_8d00cdec75.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=baile-do-mestre-cupijo-com-eloi-iglesias-na-abertura-do-psica-26",
    "fonteNome": "Busca Belém",
    "g": "Siriá",
@@ -2431,7 +2429,6 @@
    "sit": "p",
    "t": "Baile do Mestre Cupijó com Elói Iglesias (abertura do Psica)",
    "vibe": "b",
-   "flyer": "ev/web_8d00cdec75.jpg",
    "img": "ev/web_8d00cdec75.jpg"
   },
   {
@@ -2440,6 +2437,7 @@
    "cat": "cultura",
    "d": "Bailarinas de uma escola de dança de Belém revisitam clássicos dos contos de fadas.",
    "data": "2026-12-11",
+   "flyer": "ev/web_a7d45aa7ee.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=era-uma-vez-espetaculo-de-danca-com-contos-de-fadas-25",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2449,7 +2447,6 @@
    "sit": "s",
    "t": "Era uma vez: dança com contos de fadas",
    "vibe": "c",
-   "flyer": "ev/web_a7d45aa7ee.jpg",
    "img": "ev/web_a7d45aa7ee.jpg"
   },
   {
@@ -2458,6 +2455,7 @@
    "cat": "cultura",
    "d": "Espetáculo de Alice Ripoll que mistura passinho, brega funk e afro-house com teatro e canto. Cinco sessões, de quarta a domingo.",
    "data": "2026-12-11",
+   "flyer": "ev/web_35fc37e168.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=zona-franca-da-cia-suave-na-caixa-cultural-4",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2467,7 +2465,6 @@
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
    "vibe": "c",
-   "flyer": "ev/web_35fc37e168.jpg",
    "img": "ev/web_35fc37e168.jpg"
   },
   {
@@ -2478,6 +2475,7 @@
    "d": "Desfile gratuito da Caravana de Natal da Solar Coca-Cola. Trajeto e horários podem mudar: confira nos canais da Solar Coca-Cola. Paradas em Apeú (Supermercado Rafael e Estação Gourmet), Mix Mateus, Supermercados Ibaraki no Centro e Praça do Estrela.",
    "data": "2026-12-11",
    "fechado": false,
+   "flyer": "ev/caravana_coca.png",
    "fonte": "https://www.oliberal.com/para/caravana-de-natal-passa-por-belem-e-mais-seis-cidades-veja-onde-assistir-1.1198447",
    "fonteNome": "O Liberal",
    "g": "Natal",
@@ -2487,7 +2485,6 @@
    "sit": "a",
    "t": "Caravana de Natal da Coca-Cola",
    "vibe": "c",
-   "flyer": "ev/caravana_coca.png",
    "img": "ev/caravana_coca.png"
   },
   {
@@ -2533,6 +2530,7 @@
    "cat": "manha",
    "d": "No dia 12 tem a Trilha Breu Branco e o Combo Maguari, com tirolesa de 80 metros. Reservas: (91) 98521-4934.",
    "data": "2026-12-12",
+   "flyer": "ev/web_ce4add380d.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=passeios-de-dezembro-da-amazonia-aventura-51",
    "fonteNome": "Busca Belém",
    "g": "Aventura",
@@ -2542,7 +2540,6 @@
    "sit": "p",
    "t": "Amazônia Aventura: Trilha Breu Branco e Combo Maguari",
    "vibe": "b",
-   "flyer": "ev/web_ce4add380d.jpg",
    "img": "ev/web_ce4add380d.jpg"
   },
   {
@@ -2551,6 +2548,7 @@
    "cat": "musica",
    "d": "Pagode ao ar livre na beira da baía, com o Nosso Tom comemorando 26 anos.",
    "data": "2026-12-12",
+   "flyer": "ev/web_6bf63a8298.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=nosso-tom-pelas-ruas-de-belem-no-portal-da-amazonia-29",
    "fonteNome": "Busca Belém",
    "g": "Pagode",
@@ -2560,7 +2558,6 @@
    "sit": "p",
    "t": "Nosso Tom pelas Ruas de Belém",
    "vibe": "b",
-   "flyer": "ev/web_6bf63a8298.jpg",
    "img": "ev/web_6bf63a8298.jpg"
   },
   {
@@ -2569,6 +2566,7 @@
    "cat": "cultura",
    "d": "Espetáculo de Alice Ripoll que mistura passinho, brega funk e afro-house com teatro e canto. Cinco sessões, de quarta a domingo.",
    "data": "2026-12-12",
+   "flyer": "ev/web_35fc37e168.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=zona-franca-da-cia-suave-na-caixa-cultural-4",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2578,7 +2576,6 @@
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
    "vibe": "c",
-   "flyer": "ev/web_35fc37e168.jpg",
    "img": "ev/web_35fc37e168.jpg"
   },
   {
@@ -2588,6 +2585,7 @@
    "d": "Toninho Geraes em Belém, com Pagode do Bilão, Rafaela Travassos, Marquinho C9 e Darley Darlen. Ingressos pelo (91) 98865-4584.",
    "data": "2026-12-12",
    "fechado": true,
+   "flyer": "ev/print_bilao_prereveillon.png",
    "fonte": "https://www.instagram.com/p/DgbDdv2BOsd/",
    "fonteNome": "@botecodobilao",
    "g": "Samba e pagode",
@@ -2597,7 +2595,6 @@
    "sit": "a",
    "t": "Pré-Réveillon do Boteco do Bilão com Toninho Geraes",
    "vibe": "b",
-   "flyer": "ev/print_bilao_prereveillon.png",
    "img": "ev/print_bilao_prereveillon.png"
   },
   {
@@ -2679,6 +2676,7 @@
    "cat": "musica",
    "d": "Samba aos domingos no Beco do Carmo, com Vitrola Batuqueira e a roda Fé no Batuque.",
    "data": "2026-12-13",
+   "flyer": "ev/web_1a1c6702ba.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=batucada-beco-do-carmo-22",
    "fonteNome": "Busca Belém",
    "g": "Samba",
@@ -2688,7 +2686,6 @@
    "sit": "p",
    "t": "Batucada Beco do Carmo",
    "vibe": "b",
-   "flyer": "ev/web_1a1c6702ba.jpg",
    "img": "ev/web_1a1c6702ba.jpg"
   },
   {
@@ -2697,6 +2694,7 @@
    "cat": "cultura",
    "d": "Peça inédita de Tiago de Pinho sobre um amor que atravessa várias vidas. Av. Gentil Bittencourt, 650.",
    "data": "2026-12-13",
+   "flyer": "ev/web_1a0acabc9b.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=as-vidas-de-hilda-furacao-30",
    "fonteNome": "Busca Belém",
    "g": "Teatro",
@@ -2706,7 +2704,6 @@
    "sit": "s",
    "t": "As Vidas de Hilda Furacão",
    "vibe": "c",
-   "flyer": "ev/web_1a0acabc9b.jpg",
    "img": "ev/web_1a0acabc9b.jpg"
   },
   {
@@ -2715,6 +2712,7 @@
    "cat": "cultura",
    "d": "Espetáculo de Alice Ripoll que mistura passinho, brega funk e afro-house com teatro e canto. Cinco sessões, de quarta a domingo.",
    "data": "2026-12-13",
+   "flyer": "ev/web_35fc37e168.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=zona-franca-da-cia-suave-na-caixa-cultural-4",
    "fonteNome": "Busca Belém",
    "g": "Dança",
@@ -2724,7 +2722,6 @@
    "sit": "s",
    "t": "Zona Franca, da Cia. Suave",
    "vibe": "c",
-   "flyer": "ev/web_35fc37e168.jpg",
    "img": "ev/web_35fc37e168.jpg"
   },
   {
@@ -2791,6 +2788,7 @@
    "cat": "musica",
    "d": "Lola, Cleyci Zurc e Fran cantam disco, pop e rock de três décadas, com a banda Los Minos.",
    "data": "2026-12-17",
+   "flyer": "ev/web_50b808fbc5.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=elas-cantam-elas-anos-70-80-e-90-no-studio-pub-31",
    "fonteNome": "Busca Belém",
    "g": "Pop rock",
@@ -2800,7 +2798,6 @@
    "sit": "s",
    "t": "Elas Cantam Elas: anos 70, 80 e 90",
    "vibe": "b",
-   "flyer": "ev/web_50b808fbc5.jpg",
    "img": "ev/web_50b808fbc5.jpg"
   },
   {
@@ -2809,6 +2806,7 @@
    "cat": "musica",
    "d": "Quintas de dezembro com DJ na calçada do Marcelino Café (Av. Braz de Aguiar, 653).",
    "data": "2026-12-17",
+   "flyer": "ev/web_d28bcfb84b.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=marcelino-a-noite-com-nat-esquema-50",
    "fonteNome": "Busca Belém",
    "g": "DJ",
@@ -2818,7 +2816,6 @@
    "sit": "a",
    "t": "Marcelino à Noite com Nat Esquema",
    "vibe": "b",
-   "flyer": "ev/web_d28bcfb84b.jpg",
    "img": "ev/web_d28bcfb84b.jpg"
   },
   {
@@ -2838,6 +2835,7 @@
    "vibe": "b"
   },
   {
+   "id": "studiopub-rockfest-20261218",
    "bairro": "Batista Campos",
    "cat": "musica",
    "d": "DJ Júnior Soares 19h, Rasec 21h, tributo Nirvana & Pearl Jam 22h, Linkin Park Cover 0h e Deftones Cover 2h. Feira gastronômica, feira cervejeira, flash tattoo e rock street. 18+ com documento.",
@@ -2848,7 +2846,6 @@
    "fonteNome": "@studiopubbelem",
    "g": "Rock",
    "hora": "19h",
-   "id": "studiopub-rockfest-20261218",
    "lugar": "Studio Pub",
    "mus": "rock",
    "preco": "Ingressos no Sympla",
@@ -2866,13 +2863,13 @@
    "fonte": "https://www.instagram.com/p/DgGnbGyhyf0/",
    "fonteNome": "@balacoolbar",
    "g": "Aniversário do bar",
+   "hora": "22h",
    "img": "ev/bal6.jpg",
    "lugar": "Balacool Bar",
+   "preco": "R$ 80 a R$ 200, conforme setor",
    "sit": "p",
    "t": "Balacool 6 anos",
-   "vibe": "b",
-   "hora": "22h",
-   "preco": "R$ 80 a R$ 200, conforme setor"
+   "vibe": "b"
   },
   {
    "id": "bb-surfclub-20261219",
@@ -2880,6 +2877,7 @@
    "cat": "musica",
    "d": "Duas pistas no Café com Arte, com Adreas e Amanty, de Curitiba, como atrações principais.",
    "data": "2026-12-19",
+   "flyer": "ev/web_5a272579e9.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=surf-club-008-rush-no-cafe-com-arte-32",
    "fonteNome": "Busca Belém",
    "g": "Eletrônica",
@@ -2889,7 +2887,6 @@
    "sit": "p",
    "t": "Surf Club 008: Rush",
    "vibe": "b",
-   "flyer": "ev/web_5a272579e9.jpg",
    "img": "ev/web_5a272579e9.jpg"
   },
   {
@@ -2962,6 +2959,7 @@
    "img": "ev/ig_DggQez9DRTW.jpg"
   },
   {
+   "id": "studiopub-rockfest-20261219",
    "bairro": "Batista Campos",
    "cat": "musica",
    "d": "DJ Júnior Soares 19h, Ultranova 21h, tributo Guns n' Roses 22h, Queen & A-HA 0h e Pink Floyd Project 2h. Feira gastronômica e cervejeira. 18+ com documento.",
@@ -2972,7 +2970,6 @@
    "fonteNome": "@studiopubbelem",
    "g": "Rock",
    "hora": "19h",
-   "id": "studiopub-rockfest-20261219",
    "lugar": "Studio Pub",
    "mus": "rock",
    "preco": "Ingressos no Sympla",
@@ -2987,6 +2984,7 @@
    "cat": "manha",
    "d": "Prova de 5 km com clima de Natal, largada às 8h na Praça da República, em frente ao Bar do Parque.",
    "data": "2026-12-20",
+   "flyer": "ev/web_2f3e6c1c62.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=31a-corrida-do-papai-noel-33",
    "fonteNome": "Busca Belém",
    "g": "Corrida",
@@ -2996,10 +2994,10 @@
    "sit": "p",
    "t": "31ª Corrida do Papai Noel",
    "vibe": "b",
-   "flyer": "ev/web_2f3e6c1c62.jpg",
    "img": "ev/web_2f3e6c1c62.jpg"
   },
   {
+   "id": "studiopub-rockfest-20261220",
    "bairro": "Batista Campos",
    "cat": "musica",
    "d": "DJ Júnior Soares 17h, Engenheiros do Hawaii & Legião Urbana 18h, Los Hermanos 20h e Charlie Brown Jr 22h. Feira gastronômica e cervejeira. 18+ com documento.",
@@ -3010,7 +3008,6 @@
    "fonteNome": "@studiopubbelem",
    "g": "Rock",
    "hora": "17h",
-   "id": "studiopub-rockfest-20261220",
    "lugar": "Studio Pub",
    "mus": "rock",
    "preco": "Ingressos no Sympla",
@@ -3043,6 +3040,7 @@
    "cat": "cultura",
    "d": "A Escola de Dança Lumiar leva Romeu e Julieta para a rivalidade do Re-Pa, em dança e teatro.",
    "data": "2026-12-22",
+   "flyer": "ev/web_e23186f2ef.jpg",
    "fonte": "https://buscabelem.com.br/evento.php?e=sao-amores-romeu-e-julieta-entre-remo-e-paysandu-34",
    "fonteNome": "Busca Belém",
    "g": "Dança e teatro",
@@ -3052,7 +3050,6 @@
    "sit": "s",
    "t": "São Amores: Romeu e Julieta entre Remo e Paysandu",
    "vibe": "c",
-   "flyer": "ev/web_e23186f2ef.jpg",
    "img": "ev/web_e23186f2ef.jpg"
   },
   {
@@ -3062,6 +3059,7 @@
    "cidade": "Castanhal",
    "d": "Natalzão dos Malokas, festa de Natal. Local ainda a definir pela organização. Ingressos no Bilheteria Digital.",
    "data": "2026-12-24",
+   "flyer": "ev/web_32c1731423.jpg",
    "fonte": "https://www.bilheteriadigital.com/natalzao-dos-malokas-24-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Festa",
@@ -3071,27 +3069,26 @@
    "sit": "p",
    "t": "Natalzão dos Malokas",
    "vibe": "b",
-   "flyer": "ev/web_32c1731423.jpg",
    "img": "ev/web_32c1731423.jpg"
   },
   {
    "id": "cabanus-aftermatal-20261225",
    "bairro": "Guanabara",
    "cat": "musica",
+   "cidade": "Ananindeua",
    "d": "A última Cabanus do ano, na virada de 24 para 25/12, das 0h às 6h, no BoxClub (Passagem Olinto Meira, 55B, Guanabara, Ananindeua). Abertura dos portões às 0h. Ingressos no Meaple. Produção: Cabanus.",
    "data": "2026-12-25",
+   "flyer": "ev/cabanus_vanguarda.jpg",
    "fonte": "https://meaple.com.br/cabanus/cabanus-vanguarda",
    "fonteNome": "Meaple",
    "g": "Eletrônica",
    "hora": "00h",
    "lugar": "BoxClub",
    "preco": "R$ 20 (lote solidário, com 1 kg de alimento não perecível) ou R$ 25 (1º lote)",
+   "produtora": "Cabanus",
    "sit": "p",
    "t": "Cabanus Vanguarda: a última do ano",
    "vibe": "b",
-   "produtora": "Cabanus",
-   "cidade": "Ananindeua",
-   "flyer": "ev/cabanus_vanguarda.jpg",
    "img": "ev/cabanus_vanguarda.jpg"
   },
   {
@@ -3117,17 +3114,17 @@
    "cat": "musica",
    "d": "Festival de música eletrônica que virou tradição de fim de ano no Estádio Olímpico do Pará. 7ª edição, com Vintage Culture e outros. Produção: Roma Eventos. Ingressos na Ingresse. Estádio Olímpico do Mangueirão, Av. Augusto Montenegro, km 3. Valores no Romaticket.com.",
    "data": "2026-12-26",
+   "flyer": "ev/roma_noel.jpg",
    "fonte": "https://romaeventos.com.br/evento/noel-festival-2026/",
    "fonteNome": "Roma Eventos",
    "g": "Eletrônica",
    "hora": "22h",
    "lugar": "Estádio Mangueirão",
    "preco": "Confira em romaticket.com",
+   "produtora": "Roma Eventos",
    "sit": "p",
    "t": "Noel Festival 2026",
    "vibe": "b",
-   "flyer": "ev/roma_noel.jpg",
-   "produtora": "Roma Eventos",
    "img": "ev/roma_noel.jpg"
   },
   {
@@ -3136,17 +3133,17 @@
    "cat": "musica",
    "d": "Último show de 2026 da temporada \"Zoog Sounds Apresenta\", no Studio Pub (Rua Presidente Pernambuco, 277). Produção: ROLÊ Entretenimento.",
    "data": "2026-12-27",
+   "flyer": "ev/web_bd08248f69.webp",
    "fonte": "https://roleentretenimento.com/agenda/show-lento-distante-jobsorato",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Shoegaze e rock alternativo",
    "hora": "20h",
    "lugar": "Studio Pub",
    "preco": "R$ 18 a R$ 28,13",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Show: Lento, Distante + Jobsorato",
    "vibe": "b",
-   "flyer": "ev/web_bd08248f69.webp",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_bd08248f69.webp"
   },
   {
@@ -3156,6 +3153,7 @@
    "cidade": "Salinópolis",
    "d": "Réveillon Balacool Beach, em Salinópolis. Ingressos no Bilheteria Digital.",
    "data": "2026-12-29",
+   "flyer": "ev/web_38b0a75c88.jpg",
    "fonte": "https://www.bilheteriadigital.com/reveillon-balacool-beach-29-de-dezembro",
    "fonteNome": "Bilheteria Digital",
    "g": "Réveillon",
@@ -3165,13 +3163,13 @@
    "sit": "p",
    "t": "Réveillon Balacool Beach",
    "vibe": "b",
-   "flyer": "ev/web_38b0a75c88.jpg",
    "img": "ev/web_38b0a75c88.jpg"
   },
   {
    "id": "artefazenda-reveillon-20261231",
    "bairro": "Apeú",
    "cat": "festival",
+   "cidade": "Castanhal",
    "d": "Réveillon intimista de 31 de dezembro a 2 de janeiro, com hospedagem, ceia especial e café da manhã. Reservas pelo direct do Instagram. Estrada do Pacuquara, km 1, Apeú, Castanhal (CEP 68740-970).",
    "data": "2026-12-31",
    "fechado": true,
@@ -3184,7 +3182,6 @@
    "sit": "s",
    "t": "Virada na Arte Fazenda Renascer",
    "vibe": "c",
-   "cidade": "Castanhal",
    "img": "ev/ig_DgNXswaRjBq.jpg"
   },
   {
@@ -3211,17 +3208,17 @@
    "cat": "musica",
    "d": "Sexta edição do Carnalate, às 14h, com chuva ou sem chuva. Travessa Três de Maio, 1525. Produção: ROLÊ Entretenimento.",
    "data": "2027-01-16",
+   "flyer": "ev/web_ea3fe54397.webp",
    "fonte": "https://roleentretenimento.com/agenda/carnalate-2027",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Axé e funk",
    "hora": "14h",
    "lugar": "Bar da Residência (BDR)",
    "preco": "R$ 45 a R$ 135",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Carnalate! 2027",
    "vibe": "b",
-   "flyer": "ev/web_ea3fe54397.webp",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_ea3fe54397.webp"
   },
   {
@@ -3230,17 +3227,17 @@
    "cat": "musica",
    "d": "Reggaeton, funk, latin pop e hits de carnaval. Rua Siqueira Mendes, 130. Produção: ROLÊ Entretenimento.",
    "data": "2027-01-16",
+   "flyer": "ev/web_90f40f75bc.webp",
    "fonte": "https://roleentretenimento.com/agenda/latinetudes-carnaval-reggaetonfunklatin-pophits-carnaval",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Reggaeton e funk",
    "hora": "22h",
    "lugar": "Casa de Shows Biruta",
    "preco": "A partir de R$ 33,75",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Latinetudes: edição Carnaval",
    "vibe": "b",
-   "flyer": "ev/web_90f40f75bc.webp",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_90f40f75bc.webp"
   },
   {
@@ -3249,6 +3246,7 @@
    "cat": "festival",
    "d": "7ª edição do Bloco Vai Safadão no Circuito Mangueirão, a partir das 15h, com Wesley Safadão, Joelma, Nattanzinho Lima e Xanddy Harmonia. Evento com abadá. Venda online no Virtual Ticket e física na PhoneBEL (Tv. Dr. Moraes, 245). Produção: Roma Eventos.",
    "data": "2027-01-17",
+   "flyer": "ev/roma_safadao.jpg",
    "fonte": "https://romaeventos.com.br/evento/bloco-vai-safadao-2027/",
    "fonteNome": "Roma Eventos",
    "g": "Bloco",
@@ -3259,7 +3257,6 @@
    "sit": "p",
    "t": "Bloco Vai Safadão 2027",
    "vibe": "b",
-   "flyer": "ev/roma_safadao.jpg",
    "img": "ev/roma_safadao.jpg"
   },
   {
@@ -3268,6 +3265,7 @@
    "cat": "festival",
    "d": "Vumbora Belém 2027, edição do bloco no Circuito Mangueirão, a partir das 17h, com Bell Marques e Tonny Salles. Lote promocional limitado. Venda online no Roma Ticket e física na PhoneBEL (Tv. Dr. Moraes, 245). Produção: Roma Eventos.",
    "data": "2027-01-23",
+   "flyer": "ev/roma_vumbora.jpg",
    "fonte": "https://romaeventos.com.br/evento/vumbora-belem-2027/",
    "fonteNome": "Roma Eventos",
    "g": "Bloco",
@@ -3278,7 +3276,6 @@
    "sit": "p",
    "t": "Vumbora Belém 2027: Bell Marques e Tonny Salles",
    "vibe": "b",
-   "flyer": "ev/roma_vumbora.jpg",
    "img": "ev/roma_vumbora.jpg"
   },
   {
@@ -3287,6 +3284,7 @@
    "cat": "oficina",
    "d": "Curso presencial de networking e marketing pessoal, das 10h às 18h30 (8h30), organizado pela Miyashita Consulting. Inscrição pelo Eventbrite.",
    "data": "2027-03-06",
+   "flyer": "ev/web_a101589d2b.jpg",
    "fonte": "https://www.eventbrite.com.br/e/belem-curso-de-networking-e-marketing-pessoal-tickets-2004506155872",
    "fonteNome": "Eventbrite",
    "g": "Curso",
@@ -3296,7 +3294,6 @@
    "sit": "a",
    "t": "Curso de Networking e Marketing Pessoal",
    "vibe": "c",
-   "flyer": "ev/web_a101589d2b.jpg",
    "img": "ev/web_a101589d2b.jpg"
   },
   {
@@ -3305,6 +3302,7 @@
    "cat": "musica",
    "d": "Ney Matogrosso no Hangar Centro de Convenções. Ingressos no Bilheteria Digital.",
    "data": "2027-03-06",
+   "flyer": "ev/web_56322be9ec.jpg",
    "fonte": "https://www.bilheteriadigital.com/ney-matogrosso-hangar-06-de-marco",
    "fonteNome": "Bilheteria Digital",
    "g": "MPB",
@@ -3314,7 +3312,6 @@
    "sit": "s",
    "t": "Ney Matogrosso",
    "vibe": "b",
-   "flyer": "ev/web_56322be9ec.jpg",
    "img": "ev/web_56322be9ec.jpg"
   },
   {
@@ -3323,17 +3320,17 @@
    "cat": "musica",
    "d": "Show da turnê 25 Anas em Belém. Produção: ROLÊ Entretenimento.",
    "data": "2027-03-19",
+   "flyer": "ev/web_e214d6d1a2.jpg",
    "fonte": "https://roleentretenimento.com/agenda/ana-carolina-turne-25-anas",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "MPB",
    "hora": "23h",
    "lugar": "Grêmio Literário Português",
    "preco": "R$ 120 a R$ 900, conforme setor",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Ana Carolina: Turnê 25 Anas",
    "vibe": "b",
-   "flyer": "ev/web_e214d6d1a2.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_e214d6d1a2.jpg"
   },
   {
@@ -3342,17 +3339,17 @@
    "cat": "geek",
    "d": "Evento geek em tributo a Akira Toriyama, às 10h, no Hangar. Produção: ROLÊ Entretenimento.",
    "data": "2027-03-27",
+   "flyer": "ev/web_d3c2678275.jpg",
    "fonte": "https://roleentretenimento.com/agenda/multiverso-geek-tributo-a-akira-toriyama",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Anime",
    "hora": "10h",
    "lugar": "Hangar Centro de Convenções",
    "preco": "Confira",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "a",
    "t": "Multiverso Geek: tributo a Akira Toriyama",
    "vibe": "b",
-   "flyer": "ev/web_d3c2678275.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_d3c2678275.jpg"
   },
   {
@@ -3361,17 +3358,17 @@
    "cat": "musica",
    "d": "Festa de lambada na Assembleia Paraense. Produção: ROLÊ Entretenimento.",
    "data": "2027-04-02",
+   "flyer": "ev/web_e8968946e1.jpg",
    "fonte": "https://roleentretenimento.com/agenda/lambada-fest",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Lambada",
    "hora": "21h",
    "lugar": "Assembleia Paraense",
    "preco": "R$ 80 a R$ 2.800, conforme setor",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Lambada Fest",
    "vibe": "b",
-   "flyer": "ev/web_e8968946e1.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_e8968946e1.jpg"
   },
   {
@@ -3386,10 +3383,10 @@
    "hora": "Confira",
    "lugar": "Local a confirmar",
    "preco": "Confira",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Festa do Michael Vol. 2",
-   "vibe": "b",
-   "produtora": "ROLÊ Entretenimento"
+   "vibe": "b"
   },
   {
    "id": "joseaugusto-assembleia-20270501",
@@ -3397,6 +3394,7 @@
    "cat": "musica",
    "d": "José Augusto na Assembleia Paraense. Ingressos no Bilheteria Digital.",
    "data": "2027-05-01",
+   "flyer": "ev/web_31419c4678.jpg",
    "fonte": "https://www.bilheteriadigital.com/jose-augusto-01-de-maio",
    "fonteNome": "Bilheteria Digital",
    "g": "Romântica",
@@ -3406,7 +3404,6 @@
    "sit": "p",
    "t": "José Augusto",
    "vibe": "b",
-   "flyer": "ev/web_31419c4678.jpg",
    "img": "ev/web_31419c4678.jpg"
   },
   {
@@ -3415,17 +3412,17 @@
    "cat": "musica",
    "d": "Show de Geraldo Azevedo em Belém. Produção: ROLÊ Entretenimento.",
    "data": "2027-05-08",
+   "flyer": "ev/web_7f939af008.jpg",
    "fonte": "https://roleentretenimento.com/agenda/geraldo-azevedo-1cig",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "MPB",
    "hora": "23h",
    "lugar": "Grêmio Literário Português",
    "preco": "R$ 35 a R$ 1.500, conforme setor",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "s",
    "t": "Geraldo Azevedo",
    "vibe": "b",
-   "flyer": "ev/web_7f939af008.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_7f939af008.jpg"
   },
   {
@@ -3434,17 +3431,17 @@
    "cat": "musica",
    "d": "Show de Tarja Turunen em Belém. Produção: ROLÊ Entretenimento.",
    "data": "2027-05-30",
+   "flyer": "ev/web_9ac3924f90.jpg",
    "fonte": "https://roleentretenimento.com/agenda/tarja-turunen-frisson-live-2027-belem",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Rock e metal",
    "hora": "18h",
    "lugar": "Ginásio Altino Pimenta",
    "preco": "R$ 112,50 a R$ 549, conforme setor",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "p",
    "t": "Tarja Turunen: Frisson Live 2027",
    "vibe": "b",
-   "flyer": "ev/web_9ac3924f90.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_9ac3924f90.jpg"
   },
   {
@@ -3453,18 +3450,36 @@
    "cat": "musica",
    "d": "Jon Secada no Festival Antagônico, no Hangar. Horário a confirmar. Produção: ROLÊ Entretenimento.",
    "data": "2027-06-17",
+   "flyer": "ev/web_d7fc370bfa.jpg",
    "fonte": "https://roleentretenimento.com/agenda/jon-secada-festival-antagonico-m0c6",
    "fonteNome": "ROLÊ Entretenimento",
    "g": "Pop latino",
    "hora": "23h",
    "lugar": "Hangar Centro de Convenções",
    "preco": "R$ 50 a R$ 1.200, conforme setor",
+   "produtora": "ROLÊ Entretenimento",
    "sit": "s",
    "t": "Jon Secada: Festival Antagônico",
    "vibe": "b",
-   "flyer": "ev/web_d7fc370bfa.jpg",
-   "produtora": "ROLÊ Entretenimento",
    "img": "ev/web_d7fc370bfa.jpg"
+  },
+  {
+   "id": "studiopub-anos80-20261212",
+   "bairro": "Batista Campos",
+   "cat": "musica",
+   "d": "Especial Anos 80 com globo espelhado e clima de discoteca. 20h DJ Junior Soares, 22h30 Hannover, 00h30 Wellen Ávila. 18 anos. Travessa Presidente Pernambuco, 277.",
+   "data": "2026-12-12",
+   "fonte": "https://www.instagram.com/studiopubbelem/p/DgfTYhvqyf4/",
+   "fonteNome": "@studiopubbelem",
+   "g": "Anos 80",
+   "hora": "20h",
+   "lugar": "Studio Pub",
+   "mus": "pop",
+   "preco": "Ingressos no Sympla",
+   "sit": "p",
+   "t": "Anos 80 no Studio Pub",
+   "vibe": "b",
+   "img": "ev/ig_DgfTYhvqyf4.jpg"
   }
  ],
  "meta": {
