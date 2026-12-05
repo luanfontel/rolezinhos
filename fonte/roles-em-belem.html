@@ -891,11 +891,12 @@ const lTest=(l,k)=>k==="aluguel"?l.uso==="aluguel":l.uso!=="aluguel"&&(k==="todo
 const lArt=(l,cls)=>art(l.foto?{id:l.id,cat:LCAT[l.categoria_principal],lugar:l.nome,g:l.categoria_principal}:{id:"nf"+l.id,cat:LCAT[l.categoria_principal],lugar:l.nome,g:l.categoria_principal,noph:1},cls);
 const LST={verified:"",social_pending:"Instagram a confirmar",address_pending:"Endereço a confirmar",operation_pending:"Funcionamento a confirmar",inactive:"Encerrado"};
 const lUso=l=>l.uso==="aluguel"?"Espaço de aluguel":l.possui_programacao_recorrente?"Programação recorrente":l.uso==="eventos"?"Só com evento":"Aberto pra visitar";
-const lBad=l=>[[l.acesso==="publico"?"Público":"Privado"],[lUso(l),l.possui_programacao_recorrente?"m":""],[LST[l.status_de_verificacao]]].filter(b=>b[0]).map(b=>`<span${b[1]?` class="${b[1]}"`:""}>${esc(b[0])}</span>`).join("");
+const DEST_TCG="loc564",lDest=l=>l.id===DEST_TCG,evDest=e=>/pokeroom/.test(nrm((e.t||"")+" "+(e.lugar||"")+" "+(e.fonteNome||"")));
+const lBad=l=>[lDest(l)?["Destaque TCG","m"]:[""],[l.acesso==="publico"?"Público":"Privado"],[lUso(l),l.possui_programacao_recorrente?"m":""],[LST[l.status_de_verificacao]]].filter(b=>b[0]).map(b=>`<span${b[1]?` class="${b[1]}"`:""}>${esc(b[0])}</span>`).join("");
 const lOnde=l=>[l.bairro,l.cidade].filter(Boolean).join(", ");
 const lItem=l=>`<button class="item" data-loc="${esc(l.id)}">${lArt(l,"thumb")}<span class="txt"><strong>${esc(l.nome)}</strong><span class="sub">${esc(lOnde(l))} · ${esc(l.categoria_principal)}</span><span class="badges">${lBad(l)}</span></span></button>`;
 let lfs="todos",lall=false;
-function renderLoc(){const S=LOC.filter(l=>LSHOW(l)&&cityLoc(l)),L=S.filter(l=>lTest(l,lfs)),V=lall?L:L.slice(0,6);
+function renderLoc(){const S=LOC.filter(l=>LSHOW(l)&&cityLoc(l)),L=S.filter(l=>lTest(l,lfs)).sort((a,b)=>lDest(b)-lDest(a)),V=lall?L:L.slice(0,6);
   $("lcount").textContent=S.filter(l=>l.uso!=="aluguel").length+" espaços";
   $("lfil").innerHTML=LF.map(([k,t])=>`<button class="chip${lfs===k?" on":""}" data-lf="${k}" aria-pressed="${lfs===k}">${t}<small style="opacity:.7">${S.filter(l=>lTest(l,k)).length}</small></button>`).join("");
   $("llist").innerHTML=(lfs==="aluguel"?`<p class="note" style="margin:0 0 10px">Espaços alugados para festas e eventos privados. Só viram rolê quando tem evento aberto ao público.</p>`:"")+V.map(lItem).join("")+(L.length>6?`<button class="btn" data-lall style="width:100%">${lall?"Mostrar menos":"Ver todos os "+L.length+" espaços"}</button>`:"")}
@@ -943,20 +944,20 @@ function renderSearch(){
   }
   const I=ans.int,cv=e=>custo(e.preco);
   const run=POOL=>{const r=POOL.filter(e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat)).map(e=>({e,v:cv(e)}));
-    let R=r.filter(x=>budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c)),near="";
+    let R=r.filter(x=>budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||(evDest(c.e)-evDest(a.e))||freeFirst(a,c)),near="";
     if(!R.length){const base=e=>[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat),steps=[["sit",e=>(!I||INTE[I](e))&&turOk(e)&&base(e),1],["tur",e=>(!I||INTE[I](e))&&base(e),1],["gasto",e=>(!I||INTE[I](e))&&base(e),0],["int",e=>base(e),0]];
-      for(const [k,f,b] of steps){const c=POOL.filter(f).map(e=>({e,v:cv(e)})).filter(x=>!b||budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c));if(c.length){R=c.slice(0,12);near={sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",gasto:"Dentro desse valor não tem. Os mais próximos:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
+      for(const [k,f,b] of steps){const c=POOL.filter(f).map(e=>({e,v:cv(e)})).filter(x=>!b||budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||(evDest(c.e)-evDest(a.e))||freeFirst(a,c));if(c.length){R=c.slice(0,12);near={sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",gasto:"Dentro desse valor não tem. Os mais próximos:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
     return{r,R,near}};
   let {r,R,near}=run(EV);
   // Sem rolê na cidade escolhida: entrega os mais próximos das cidades vizinhas, dentro do mesmo filtro
   if(!R.length&&ST.cidade){const o=run(nearOther());if(o.R.length){r=o.r;R=o.R;near=`Não tem rolê em ${esc(ST.cidade)} com esse filtro. Eventos próximos, das cidades vizinhas:`}}
-  const U=ans.gasto&&ans.gasto!=="Tanto faz"?r.filter(x=>x.v==null):[];
+  const U=ans.gasto&&ans.gasto!=="Tanto faz"?r.filter(x=>x.v==null).sort((a,c)=>evDest(c.e)-evDest(a.e)):[];
   const night=ans.tur==="Noite",okQ=pr=>!qf.has("gratis")||entrada(pr)===0;
   const P=cat?[]:[...PL.filter(p=>cidadeOK("Belém")&&(!I||PINT[I](p))&&(!night||p.tags.includes("noite")||p.fim)&&okQ(p.preco)).map(p=>({p,v:custo(p.preco)})),
     ...LOC.filter(l=>LSHOW(l)&&cityLoc(l)&&l.uso==="visita"&&(!I||l.tipos_de_role.some(t=>LINT[I].includes(t)))&&(!night||l.tipos_de_role.some(t=>["Música ao vivo","Gastronomia"].includes(t)))&&(!qf.has("gratis")||l.entrada_gratuita===true)).map(l=>({l,v:l.entrada_gratuita===true?CONSUMO:null}))]
-    .filter(x=>budOk(x.v)||(x.v==null&&(!ans.gasto||ans.gasto==="Tanto faz"))).sort(freeFirst);
+    .filter(x=>budOk(x.v)||(x.v==null&&(!ans.gasto||ans.gasto==="Tanto faz"))).sort((a,b)=>(I==="Jogar"?(!!b.l&&lDest(b.l))-(!!a.l&&lDest(a.l)):0)||freeFirst(a,b));
   const cost=v=>`<span class="${v===CONSUMO?"m":""}">${v==null?"Valor a confirmar":v===CONSUMO?"Entrada franca":"~"+brl(v)+" com consumo"}</span>`;
-  const evI=({e,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)||(e.km!=null?" · "+String(e.km).replace(".",",")+" km":"")}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${cost(v)}${v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}${e.acess?"<span>Acessível</span>":""}${e.fechado?"<span>Fechado</span>":""}</span></span>${heart(e)}</button>`;
+  const evI=({e,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)||(e.km!=null?" · "+String(e.km).replace(".",",")+" km":"")}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${evDest(e)?`<span class="m">Destaque TCG</span>`:""}${cost(v)}${v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}${e.acess?"<span>Acessível</span>":""}${e.fechado?"<span>Fechado</span>":""}</span></span>${heart(e)}</button>`;
   const plI=x=>x.p?`<button class="item tour" data-pl="${x.p.id}">${plArt(x.p,"thumb")}<span class="txt"><strong>${esc(x.p.n)}</strong><span class="sub">${esc(x.p.b)} · ${esc(TIPO[x.p.tipo])}</span><span class="when">${esc(x.p.h)}</span><span class="badges">${cost(x.v)}${x.v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}</span></span></button>`:lItem(x.l);
   const got=QS.map(q=>ans[q.k]).filter(Boolean);
   b.innerHTML=`<h2>Rolês pra você</h2><div class="ans">${got.length?got.map(a=>`<span>${esc(a)}</span>`).join(""):"<span>Sem preferências</span>"}</div><button class="redo" data-redo>Refazer perguntas</button>
@@ -1296,7 +1297,7 @@ function lugares(ints,n){const used=new Set(),B=ints.filter(k=>PMt[k]).map(k=>PL
 const TIERS=[[30,"$","t1","Até R$ 30"],[60,"$$","t2","Até R$ 60"],[120,"$$$","t3","Até R$ 120"],[250,"$$$$","t4","Até R$ 250"],[1/0,"💎 Exclusivo","t5","Acima de R$ 250"]];
 const tierOf=v=>v==null?null:TIERS.find(t=>v<=t[0]);
 const tierB=v=>{const t=tierOf(v);return t?`<span class="tier ${t[2]}" title="${t[3]}">${t[1]}</span>`:`<span>Valor a confirmar</span>`};
-const recItemP=({e,k,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${tierB(v)}${v===0?"<span>Entrada franca</span>":v!=null?`<span>${brl(v)} de entrada</span>`:""}</span></span>${heart(e)}</button>`;
+const recItemP=({e,k,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${evDest(e)?`<span class="m">Destaque TCG</span>`:""}${tierB(v)}${v===0?"<span>Entrada franca</span>":v!=null?`<span>${brl(v)} de entrada</span>`:""}</span></span>${heart(e)}</button>`;
 const recItem=({e,k,why})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)} · ${esc(e.preco)}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)}</span><span class="why">${why||(INTm[k]?"Porque você curte "+INTm[k][1]+" "+INTm[k][2].toLowerCase():"")}</span></span>${heart(e)}</button>`;
 const plItem=({p,k})=>`<button class="item tour" data-pl="${p.id}">${plArt(p,"thumb")}<span class="txt"><strong>${esc(p.n)}</strong><span class="sub">${esc(p.b)} · ${esc(p.preco)}</span><span class="why">${INTm[k][1]} ${esc(INTm[k][2])}</span></span></button>`;
 /* pessoas de exemplo com gostos (o app ainda não tem outros usuários) */
@@ -1357,7 +1358,7 @@ function renderHoje(){
   if(H.quer==="via")R=R.filter(x=>/\bilha|barco|travessia|cotijuba|combu|mosqueiro|outeiro|on[çc]as|soure/i.test(tx(x.e)));
   if(H.quando==="Agora!")R=R.filter(x=>{const h=parseInt(x.e.hora);return isNaN(h)||h>=now-2});
   R=R.map(x=>({...x,v:entrada(x.e.preco)}));
-  const IN=R.filter(x=>x.v!=null&&(max==null||x.v<=max)).sort((a,c)=>a.v-c.v||offOf(a.e)-offOf(c.e)),UP=max==null?[]:R.filter(x=>x.v!=null&&x.v>max).sort((a,c)=>a.v-c.v),NV=R.filter(x=>x.v==null);
+  const IN=R.filter(x=>x.v!=null&&(max==null||x.v<=max)).sort((a,c)=>(evDest(c.e)-evDest(a.e))||a.v-c.v||offOf(a.e)-offOf(c.e)),UP=max==null?[]:R.filter(x=>x.v!=null&&x.v>max).sort((a,c)=>(evDest(c.e)-evDest(a.e))||a.v-c.v),NV=R.filter(x=>x.v==null).sort((a,c)=>evDest(c.e)-evDest(a.e));
   const P=H.quer==="via"?PL.filter(p=>p.tipo==="ilha").map(p=>({p,k:"via"})):(H.quando==="Agora!"||H.quando==="Hoje"||!H.quando)?lugares(ints,2):[];
   const lim=max==null?"":max===0?"de graça":"até "+brl(max);
   const leg=`<div class="tierleg">${TIERS.map(t=>`<span class="tier ${t[2]}">${t[1]} <small style="font-weight:600;opacity:.85">${t[3].replace("Até ","até ").replace("Acima de ","+")}</small></span>`).join("")}</div>`;
