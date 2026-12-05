@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-04",
-  "total": 562,
+  "atualizadoEm": "2026-12-05",
+  "total": 563,
   "locais": [
     {
       "id": "loc01",
@@ -25791,6 +25791,53 @@
       "entrada_gratuita": null,
       "observacoes": "Produtora ou grupo sem endereço fixo. Os eventos levam o nome da produtora.",
       "data_da_ultima_verificacao": "2026-12-04",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [],
+      "foto": null,
+      "pendencias": [
+        "endereço"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc563",
+      "nome": "Feira Viva Belém",
+      "descricao": "Feira criativa de Belém com empreendedorismo, cultura e encontros: marcas, sabores e experiências. Já fez a edição de Natal dentro do Circular (Vila Prana, Reduto).",
+      "cidade": "Belém",
+      "bairro": null,
+      "endereco": null,
+      "latitude": null,
+      "longitude": null,
+      "categoria_principal": "Produtora de eventos",
+      "categorias_secundarias": [],
+      "tipos_de_role": [
+        "Feira",
+        "Gastronomia",
+        "Artesanato"
+      ],
+      "instagram_url": "https://www.instagram.com/feiravivabelem/",
+      "site_url": null,
+      "google_maps_url": null,
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url",
+          "origem": "Perfil enviado pelo dono do app em 05/12/2026 (lido em fonte pública, perfil aberto como visitante: 'Feira Viva Belém | Feira Criativa', ~2,4 mil seguidores)"
+        },
+        {
+          "campo": "descricao",
+          "origem": "Bio do perfil ('Empreendedorismo, cultura e encontros; marcas, sabores & experiências; Belém/PA, em breve') e agenda do app (Feira Viva no Circular, 06/12/2026, Vila Prana)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": null,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Feira sem endereço fixo: a bio diz 'em breve'. Os eventos levam o nome da feira e o local de cada edição.",
+      "data_da_ultima_verificacao": "2026-12-05",
       "acesso": "privado",
       "uso": "visita",
       "pl_id": null,
