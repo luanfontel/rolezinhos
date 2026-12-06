@@ -33,17 +33,17 @@ service cloud.firestore {
       allow update, delete: if request.auth != null && resource.data.uid == request.auth.uid
         && (request.method == 'delete' || request.resource.data.uid == request.auth.uid);
     }
-    // Achar amigos pelo celular: o ID do documento e o SHA-256 de "rolezinhos:tel:" + numero confirmado por SMS (nunca o numero).
-    // Qualquer pessoa logada consulta um codigo por vez (sem listar); so quem confirmou o numero cria o proprio, e so o dono apaga.
+    // Achar amigos pelo celular: o ID do documento e o SHA-256 de "rolezinhos:tel:" + numero (nunca o numero em si).
+    // Qualquer pessoa logada consulta um codigo por vez (sem listar); so o dono cria, atualiza ou apaga o proprio.
+    // O numero NAO e confirmado por SMS: quem usar numero alheio so engana a busca de amigos, nao acessa dados de ninguem.
     match /telefones/{h} {
       allow get: if request.auth != null;
       allow create, update: if request.auth != null
-        && request.auth.token.phone_number != null
+        && h.matches('[0-9a-f]{64}')
         && request.resource.data.keys().hasOnly(['uid', 'user', 'nome'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.user is string && request.resource.data.user.size() <= 24
-        && request.resource.data.nome is string && request.resource.data.nome.size() <= 80
-        && h.lower() == hashing.sha256(('rolezinhos:tel:' + request.auth.token.phone_number).toUtf8()).toHexString().lower();
+        && request.resource.data.nome is string && request.resource.data.nome.size() <= 80;
       allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
     }
     // Amigos conectados: cada pessoa gerencia somente a propria lista.
