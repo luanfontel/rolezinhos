@@ -456,8 +456,8 @@
       "cidade": "Belém",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.38724,
+      "longitude": -48.43364,
       "categoria_principal": "Centro de convenções",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -481,6 +481,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Centenário Centro de Convenções, Rua 10 de Maio, Aglomerado do Una, Parque Francisquinho, Mangueirão, Entronca"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -730,8 +734,8 @@
       "cidade": "Belém",
       "bairro": "Guamá",
       "endereco": "Av. Bernardo Sayão, 5232",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.47641,
+      "longitude": -48.45999,
       "categoria_principal": "Centro de eventos",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -762,6 +766,10 @@
         {
           "campo": "instagram_url",
           "origem": "Verificação no Instagram em 02/12/2026 (perfil aberto): perfil 'Espaço Náutico Marine Club', ~68 mil seguidores"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Espaço Náutico Marine Club, 5232, Avenida Bernardo Sayão, Guamá, Belém, Pará, Região Norte, 66075-150, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -848,8 +856,8 @@
       "cidade": "Belém",
       "bairro": "Marco",
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.41587,
+      "longitude": -48.45974,
       "categoria_principal": "Parque público",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -884,6 +892,10 @@
         {
           "campo": "instagram_url",
           "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Parque da Cidade de Belém, Souza, Entroncamento, Belém, Pará, Região Norte, 68447-000, Brasil"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -1343,8 +1355,8 @@
       "cidade": "Belém",
       "bairro": "São Brás",
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.4534,
+      "longitude": -48.47321,
       "categoria_principal": "Espaço cultural",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -1364,6 +1376,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Teatro Estação Gasometro, Travessa 14 de Abril, São Brás, Belém, Pará, Região Norte, 66063-005, Brasil"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -1566,8 +1582,8 @@
       "cidade": "Belém",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.44239,
+      "longitude": -48.46912,
       "categoria_principal": "Espaço cultural",
       "categorias_secundarias": [
         "Complexo gastronômico"
@@ -1594,6 +1610,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Lista do usuário (BASE DE DADOS — LOCAIS PARA ROLÊS E EVENTOS, dez/2026) (link de busca, não é página oficial)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Espaço Cultural Apoena, Avenida Duque de Caxias, Marco, Belém, Pará, Região Norte, 66093-801, Brasil"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -2094,8 +2114,8 @@
       "cidade": "Belém",
       "bairro": "Cidade Velha",
       "endereco": "Tv. Breves, 139",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.46285,
+      "longitude": -48.50261,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -2114,6 +2134,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Canto do Zé, Travessa de Breves, Cidade Velha, Belém, Pará, Região Norte, 66025-220, Brasil"
         }
       ],
       "status_de_verificacao": "operation_pending",
@@ -2289,8 +2313,8 @@
       "cidade": "Belém",
       "bairro": "Campina",
       "endereco": "Rua Gaspar Viana, 500",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.44836,
+      "longitude": -48.49755,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -2315,6 +2339,10 @@
         {
           "campo": "instagram_url",
           "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Rua Gaspar Viana, 500 (endereço do cadastro)"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -2386,8 +2414,8 @@
       "cidade": "Belém",
       "bairro": "Cidade Velha",
       "endereco": "Rua São Boaventura, 171",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.46083,
+      "longitude": -48.50529,
       "categoria_principal": "Espaço cultural",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -2411,6 +2439,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Casa Apoena, 171, Rua São Boaventura, Cidade Velha, Belém, Pará, Região Norte, 66020-550, Brasil"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -2849,8 +2881,8 @@
       "cidade": "Belém",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.45314,
+      "longitude": -48.4941,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -2869,6 +2901,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Bar do Parque, Rua da Paz, Campina, Belém, Pará, Região Norte, 66017-060, Brasil"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -3104,8 +3140,8 @@
       "cidade": "Belém",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.45424,
+      "longitude": -48.48709,
       "categoria_principal": "Bar",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -3128,6 +3164,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Café com Arte, Travessa Rui Barbosa, Nazaré, Belém, Pará, Região Norte, 66035-220, Brasil"
         }
       ],
       "status_de_verificacao": "address_pending",
@@ -3859,8 +3899,8 @@
       "cidade": "Ananindeua",
       "bairro": "Coqueiro",
       "endereco": "Tv. We Trinta e Seis, 527-649",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.35973,
+      "longitude": -48.41149,
       "categoria_principal": "Parque público",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -3879,6 +3919,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Museu e Parque Seringal, Travessa WE 34, Cidade Nova VIII, Vila Tóquio, Coqueiro, Ananindeua, Pará, Região Nor"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -3907,8 +3951,8 @@
       "cidade": "Ananindeua",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.436,
+      "longitude": -48.28753,
       "categoria_principal": "Parque público",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -3928,6 +3972,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Refúgio de Vida Silvestre Metrópole da Amazônia, Marituba, Pará, Região Norte, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -3956,8 +4004,8 @@
       "cidade": "Belém",
       "bairro": "Coqueiro",
       "endereco": "Travessa WE 12, nº 1000, Conjunto Satélite",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.33735,
+      "longitude": -48.438,
       "categoria_principal": "Balneário",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -3982,6 +4030,10 @@
         {
           "campo": "instagram_url",
           "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Parque dos Igarapés, 1000, Conjunto Satélite, Coqueiro, Bengui, Belém, Pará, Região Norte, 66670-260, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -4289,8 +4341,8 @@
       "cidade": "Benevides",
       "bairro": null,
       "endereco": "Av. Martinho Monteiro, nº 11",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.27494,
+      "longitude": -48.32244,
       "categoria_principal": "Balneário",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -4315,6 +4367,10 @@
         {
           "campo": "instagram_url",
           "origem": "Resultado público de busca no Google, conferido pelo nome e cidade, em 03/12/2026"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Bar e Balneário do Groselha, Alameda Assução do Amaral, Vila dos Anjos, Maria-Maria, Benfica, Benevides, Pará,"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -4666,8 +4722,8 @@
       "cidade": "Benevides",
       "bairro": "Murinin",
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.28877,
+      "longitude": -48.31995,
       "categoria_principal": "Parque público",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -4686,6 +4742,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Praça Central de Murinin, Patrimônio, Murinin, Benfica, Benevides, Pará, Região Norte, 68795-000, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -5530,8 +5590,8 @@
       "cidade": "Mosqueiro",
       "bairro": "Chapéu Virado",
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.1308,
+      "longitude": -48.45417,
       "categoria_principal": "Praia",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -5551,6 +5611,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Praia do Chapéu Virado, Porto Arthur, Mosqueiro, Belém, Pará, Região Norte, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -5579,8 +5643,8 @@
       "cidade": "Mosqueiro",
       "bairro": "Murubira",
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.1195,
+      "longitude": -48.43913,
       "categoria_principal": "Praia",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -5600,6 +5664,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Praia do Murubira, Porto Arthur, Mosqueiro, Belém, Pará, Região Norte, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -5676,8 +5744,8 @@
       "cidade": "Mosqueiro",
       "bairro": "Paraíso",
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.06571,
+      "longitude": -48.37916,
       "categoria_principal": "Praia",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -5696,6 +5764,10 @@
         {
           "campo": "google_maps_url",
           "origem": "Gerado pelo app: link de busca por nome, não é página oficial"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Praia do Paraíso, Paraíso, Mosqueiro, Belém, Pará, Região Norte, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -20686,8 +20758,8 @@
       "cidade": "Ananindeua",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.37004,
+      "longitude": -48.40934,
       "categoria_principal": "Restaurante",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -20701,6 +20773,10 @@
         {
           "campo": "nome/instagram_url",
           "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (documentação pública, perfil a confirmar)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Famiglia da Pizza, Travessa We 13B, Cidade Nova I, Ananindeua, Pará, Região Norte, 67130-440, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -21909,8 +21985,8 @@
       "cidade": "Castanhal",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.29488,
+      "longitude": -47.98097,
       "categoria_principal": "Restaurante",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -21924,6 +22000,10 @@
         {
           "campo": "nome/instagram_url",
           "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Mangaba, Rua Manoel Pinto da Silva, Betânia, Castanhal, Pará, Região Norte, 68747-000, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -23620,8 +23700,8 @@
       "cidade": "Bragança",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.05657,
+      "longitude": -46.76276,
       "categoria_principal": "Restaurante",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -23635,6 +23715,10 @@
         {
           "campo": "nome/instagram_url",
           "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Benquerença, Rua Igreja São Benedito, Perpétuo Socorro, Bragança, Pará, Região Norte, 68600-000, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -24257,8 +24341,8 @@
       "cidade": "Salinópolis",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -0.61811,
+      "longitude": -47.35187,
       "categoria_principal": "Restaurante",
       "categorias_secundarias": [],
       "tipos_de_role": [
@@ -24272,6 +24356,10 @@
         {
           "campo": "nome/instagram_url",
           "origem": "Lista de perfis enviada pelo dono do app em 03/12/2026 (fontes públicas, perfil a confirmar)"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Restaurante Delícias do Mar, 255, Avenida Doutor Miguel Santa Brígida, Salinópolis, Pará, Região Norte, 68721-"
         }
       ],
       "status_de_verificacao": "social_pending",
@@ -25407,8 +25495,8 @@
       "cidade": "Belém",
       "bairro": null,
       "endereco": null,
-      "latitude": null,
-      "longitude": null,
+      "latitude": -1.46148,
+      "longitude": -48.50537,
       "categoria_principal": "Produtora de eventos",
       "categorias_secundarias": [],
       "tipos_de_role": [],
@@ -25420,6 +25508,10 @@
         {
           "campo": "nome/instagram_url",
           "origem": "Perfil enviado pelo dono do app em 04/12/2026"
+        },
+        {
+          "campo": "latitude/longitude",
+          "origem": "OpenStreetMap (Nominatim), 06/12/2026: Nabêra, Rua São Boaventura, Cidade Velha, Belém, Pará, Região Norte, 66020-550, Brasil"
         }
       ],
       "status_de_verificacao": "social_pending",

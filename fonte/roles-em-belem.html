@@ -484,6 +484,21 @@ h3{font-size:18px;margin-top:30px}
 .chat{left:248px}
 .toast{left:auto;right:32px;bottom:32px;width:min(400px,calc(100% - 64px))}
 }
+#mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+#mapov[hidden]{display:none}
+.mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
+.mp-x{border-radius:12px;padding:9px 14px;background:var(--soft);font-weight:700;font-size:14px}
+.mp-flt{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:0 16px 8px;font-size:12px;color:var(--mute)}
+.mp-flt .chip{padding:7px 11px;font-size:13px}.mp-flt .chip.on{background:var(--hi);color:#fff}
+.mp-msg{margin:0 16px 8px;padding:10px 12px;border-radius:14px;background:var(--soft);font-size:13px;line-height:1.4}
+.mp-body{flex:1;min-height:0;display:flex;flex-direction:column}
+#mapbox{flex:0 0 42%;min-height:220px;background:var(--soft);position:relative;z-index:0}
+.mp-list{flex:1;overflow:auto;padding:10px 16px 20px}.mp-list h3{margin:6px 0 8px;font-size:15px}
+.mpin{width:30px;height:30px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--hi);border:2px solid #fff;box-shadow:0 2px 6px #0006;display:grid;place-items:center}.mpin i{transform:rotate(45deg);font-style:normal;font-size:14px}
+.mme{width:18px;height:18px;border-radius:50%;background:#176ff2;border:3px solid #fff;box-shadow:0 0 0 0 #176ff2aa;animation:mpulse 2s infinite}
+@keyframes mpulse{70%{box-shadow:0 0 0 16px #176ff200}100%{box-shadow:0 0 0 0 #176ff200}}
+.mp-pop{font-family:inherit;font-size:13px;line-height:1.35}.mp-pop b{display:block;font-size:14px;margin-bottom:2px}.mp-pop button{margin-top:6px;border-radius:10px;padding:7px 12px;background:#176ff2;color:#fff;font-weight:700;font-size:13px}
+@media(min-width:900px){.mp-body{flex-direction:row}#mapbox{flex:1 1 60%;min-height:0}.mp-list{flex:0 0 380px}}
 </style>
 
 <div class="stage">
@@ -559,6 +574,7 @@ h3{font-size:18px;margin-top:30px}
     <div class="chat" id="chat" hidden></div>
     <div class="sheet" id="sheet" hidden></div>
     <div id="geo" style="display:none;position:fixed;inset:0;z-index:90;background:rgba(20,8,30,.62);align-items:flex-end;justify-content:center"></div>
+    <div id="mapov" role="dialog" aria-label="Rolês perto de você" hidden></div>
     <div class="toast" id="toast" hidden></div>
   </div>
 </div>
@@ -1108,10 +1124,68 @@ async function loginEmail(){const F=await fbAuth().catch(()=>null);if(!F){toast(
   try{const r=await F.A.signInWithEmailAndPassword(F.a,(id=>/^@?[a-z0-9._]{3,24}$/.test(id)?UEMAIL(id.replace(/^@/,"")):id)($("pl-email").value.trim().toLowerCase()),$("pl-senha").value);const u=r.user,parts=(u.displayName||"").split(/\s+/);
     if(!(ST.profile&&ST.profile.uid===u.uid)){if(await cloudPull(u.uid,!!(ST.profile&&ST.profile.uid)).catch(()=>false)){authMode="criar";renderPerfil();renderConv();toast("Bem-vindo de volta!");return}GPRE={via:"email",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")}}authMode="criar";renderPerfil()}catch(e){aerr(e)}}
 if(ST.profile&&ST.profile.uid&&fbOn())setTimeout(()=>{cloudPull(ST.profile.uid).then(ok=>{if(ok){renderPerfil();renderConv()}}).catch(()=>{})},1500);
+// ===== Rolês perto de você: mapa com localização em tempo real (só no aparelho, nada é salvo ou enviado) =====
+const MAPBTN=`<button type="button" class="btn main" data-mapa style="width:100%;margin-top:14px;display:flex;justify-content:center;gap:8px;align-items:center">📍 Buscar rolês próximos de mim</button>`;
+// Coordenadas de lugares de eventos que ainda não têm cadastro com coordenada (OpenStreetMap, conferidas em 06/12/2026)
+const GEOV={"studio pub":[-1.4575,-48.4925],"acai biruta":[-1.4576,-48.5059],"beco do carmo":[-1.4595,-48.5061],"ovibe":[-1.4541,-48.4886],"assembleia paraense":[-1.4143,-48.4413],"mangueirao":[-1.3812,-48.4439],"mangueirinho":[-1.3827,-48.4395],"galpao 500":[-1.4484,-48.4975],"seen belem":[-1.4483,-48.4978],"hangar":[-1.42193,-48.45621]};
+const _ec={};
+function evCoord(e){if(e.lat!=null&&e.lng!=null)return[+e.lat,+e.lng];const k=e.lugar||"";if(k in _ec)return _ec[k];const n=nrm(k);let r=null;
+  if(n.length>=4){for(const g in GEOV)if(n.includes(g)){r=GEOV[g];break}
+    if(!r){const p=PL.find(x=>x.lat!=null&&x.n&&nrm(x.n).length>=5&&(nrm(x.n).includes(n)||n.includes(nrm(x.n))));if(p)r=[p.lat,p.lng]}
+    if(!r){const l=LOC.find(x=>{if(x.latitude==null)return false;const p=nrm(x.nome.split(" — ")[0]);return p.length>=5&&(p.includes(n)||n.includes(p))});if(l)r=[l.latitude,l.longitude]}}
+  return _ec[k]=r}
+const hav=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+const fkm=d=>d<1?Math.max(50,Math.round(d*10)*100):d<10?d.toFixed(1).replace(".",",")+" km":Math.round(d)+" km";
+const fkmT=d=>d<1?Math.max(50,Math.round(d*20)*50)+" m":fkm(d);
+const MP={pos:null,watch:null,raio:5,dias:7,map:null,layer:null,me:null,erro:"",t:0,ok:false};
+let _lf=null;
+function loadLeaflet(){if(window.L)return Promise.resolve();if(_lf)return _lf;
+  return _lf=new Promise((ok,no)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";document.head.appendChild(c);
+    const s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.onload=ok;s.onerror=()=>{_lf=null;no(new Error("leaflet"))};document.head.appendChild(s)})}
+function mapaClose(){if(MP.watch!=null&&navigator.geolocation)navigator.geolocation.clearWatch(MP.watch);MP.watch=null;if(MP.map){MP.map.remove();MP.map=null;MP.layer=null;MP.me=null;MP.circ=null}MP.pos=null;MP.ok=false;$("mapov").hidden=true;$("mapov").innerHTML=""}
+function mapaOpen(){const o=$("mapov");o.hidden=false;MP.erro="";MP.pos=null;MP.ok=false;
+  o.innerHTML=`<div class="mp-top"><h2>📍 Rolês perto de você</h2><button type="button" class="mp-x" data-mapfecha>Fechar</button></div>
+  <div class="mp-flt" id="mp-r"></div><div class="mp-flt" id="mp-d"></div><div id="mp-msg"></div>
+  <div class="mp-body"><div id="mapbox" aria-label="Mapa dos rolês próximos"></div><div class="mp-list" id="mp-list"></div></div>`;
+  loadLeaflet().then(()=>{if(o.hidden)return;mapaInit()}).catch(()=>{MP.ok=false;mapaDraw()});
+  mapaStart();mapaDraw()}
+function mapaInit(){const c=CCEN[ST.cidade||"Belém"]||CCEN["Belém"];MP.map=L.map("mapbox",{zoomControl:true,attributionControl:true}).setView(MP.pos||c,MP.pos?14:12);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; OpenStreetMap"}).addTo(MP.map);MP.layer=L.layerGroup().addTo(MP.map);MP.ok=true;MP.fit=true;mapaDraw()}
+function mapaStart(){if(!navigator.geolocation){MP.erro="Este aparelho não deixa o app ver sua localização. Veja os rolês da cidade escolhida.";return}
+  if(MP.watch!=null)navigator.geolocation.clearWatch(MP.watch);
+  MP.watch=navigator.geolocation.watchPosition(p=>{const first=!MP.pos;MP.pos=[p.coords.latitude,p.coords.longitude];MP.erro="";const n=Date.now();if(first||n-MP.t>8000){MP.t=n;if(first)MP.fit=true;mapaDraw()}},
+    e=>{MP.erro=e.code===1?"Você não liberou a localização. Ative nas permissões do navegador para este site e toque em Tentar de novo.":"Não consegui achar você agora. Confira o GPS e toque em Tentar de novo.";mapaDraw()},{enableHighAccuracy:true,maximumAge:10000,timeout:25000})}
+function mapaDraw(){const o=$("mapov");if(!o||o.hidden)return;
+  $("mp-r").innerHTML=`<span>Raio:</span>`+[2,5,10,30].map(k=>`<button class="chip${MP.raio===k?" on":""}" data-mapraio="${k}">${k} km</button>`).join("");
+  $("mp-d").innerHTML=`<span>Quando:</span>`+[[0,"Hoje"],[7,"7 dias"],[60,"Tudo"]].map(([k,t])=>`<button class="chip${MP.dias===k?" on":""}" data-mapdia="${k}">${t}</button>`).join("");
+  const all=EVALL.filter(e=>{const d=offOf(e);return d>=0&&d<=MP.dias}),withC=[],sem=[];
+  for(const e of all){const c=evCoord(e);c?withC.push({e,c,d:MP.pos?hav(MP.pos,c):null}):sem.push(e)}
+  let L2=MP.pos?withC.filter(x=>x.d<=MP.raio).sort((a,b)=>a.d-b.d||offOf(a.e)-offOf(b.e)):withC.sort((a,b)=>offOf(a.e)-offOf(b.e));
+  $("mp-msg").innerHTML=MP.erro?`<div class="mp-msg">${esc(MP.erro)} <button type="button" class="btn sm" data-maptenta style="margin-top:6px">Tentar de novo</button></div>`:(MP.pos?"":`<div class="mp-msg">Procurando você… Libere a localização quando o navegador pedir.</div>`);
+  if(MP.map&&MP.layer){MP.layer.clearLayers();
+    if(MP.pos){if(MP.me)MP.me.setLatLng(MP.pos);else MP.me=L.marker(MP.pos,{icon:L.divIcon({className:"",html:'<div class="mme"></div>',iconSize:[18,18],iconAnchor:[9,9]}),zIndexOffset:1000,keyboard:false}).addTo(MP.map);
+      if(MP.circ)MP.circ.setLatLng(MP.pos).setRadius(MP.raio*1000);else MP.circ=L.circle(MP.pos,{radius:MP.raio*1000,color:"#176ff2",weight:1,fillOpacity:.05,interactive:false}).addTo(MP.map)}
+    const pts=[];for(const x of L2.slice(0,150)){const e=x.e;pts.push(x.c);
+      L.marker(x.c,{icon:L.divIcon({className:"",html:'<div class="mpin"><i>🎉</i></div>',iconSize:[30,30],iconAnchor:[8,28],popupAnchor:[7,-26]})}).addTo(MP.layer)
+        .bindPopup(`<div class="mp-pop"><b>${esc(e.t)}</b>${esc(e.dia)}, ${esc(e.hora)}<br>${esc(e.lugar)}${x.d!=null?" · "+fkmT(x.d):""}<br><button type="button" data-open="${e.id}">Ver rolê</button></div>`)}
+    if(MP.fit){MP.fit=false;if(MP.pos){MP.circ&&MP.map.fitBounds(MP.circ.getBounds(),{maxZoom:15,padding:[10,10]})}else if(pts.length)MP.map.fitBounds(pts,{maxZoom:15,padding:[30,30]})}
+    MP.map.invalidateSize()}
+  const dl=MP.dias===0?"hoje":MP.dias===7?"nos próximos 7 dias":"daqui pra frente";
+  $("mp-list").innerHTML=`<h3>${MP.pos?`${L2.length} ${L2.length===1?"rolê":"rolês"} a até ${MP.raio} km de você, ${dl}`:`${L2.length} ${L2.length===1?"rolê":"rolês"} com local no mapa, ${dl}`}</h3>`+
+    (L2.length?`<div class="list">${L2.slice(0,40).map(x=>{const e=x.e;return `<button class="item${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${x.d!=null?" · "+fkmT(x.d)+" em linha reta":""}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)}</span></span></button>`}).join("")}</div>`
+      :`<div class="empty"><b>Nenhum rolê por perto</b>${MP.pos?"Aumente o raio ou escolha “7 dias” ou “Tudo”.":"Escolha “7 dias” ou “Tudo”."}</div>`)+
+    (sem.length?`<p class="note" style="margin-top:12px">${sem.length} ${sem.length===1?"rolê ainda não tem":"rolês ainda não têm"} o local confirmado no mapa e ${sem.length===1?"fica":"ficam"} só na agenda.</p>`:"")+
+    `<p class="note" style="margin-top:8px">Sua localização é usada só agora, neste aparelho: não é salva nem enviada. Distâncias em linha reta.</p>`}
+document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("[data-mapa],[data-mapfecha],[data-mapraio],[data-mapdia],[data-maptenta]");if(!t)return;
+  if(t.hasAttribute("data-mapa"))return mapaOpen();if(t.hasAttribute("data-mapfecha"))return mapaClose();
+  if(t.hasAttribute("data-maptenta")){MP.erro="";MP.fit=true;mapaStart();return mapaDraw()}
+  if(t.dataset.mapraio){MP.raio=+t.dataset.mapraio;MP.fit=true;return mapaDraw()}
+  if(t.dataset.mapdia){MP.dias=+t.dataset.mapdia;return mapaDraw()}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("mapov").hidden&&$("sheet").hidden)mapaClose()});
 function renderPerfil(){
   const P=ST.profile,b=$("perfil");
   if(!P||editing==="perfil"){
-    b.innerHTML=(P?"":`<div class="field" style="margin:0 0 14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button type="button" class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Ativar minha localização</button></div>`)+contaForm(P);
+    b.innerHTML=(P?"":MAPBTN+`<div class="field" style="margin:0 0 14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button type="button" class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Ativar minha localização</button></div>`)+contaForm(P);
     return;
   }
   const mine=Object.entries(ST.rev).filter(([,r])=>r.c);
@@ -1126,7 +1200,7 @@ function renderPerfil(){
   else body=amBody();
   const GP=ST.gostos?persona(ST.gostos).p:null;
   const gbtn=`<button class="gbtn${ptab==="gos"?" on":""}" data-ptab="gos" role="tab" aria-selected="${ptab==="gos"}"><span class="ge">${GP?GP.e:"✨"}</span><span style="flex:1">${GP?esc(GP.n):"Pesquisa de gostos"}<small>${GP?"Sua persona · rolês e gente que combina com você":"Descubra sua persona de rolê em 1 minuto"}</small></span></button>`;
-  b.innerHTML=`<div class="prof"><span class="av lg">${esc(ini(P.nome))}</span><div><h2>${esc(P.nome)}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button><div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}`;
+  b.innerHTML=`<div class="prof"><span class="av lg">${esc(ini(P.nome))}</span><div><h2>${esc(P.nome)}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button>${MAPBTN}<div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}`;
 }
 const reviewsBy=k=>Object.values(REV0).flat().filter(r=>r[0]===k).length;
 function renderAll(){renderHome();renderSearch();renderFav();renderConv();renderPerfil()}

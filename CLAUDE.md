@@ -32,6 +32,10 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - O app pede a localização na primeira abertura (ou a pessoa escolhe a cidade) e filtra eventos e locais. Fica em `ST.cidade`/`ST.geo`, só no aparelho. O evento herda a cidade do local de mesmo nome; sem local cadastrado vale Belém.
 - Os locais embutidos no app vêm de `locais.json` (o build regenera a linha `const LOC=`). Locais de balneário/praia sem coordenadas: dados de matérias, marcados como não verificados.
 
+## Mapa "Buscar rolês próximos de mim"
+- Botão no Meu perfil abre o mapa (Leaflet + OpenStreetMap, carregados da CDN só ao abrir) com `watchPosition`; a posição nunca é salva nem enviada. Código em `roles-em-belem.html` (bloco `MAPBTN`/`evCoord`/`mapaDraw`).
+- Coordenada do evento: `GEOV` (lugares sem cadastro, do OpenStreetMap), depois `PL` e `LOC` com latitude. Sem coordenada o evento fica só na agenda: não invente, confira no mapa antes de adicionar. Coordenadas novas de locais vêm do Nominatim (06/12/2026) e ficam em `fonte_de_dados`.
+
 ## Detalhes do código
 - **Estado:** fica no localStorage `roles-v2` (objeto `ST`, padrões em `DEF`).
 - **Funções úteis:**
