@@ -1577,7 +1577,9 @@ function cloudPushSoon(){if(!ST.profile||!ST.profile.uid||!fbOn())return;clearTi
 async function cloudPush(){const P=ST.profile;if(!P||!P.uid||!fbOn())return;try{const C=await fbCloud();if(!C)return;if(C.F.a.authStateReady)await C.F.a.authStateReady();const u=C.F.a.currentUser;if(!u||u.uid!==P.uid)return;await C.S.setDoc(C.S.doc(C.db,"usuarios",u.uid),cloudBody());amPublish()}catch(e){console.warn("sync nuvem:",e&&e.code||e)}}
 async function cloudPull(uid,troca){const C=await fbCloud();if(!C)return false;if(C.F.a.authStateReady)await C.F.a.authStateReady();if(!C.F.a.currentUser||C.F.a.currentUser.uid!==uid)return false;const s=await C.S.getDoc(C.S.doc(C.db,"usuarios",uid));if(!s.exists())return false;const d=s.data(),p=d.perfil||{};
   if(troca){fav.clear();ST.checkins={};ST.rev={};delete ST.gostos}
-  ST.profile={...p,uid,via:p.via||"email"};(d.fav||[]).forEach(x=>fav.add(x));ST.checkins=Object.assign({},d.checkins||{},ST.checkins);ST.rev=Object.assign({},d.rev||{},ST.rev);if(d.gostos&&!ST.gostos)ST.gostos=d.gostos;save();return true}
+  ST.profile={...p,uid,via:p.via||"email"};(d.fav||[]).forEach(x=>fav.add(x));ST.checkins=Object.assign({},d.checkins||{},ST.checkins);ST.rev=Object.assign({},d.rev||{},ST.rev);if(d.gostos&&!ST.gostos)ST.gostos=d.gostos;
+  try{if(!ST.fotoEu&&p.user){const n=await C.S.getDoc(C.S.doc(C.db,"usernames",p.user));const f=n.exists()&&n.data().uid===uid&&fotoOk(n.data().foto);if(f){ST.fotoEu=f;ST.fotoMini=f;ST.fotoPedida=1}}}catch(e){}
+  save();return true}
 const GICON='<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
 const SEXOS=["Feminino","Masculino","Intersexo","Prefiro não dizer"],ORIENTS=["Heterossexual","Gay","Lésbica","Bissexual","Pansexual","Assexual","Outra","Prefiro não dizer"];
 const privOpts=(L,v)=>`<option value="">Escolha</option>`+L.map(x=>`<option${x===v?" selected":""}>${esc(x)}</option>`).join("");
@@ -1611,8 +1613,12 @@ async function googleLogin(){const F=FBA||await fbAuth().catch(()=>null);if(!F){
 function fbWarm(){if(!fbOn())return;fbAuth().then(F=>F&&F.A.getRedirectResult(F.a).then(r=>{if(r&&r.user)afterGoogle(r.user)}).then(()=>{amPublish();amPull()})).catch(e=>console.warn("login:",e&&e.code||e))}
 /* Amigos: a busca usa a coleção "usernames" (@ -> uid e nome) e a conexão fica em usuarios/{uid}/amigos. Precisa das regras novas de fonte/firestore.rules. */
 async function amCloud(){const C=await fbCloud();if(!C)return null;if(C.F.a.authStateReady)await C.F.a.authStateReady();const u=C.F.a.currentUser;return u?{C,u}:null}
-async function amPublish(){const P=ST.profile;if(!P||!P.uid||!P.user)return;try{const X=await amCloud();if(!X||X.u.uid!==P.uid)return;await X.C.S.setDoc(X.C.S.doc(X.C.db,"usernames",P.user),{uid:P.uid,nome:P.nome||P.user})}catch(e){console.warn("amigos:",e&&e.code||e)}}
-async function amPull(){if(!ST.profile||!ST.profile.uid)return;try{const X=await amCloud();if(!X||X.u.uid!==ST.profile.uid)return;const s=await X.C.S.getDocs(X.C.S.collection(X.C.db,"usuarios",X.u.uid,"amigos"));const L=ST.amigos||(ST.amigos=[]);let n=0;s.docs.forEach(d=>{const a=d.data();if(a&&a.uid&&a.user&&!L.some(x=>x.uid===a.uid)){L.push({uid:a.uid,user:a.user,nome:a.nome||a.user});n++}});if(n){save();if(tab==="perfil"&&ptab==="ami")renderPerfil()}}catch(e){console.warn("amigos:",e&&e.code||e)}}
+async function amPublish(){const P=ST.profile;if(!P||!P.uid||!P.user)return;try{const X=await amCloud();if(!X||X.u.uid!==P.uid)return;const R=X.C.S.doc(X.C.db,"usernames",P.user);await X.C.S.setDoc(R,{uid:P.uid,nome:P.nome||P.user});if(ST.fotoMini)await X.C.S.setDoc(R,{foto:ST.fotoMini},{merge:true})}catch(e){console.warn("amigos:",e&&e.code||e)}}
+async function amPull(){if(!ST.profile||!ST.profile.uid)return;try{const X=await amCloud();if(!X||X.u.uid!==ST.profile.uid)return;const s=await X.C.S.getDocs(X.C.S.collection(X.C.db,"usuarios",X.u.uid,"amigos"));const L=ST.amigos||(ST.amigos=[]);let n=0;s.docs.forEach(d=>{const a=d.data();if(a&&a.uid&&a.user&&!L.some(x=>x.uid===a.uid)){L.push({uid:a.uid,user:a.user,nome:a.nome||a.user});n++}});if(n){save();if(tab==="perfil"&&ptab==="ami")renderPerfil()}amFotos()}catch(e){console.warn("amigos:",e&&e.code||e)}}
+// Fotos dos amigos: lidas do @ público de cada um (usernames/{user}.foto), uma consulta por amigo, no máximo 1 vez por abertura do app.
+let amFotosJa=false;async function amFotos(){if(amFotosJa||!(ST.amigos||[]).length)return;amFotosJa=true;try{const X=await amCloud();if(!X)return;let mud=false;
+  await Promise.all(ST.amigos.map(async a=>{try{const d=await X.C.S.getDoc(X.C.S.doc(X.C.db,"usernames",a.user));const f=d.exists()&&d.data().uid===a.uid?fotoOk(d.data().foto):"";if((a.foto||"")!==f){a.foto=f;mud=true}}catch(e){}}));
+  if(mud){save();if(tab==="perfil"&&ptab==="ami")renderPerfil()}}catch(e){console.warn("amigos:",e&&e.code||e)}}
 async function amSearch(){const el=$("amq"),u=(el?el.value:"").trim().replace(/^@/,"").toLowerCase();
   if(!/^[a-z0-9._]{3,24}$/.test(u)){toast("Digite o @ do seu amigo");return}
   if(ST.profile&&ST.profile.user===u){amRes={err:"Esse é o seu próprio @."};return renderPerfil()}
@@ -1620,14 +1626,14 @@ async function amSearch(){const el=$("amq"),u=(el?el.value:"").trim().replace(/^
   amRes={busy:1};renderPerfil();
   try{const X=await amCloud();if(!X){amRes={err:"Entre na sua conta para buscar amigos."};return renderPerfil()}
     const s=await X.C.S.getDoc(X.C.S.doc(X.C.db,"usernames",u));
-    amRes=s.exists()?{user:u,uid:s.data().uid,nome:s.data().nome||u}:{err:"Não achamos ninguém com @"+u+". Confira o @ com seu amigo."}}
+    amRes=s.exists()?{user:u,uid:s.data().uid,nome:s.data().nome||u,foto:fotoOk(s.data().foto)}:{err:"Não achamos ninguém com @"+u+". Confira o @ com seu amigo."}}
   catch(e){console.warn("amigos:",e&&e.code||e);amRes={err:e&&e.code==="permission-denied"?"A busca de amigos ainda está sendo ativada. Tente mais tarde.":"Não deu pra buscar agora. Tente de novo."}}
   renderPerfil()}
-async function amAdd(){const r=amRes;if(!r||!r.uid)return;const L=ST.amigos||(ST.amigos=[]);if(!L.some(a=>a.uid===r.uid))L.push({uid:r.uid,user:r.user,nome:r.nome});save();amRes=null;renderPerfil();toast("Você se conectou com "+r.nome);
+async function amAdd(){const r=amRes;if(!r||!r.uid)return;const L=ST.amigos||(ST.amigos=[]);if(!L.some(a=>a.uid===r.uid))L.push({uid:r.uid,user:r.user,nome:r.nome,foto:r.foto||""});save();amRes=null;renderPerfil();toast("Você se conectou com "+r.nome);
   try{const X=await amCloud();if(X)await X.C.S.setDoc(X.C.S.doc(X.C.db,"usuarios",X.u.uid,"amigos",r.uid),{uid:r.uid,user:r.user,nome:r.nome})}catch(e){console.warn("amigos:",e&&e.code||e)}}
 async function amDel(uid){ST.amigos=(ST.amigos||[]).filter(a=>a.uid!==uid);save();renderPerfil();
   try{const X=await amCloud();if(X)await X.C.S.deleteDoc(X.C.S.doc(X.C.db,"usuarios",X.u.uid,"amigos",uid))}catch(e){console.warn("amigos:",e&&e.code||e)}}
-function amBody(){const L=ST.amigos||[],r=amRes,card=(a,btn)=>`<div class="conv" style="cursor:default"><span class="av" style="--c:#176ff2">${esc(ini(a.nome))}</span><span class="txt"><strong>${esc(a.nome)}</strong><span class="sub">@${esc(a.user)}</span></span>${btn}</div>`;
+function amBody(){const L=ST.amigos||[],r=amRes,card=(a,btn)=>`<div class="conv" style="cursor:default">${a.foto?`<span class="av comfoto" style="background-image:url(${a.foto})"></span>`:`<span class="av" style="--c:#176ff2">${esc(ini(a.nome))}</span>`}<span class="txt"><strong>${esc(a.nome)}</strong><span class="sub">@${esc(a.user)}</span></span>${btn}</div>`;
   let res="";
   if(r&&r.busy)res=`<p class="note">Buscando…</p>`;
   else if(r&&r.err)res=`<p class="note" style="color:#e0245e">${esc(r.err)}</p>`;
@@ -1682,7 +1688,7 @@ function delPanel(P){
   if(!delOpen)return wrap(`<button class="btn sm" data-sair style="width:100%">Sair da conta</button><button class="btn sm" data-delconta style="width:100%;margin-top:8px;color:#e0245e">Excluir minha conta</button>`);
   return wrap(`<b>Excluir minha conta</b><p class="note" style="margin:6px 0 10px">Apaga seu perfil, @usuário, favoritos, check-ins, comentários, amigos e o código do seu número, na nuvem e neste aparelho. Não dá para desfazer.</p>${P.via==="google"?"":`<div class="field"><label for="del-senha">Digite sua senha para confirmar</label><input id="del-senha" type="password" autocomplete="current-password" maxlength="64"></div>`}${delMsg?`<p class="note" style="color:#e0245e">${esc(delMsg)}</p>`:""}<div class="acts"><button class="btn" data-delok style="color:#e0245e"${delBusy?" disabled":""}>${delBusy?"Excluindo…":"Excluir para sempre"}</button><button class="btn" data-delcancel>Cancelar</button></div>`);
 }
-function localReset(){ST.profile=null;delete ST.fotoEu;delete ST.fotoPedida;fav.clear();ST.checkins={};ST.rev={};delete ST.gostos;ST.amigos=[];delete ST.telMeu;delete ST.telMeuTxt;ST.telVis=false;delete ST.priv;GPRE=null;authMode="criar";delOpen=false;delMsg="";save()}
+function localReset(){ST.profile=null;delete ST.fotoEu;delete ST.fotoMini;delete ST.fotoPedida;fav.clear();ST.checkins={};ST.rev={};delete ST.gostos;ST.amigos=[];delete ST.telMeu;delete ST.telMeuTxt;ST.telVis=false;delete ST.priv;GPRE=null;authMode="criar";delOpen=false;delMsg="";save()}
 async function sairConta(){try{const F=await fbAuth();if(F)await F.A.signOut(F.a)}catch(e){console.warn("sair:",e&&e.code||e)}localReset();renderAll();toast("Você saiu da conta.")}
 async function excluirConta(){
   const P=ST.profile;if(!P||!P.uid||delBusy)return;
@@ -2206,11 +2212,16 @@ function renderStatus(){const el=$("fonteinfo");if(!el)return;
 // Foto do perfil: pedida uma vez depois de criar a conta; fica só neste aparelho (ST.fotoEu), não vai pro Firestore.
 async function fotoQuadrada(f,S){if(!f||!/^image\//.test(f.type)||f.size>20e6){toast("Escolha uma imagem de até 20 MB.");return null}
   const url=URL.createObjectURL(f);try{const im=new Image();im.src=url;await im.decode();const c=document.createElement("canvas"),m=Math.min(im.width,im.height);c.width=c.height=S;c.getContext("2d").drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,S,S);return c.toDataURL("image/jpeg",.82)}catch(e){toast("Não deu pra abrir essa foto.");return null}finally{URL.revokeObjectURL(url)}}
+const fotoOk=f=>typeof f==="string"&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(f)&&f.length<=20000?f:"";
+async function fotoMini(d){const im=new Image();im.src=d;await im.decode();const c=document.createElement("canvas");c.width=c.height=96;c.getContext("2d").drawImage(im,0,0,96,96);for(const q of [.72,.55,.4]){const r=c.toDataURL("image/jpeg",q);if(r.length<=20000)return r}return ""}
+// Quem já tinha foto antes da foto pública: gera a versão pequena e publica uma vez.
+setTimeout(async()=>{try{if(ST.fotoEu&&!ST.fotoMini&&ST.profile&&ST.profile.uid){ST.fotoMini=await fotoMini(ST.fotoEu);save();amPublish()}}catch(e){}},3000);
 function pedeFoto(){const q=$("paq");if(!ST.profile||ST.fotoEu||q.classList.contains("on"))return;ST.fotoPedida=1;save();
-  q.innerHTML=`<div class="box"><div class="fotoprev">📷</div><h3>Coloque uma foto sua</h3><p>Assim seus amigos te reconhecem nos convites. A foto fica só neste aparelho.</p><label class="btn tur">Escolher minha foto<input type="file" accept="image/*" data-fotoeu hidden></label><button class="btn ghost" data-fotonao>Agora não</button></div>`;
+  q.innerHTML=`<div class="box"><div class="fotoprev">📷</div><h3>Coloque uma foto sua</h3><p>Assim seus amigos te reconhecem. Ela aparece pra quem buscar seu @ no Rolê Belém.</p><label class="btn tur">Escolher minha foto<input type="file" accept="image/*" data-fotoeu hidden></label><button class="btn ghost" data-fotonao>Agora não</button></div>`;
   q.classList.add("on")}
 document.addEventListener("change",async ev=>{const t=ev.target;if(!t||!t.matches||!t.matches("[data-fotoeu]"))return;const d=await fotoQuadrada(t.files&&t.files[0],320);t.value="";if(!d)return;
-  ST.fotoEu=d;save();$("paq").classList.remove("on");vibra();toast("Foto salva!");renderPerfil();renderConv()});
+  ST.fotoEu=d;save();$("paq").classList.remove("on");vibra();toast("Foto salva! Seus amigos vão ver.");renderPerfil();renderConv();
+  try{ST.fotoMini=await fotoMini(d);save();amPublish()}catch(e){}});
 document.addEventListener("click",ev=>{if(ev.target.closest&&ev.target.closest("[data-fotonao]")){$("paq").classList.remove("on");toast("Tudo bem. Toque na sua foto no perfil quando quiser colocar.")}});
 // ===== Paraense de coração (pedido do dono, 07/12/2026) =====
 // Quem já esteve na Grande Belém e abre o app longe daqui recebe a pergunta: turista que já foi embora, ou é de Belém?
