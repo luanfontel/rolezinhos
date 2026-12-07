@@ -945,6 +945,14 @@ h3{font-size:18px;margin-top:30px}
  #ceu .cs-vila .n1{bottom:140px}#ceu .cs-vila .n2{bottom:230px}
  #ceu .cs-rua .bd1{bottom:270px}#ceu .cs-rua .bd2{bottom:320px}
 }
+
+/* Foto do perfil (fica só no aparelho) */
+.av.comfoto{background-size:cover!important;background-position:center!important;color:transparent}
+label.av.lg{position:relative;cursor:pointer;overflow:visible}
+.av .avcam{position:absolute;right:-4px;bottom:-4px;width:28px;height:28px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;font-size:14px;color:var(--ink)}
+#paq .fotoprev{width:110px;height:110px;margin:0 auto 14px;border-radius:50%;background:#d81e2c center/cover;display:grid;place-items:center;font-size:40px;box-shadow:0 0 0 5px #f5b400}
+#paq label.btn{cursor:pointer}
+#paq .btn.ghost{background:transparent;color:#2a1330;text-decoration:underline}
 </style>
 
 <div class="stage">
@@ -1140,7 +1148,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const now=()=>new Date().toTimeString().slice(0,5);
 const ini=n=>n.split(" ").filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase();
-const av=(k,cls)=>k==="me"?`<span class="av ${cls||""}" style="--c:#5b1670">${esc(ini(ST.profile?ST.profile.nome:"Eu"))}</span>`:`<span class="av ${cls||""}" style="--c:${FR[k].c}">${esc(ini(FR[k].n))}</span>`;
+const av=(k,cls)=>k==="me"?(ST.fotoEu?`<span class="av ${cls||""} comfoto" style="background-image:url(${ST.fotoEu})"></span>`:`<span class="av ${cls||""}" style="--c:#5b1670">${esc(ini(ST.profile?ST.profile.nome:"Eu"))}</span>`):`<span class="av ${cls||""}" style="--c:${FR[k].c}">${esc(ini(FR[k].n))}</span>`;
 const first=k=>k==="me"?"Você":FR[k].n.split(" ")[0];
 const stars=n=>`<span class="stars" aria-label="${n} de 5 estrelas">${[1,2,3,4,5].map(i=>i<=Math.round(n)?STAR:STAR0).join("")}</span>`;
 const mapsUrl=e=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([e.lugar,e.bairro,"Belém - PA"].filter(Boolean).join(", "));
@@ -1674,7 +1682,7 @@ function delPanel(P){
   if(!delOpen)return wrap(`<button class="btn sm" data-sair style="width:100%">Sair da conta</button><button class="btn sm" data-delconta style="width:100%;margin-top:8px;color:#e0245e">Excluir minha conta</button>`);
   return wrap(`<b>Excluir minha conta</b><p class="note" style="margin:6px 0 10px">Apaga seu perfil, @usuário, favoritos, check-ins, comentários, amigos e o código do seu número, na nuvem e neste aparelho. Não dá para desfazer.</p>${P.via==="google"?"":`<div class="field"><label for="del-senha">Digite sua senha para confirmar</label><input id="del-senha" type="password" autocomplete="current-password" maxlength="64"></div>`}${delMsg?`<p class="note" style="color:#e0245e">${esc(delMsg)}</p>`:""}<div class="acts"><button class="btn" data-delok style="color:#e0245e"${delBusy?" disabled":""}>${delBusy?"Excluindo…":"Excluir para sempre"}</button><button class="btn" data-delcancel>Cancelar</button></div>`);
 }
-function localReset(){ST.profile=null;fav.clear();ST.checkins={};ST.rev={};delete ST.gostos;ST.amigos=[];delete ST.telMeu;delete ST.telMeuTxt;ST.telVis=false;delete ST.priv;GPRE=null;authMode="criar";delOpen=false;delMsg="";save()}
+function localReset(){ST.profile=null;delete ST.fotoEu;delete ST.fotoPedida;fav.clear();ST.checkins={};ST.rev={};delete ST.gostos;ST.amigos=[];delete ST.telMeu;delete ST.telMeuTxt;ST.telVis=false;delete ST.priv;GPRE=null;authMode="criar";delOpen=false;delMsg="";save()}
 async function sairConta(){try{const F=await fbAuth();if(F)await F.A.signOut(F.a)}catch(e){console.warn("sair:",e&&e.code||e)}localReset();renderAll();toast("Você saiu da conta.")}
 async function excluirConta(){
   const P=ST.profile;if(!P||!P.uid||delBusy)return;
@@ -1790,7 +1798,8 @@ function renderPerfil(){
   else body=amBody();
   const GP=ST.gostos?persona(ST.gostos).p:null;
   const gbtn=`<button class="gbtn${ptab==="gos"?" on":""}" data-ptab="gos" role="tab" aria-selected="${ptab==="gos"}"><span class="ge">${GP?GP.e:"✨"}</span><span style="flex:1">${GP?esc(GP.n):"Pesquisa de gostos"}<small>${GP?"Sua persona · rolês e gente que combina com você":"Descubra sua persona de rolê em 1 minuto"}</small></span></button>`;
-  b.innerHTML=`<div class="prof"><span class="av lg">${esc(ini(P.nome))}</span><div><h2>${esc(P.nome)}${paOk()?`<span class="bandpa" title="Paraense certificado pelo Rolê Belém" role="img" aria-label="Bandeira do Pará: paraense certificado">${PAFLAG}</span>`:""}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button>${paBtn()}${MAPBTN}<div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}${delPanel(P)}`;
+  if(!ST.fotoEu&&!ST.fotoPedida)setTimeout(pedeFoto,700);
+  b.innerHTML=`<div class="prof"><label class="av lg${ST.fotoEu?" comfoto":""}" style="${ST.fotoEu?`background-image:url(${ST.fotoEu})`:""}" title="Trocar sua foto" aria-label="Trocar sua foto">${ST.fotoEu?"":esc(ini(P.nome))}<input type="file" accept="image/*" data-fotoeu hidden><span class="avcam" aria-hidden="true">📷</span></label><div><h2>${esc(P.nome)}${paOk()?`<span class="bandpa" title="Paraense certificado pelo Rolê Belém" role="img" aria-label="Bandeira do Pará: paraense certificado">${PAFLAG}</span>`:""}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button>${paBtn()}${MAPBTN}<div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}${delPanel(P)}`;
 }
 const reviewsBy=k=>Object.values(REV0).flat().filter(r=>r[0]===k).length;
 function renderAll(){renderHome();renderSearch();renderFav();renderConv();renderPerfil()}
@@ -2193,6 +2202,16 @@ function renderStatus(){const el=$("fonteinfo");if(!el)return;
   if(MYID){PFOK=true;db.collection("perfis").onSnapshot(snap=>{PERFIS=snap.docs.filter(d=>d.id!==MYID).map(d=>cleanPerfil(d.id,d.data())).filter(Boolean);if(tab==="perfil"&&ptab==="gos"&&gstep<0&&!editing)renderPerfil()},()=>{});
     if(ST.gostos&&shareOn())syncPerfil();if(tab==="perfil"&&ptab==="gos")renderPerfil()}
 }catch(e){}})();
+
+// Foto do perfil: pedida uma vez depois de criar a conta; fica só neste aparelho (ST.fotoEu), não vai pro Firestore.
+async function fotoQuadrada(f,S){if(!f||!/^image\//.test(f.type)||f.size>20e6){toast("Escolha uma imagem de até 20 MB.");return null}
+  const url=URL.createObjectURL(f);try{const im=new Image();im.src=url;await im.decode();const c=document.createElement("canvas"),m=Math.min(im.width,im.height);c.width=c.height=S;c.getContext("2d").drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,S,S);return c.toDataURL("image/jpeg",.82)}catch(e){toast("Não deu pra abrir essa foto.");return null}finally{URL.revokeObjectURL(url)}}
+function pedeFoto(){const q=$("paq");if(!ST.profile||ST.fotoEu||q.classList.contains("on"))return;ST.fotoPedida=1;save();
+  q.innerHTML=`<div class="box"><div class="fotoprev">📷</div><h3>Coloque uma foto sua</h3><p>Assim seus amigos te reconhecem nos convites. A foto fica só neste aparelho.</p><label class="btn tur">Escolher minha foto<input type="file" accept="image/*" data-fotoeu hidden></label><button class="btn ghost" data-fotonao>Agora não</button></div>`;
+  q.classList.add("on")}
+document.addEventListener("change",async ev=>{const t=ev.target;if(!t||!t.matches||!t.matches("[data-fotoeu]"))return;const d=await fotoQuadrada(t.files&&t.files[0],320);t.value="";if(!d)return;
+  ST.fotoEu=d;save();$("paq").classList.remove("on");vibra();toast("Foto salva!");renderPerfil();renderConv()});
+document.addEventListener("click",ev=>{if(ev.target.closest&&ev.target.closest("[data-fotonao]")){$("paq").classList.remove("on");toast("Tudo bem. Toque na sua foto no perfil quando quiser colocar.")}});
 // ===== Paraense de coração (pedido do dono, 07/12/2026) =====
 // Quem já esteve na Grande Belém e abre o app longe daqui recebe a pergunta: turista que já foi embora, ou é de Belém?
 // Turista ganha a página secreta #s-saudade (fora do menu) com o quiz; acertando tudo, certificado com foto e a bandeirinha fixa no perfil.
@@ -2232,13 +2251,13 @@ function paForm(b,topo,novo){const P=ST.profile||{},D=ST.pa;
   b.innerHTML=`<div class="pa">${topo}<div class="fim">${novo?`<div class="big">🎉</div><p class="perg">Égua! Acertou todas!</p><p class="dica">Tá atestado: você é paraense de coração. A bandeirinha do Pará já está fixa no seu perfil.</p>`:`<p class="perg">Seu certificado de paraense</p>`}
   <div class="field"><label for="panome">Nome e sobrenome</label><input id="panome" maxlength="40" autocomplete="name" value="${esc(nome)}" placeholder="Seu nome e sobrenome"></div>
   <div class="field"><label for="pauser">Seu @</label><input id="pauser" maxlength="30" autocapitalize="none" autocomplete="off" spellcheck="false" value="${esc(user)}" placeholder="@seuusuario"></div>
-  <div class="foto"><span class="av" id="paav" style="${D.foto?`background-image:url(${D.foto})`:""}">${D.foto?"":"📷"}</span><label class="btn sm" style="flex:1;cursor:pointer">Escolher sua foto<input type="file" accept="image/*" id="pafoto" hidden></label></div>
+  <p class="perg" style="font-size:17px;margin-top:18px">📸 Coloque uma foto sua da viagem</p><p class="dica">Você em Belém: no Ver-o-Peso, tomando açaí, na Estação das Docas, no rolê… Ela vai no certificado.</p><div class="foto"><span class="av" id="paav" style="${D.foto?`background-image:url(${D.foto})`:""}">${D.foto?"":"📷"}</span><label class="btn sm" style="flex:1;cursor:pointer">${D.foto?"Trocar a foto da viagem":"Escolher foto da viagem"}<input type="file" accept="image/*" id="pafoto" hidden></label></div>
   <p class="note" style="text-align:left;margin-top:8px">A foto fica só neste aparelho.</p>
   <button class="btn main" data-pagera style="width:100%;margin-top:14px">Gerar meu certificado</button><div id="pacert"></div></div></div>`;
   if(D.cert)paDesenha()}
 async function paFotoLe(f){if(!f||!/^image\//.test(f.type)||f.size>20e6)return toast("Escolha uma imagem de até 20 MB.");
   const url=URL.createObjectURL(f);try{const im=new Image();im.src=url;await im.decode();const c=document.createElement("canvas"),S=360,m=Math.min(im.width,im.height);c.width=c.height=S;c.getContext("2d").drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,S,S);
-    ST.pa.foto=c.toDataURL("image/jpeg",.82);save();const a=$("paav");if(a){a.style.backgroundImage=`url(${ST.pa.foto})`;a.textContent=""}}catch(e){toast("Não deu pra abrir essa foto.")}finally{URL.revokeObjectURL(url)}}
+    ST.pa.foto=c.toDataURL("image/jpeg",.82);save();const a=$("paav");if(a){a.style.backgroundImage=`url(${ST.pa.foto})`;a.textContent=""}if($("panome")){ST.pa.nome=($("panome").value||"").trim().slice(0,40);ST.pa.user=($("pauser").value||"").replace(/^@+/,"").trim().slice(0,30);save();paDesenha()}}catch(e){toast("Não deu pra abrir essa foto.")}finally{URL.revokeObjectURL(url)}}
 function paWrap(x,t,w){const out=[];let l="";for(const p of t.split(" ")){const n=l?l+" "+p:p;if(x.measureText(n).width>w&&l){out.push(l);l=p}else l=n}if(l)out.push(l);return out}
 async function paDesenha(){const D=ST.pa,H=innerWidth>=900,W=H?1600:1080,A=H?1130:1620,c=document.createElement("canvas");c.width=W;c.height=A;const x=c.getContext("2d");
   try{await Promise.all(["800 60px Montserrat","700 30px Montserrat","500 30px Montserrat"].map(f=>document.fonts.load(f)))}catch(e){}
@@ -2293,7 +2312,7 @@ document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.clos
     if(o[2])ST.pa.time=o[2];t.classList.add(certo?"certo":"errado");vibra();const fl=t.closest(".pa").querySelector(".fala");fl.textContent=certo?Q.ok:Q.no;paA.push(certo);
     setTimeout(()=>{paI++;renderSaudade();$("scroller").scrollTop=0},1300);return}
   if(t.hasAttribute("data-parefaz")){paI=0;paA=[];renderSaudade();return}
-  if(t.hasAttribute("data-pagera")){ST.pa.nome=($("panome").value||"").trim().slice(0,40);ST.pa.user=($("pauser").value||"").replace(/^@+/,"").trim().slice(0,30);save();paDesenha();return}
+  if(t.hasAttribute("data-pagera")){if(!ST.pa.foto){toast("Antes, escolha uma foto sua da viagem pra ir no certificado.");$("pafoto").click();return}ST.pa.nome=($("panome").value||"").trim().slice(0,40);ST.pa.user=($("pauser").value||"").replace(/^@+/,"").trim().slice(0,30);save();paDesenha();return}
   if(t.hasAttribute("data-pasalva"))paSalva()});
 document.addEventListener("change",ev=>{if(ev.target&&ev.target.id==="pafoto")paFotoLe(ev.target.files&&ev.target.files[0])});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&$("paq").classList.contains("on")){}});
