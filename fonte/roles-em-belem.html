@@ -549,6 +549,7 @@ h3{font-size:18px;margin-top:30px}
       <section class="screen" id="s-conv" hidden>
         <h2>Convites</h2>
         <p class="date">Convide a galera pros rolês. Quem recebe responde com 👍 ou 👎.</p>
+        <div class="acts" style="margin:0 0 14px"><button type="button" class="btn" data-convadd>➕ Adicionar amigo</button><button type="button" class="btn main" data-convite>📲 Convidar pro app</button></div>
         <div class="friends" id="friends"></div>
         <h3>Seus convites</h3>
         <div id="convs"></div>
@@ -1062,6 +1063,12 @@ async function nshare(e){if(!e)return;const txt=shareText(e);
   try{if(NAT&&NAT.Share)await NAT.Share.share({title:e.t,text:txt,dialogTitle:"Compartilhar rolê"});else if(navigator.share)await navigator.share({title:e.t,text:txt});else return copy(e.id);vibra()}
   catch(err){/* a pessoa fechou o menu: nada a fazer */}}
 if(NAT&&NAT.LocalNotifications){try{NAT.LocalNotifications.addListener("localNotificationActionPerformed",a=>{const id=a&&a.notification&&a.notification.extra&&a.notification.extra.ev;if(id!=null&&byId(+id))setTimeout(()=>openEv(+id),300)})}catch(e){}}
+/* Convites: atalho para adicionar amigo (aba Amigos do perfil) e convite para baixar/abrir o app */
+function convAdd(){vibra();if(!ST.profile||!ST.profile.uid){go("perfil");return toast("Crie sua conta ou entre para adicionar amigos.")}
+  ptab="ami";go("perfil");renderPerfil();setTimeout(()=>{const q=$("amq");if(q){q.scrollIntoView({block:"center"});q.focus()}},250)}
+async function convidar(){const P=ST.profile,txt="Bora pros rolês? Uso o Rolê Belém pra achar eventos e lugares em Belém e região."+(P&&P.user?" Me adiciona lá: @"+P.user+".":"")+" https://rolebelem.com";
+  try{if(NAT&&NAT.Share)await NAT.Share.share({title:"Rolê Belém",text:txt,dialogTitle:"Convidar amigo"});else if(navigator.share)await navigator.share({title:"Rolê Belém",text:txt});else{window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank","noopener");return}vibra()}
+  catch(err){/* a pessoa fechou o menu */}}
 function openChat(k){chatId=k;ST.unread[k]=0;save();renderConv();renderChat();$("sheet").hidden=true}
 const BAIRROS={"Belém": ["Aeroporto", "Agulha", "Antônio Lemos", "Ariramba", "Aurá", "Barreiro", "Batista Campos", "Baía do Sol", "Benguí", "Bonfim", "Brasília", "Cabanagem", "Campina", "Campina de Icoaraci", "Canudos", "Carananduba", "Caruará", "Castanheira", "Chapéu Virado", "Cidade Velha", "Condor", "Coqueiro", "Cremação", "Cruzeiro", "Curió-Utinga", "Farol", "Fátima", "Guamá", "Guanabara", "Itaiteua", "Jurunas", "Mangueiras", "Mangueirão", "Maracacuera", "Maracajá", "Maracangalha", "Marahú", "Marambaia", "Marco", "Miramar", "Murubira", "Natal do Murubira", "Nazaré", "Paracuri", "Paraíso", "Parque Guajará", "Parque Verde", "Pedreira", "Ponta Grossa", "Porto Arthur", "Praia Grande", "Pratinha", "Reduto", "Sacramenta", "Souza", "Sucurijuquara", "São Brás", "São Clemente", "São Francisco", "São João do Outeiro", "Tapanã", "Telégrafo", "Tenoné", "Terra Firme", "Umarizal", "Una", "Universitário", "Val-de-Cans", "Vila", "Água Boa", "Águas Lindas", "Águas Negras"], "Ananindeua": ["40 Horas", "Atalaia", "Aurá", "Centro", "Cidade Nova", "Coqueiro", "Curuçambá", "Distrito Industrial", "Dom Bosco", "Guanabara", "Heliolândia", "Icuí-Guajará", "Icuí-Laranjeira", "Jaderlândia", "Jiboia Branca", "Júlia Sefer", "Maguari", "PAAR", "Providência", "Águas Brancas", "Águas Lindas"]};
 const FB_CONFIG={apiKey:"AIzaSyDCf6-OBmecbxi3NRDLjIK8nYOLpz0x8mA",authDomain:"rolezinhos-1d5b0.firebaseapp.com",projectId:"rolezinhos-1d5b0",storageBucket:"rolezinhos-1d5b0.firebasestorage.app",messagingSenderId:"279622683758",appId:"1:279622683758:web:a84c5b57dd403e822aea7f"}; // projeto Firebase "rolezinhos" (plano Spark). A chave de API web é pública por design; a proteção vem do login e das regras
@@ -1560,7 +1567,7 @@ function renderExplorar(){
   $("xdots").innerHTML=cards.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
   renderHoje();
 }
-const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour","avisar","nshare"];
+const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour","avisar","nshare","convadd","convite"];
 $("phone").addEventListener("click",ev=>{
   const t=ev.target.closest(KEYS.map(k=>`[data-${k}]`).join(","))||(ev.target.id==="sheet"?ev.target:null);
   if(!t)return;
@@ -1612,6 +1619,8 @@ $("phone").addEventListener("click",ev=>{
   if(has("texample")){tour={on:true,step:4,int:new Set(["turismo"]),tempo:"dia",modo:"walking",sel:new Set([1,3,4,5,6,7,8,9,2])};renderSearch();return top()}
   if(has("treset")){tour=newTour(true);renderSearch();return top()}
   if(has("rmph")){pendPh=null;return updPrev()}
+  if(has("convadd"))return convAdd();
+  if(has("convite"))return convidar();
   if(D.avisar)return avisar(byId(+D.avisar));
   if(D.nshare)return nshare(byId(+D.nshare));
   if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
