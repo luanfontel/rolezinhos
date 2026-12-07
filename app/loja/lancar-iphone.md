@@ -6,7 +6,7 @@ O projeto iOS já está pronto em `app/ios` (pacote `br.com.rolebelem.app`, vers
 - https://developer.apple.com/programs/ (US$ 99 por ano). A aprovação pode levar de algumas horas a dias.
 - Em https://appstoreconnect.apple.com, aceite os acordos (inclusive o de apps gratuitos).
 
-## 2. No Mac (Xcode, Node e CocoaPods)
+## 2. No Mac (Xcode e Node)
 ```
 git clone https://github.com/luanfontel/rolezinhos.git
 cd rolezinhos
@@ -17,6 +17,8 @@ python3 montar_app.py
 npx cap sync ios
 npx cap open ios
 ```
+O projeto iOS usa **Swift Package Manager** (não precisa de CocoaPods). Se `npx cap add ios --packagemanager SPM` disser que falta CocoaPods, é um bug do Capacitor 7.6 (compara "spm" com "SPM"); o projeto já está criado, basta `npx cap sync ios`. Versão mínima: iOS 15 (o Xcode 27 não aceita menos).
+
 No Xcode: clique no projeto **App** > aba **Signing & Capabilities** > marque "Automatically manage signing" e escolha seu **Team**. O Bundle Identifier deve ficar `br.com.rolebelem.app`.
 
 ## 3. Criar o app na App Store Connect
