@@ -1199,6 +1199,40 @@
    "link_status": 200,
    "ultima_verificacao": "2026-12-03",
    "observacoes": null
+  },
+  {
+   "id": "src054",
+   "nome": "Corridinhas",
+   "municipio": "Belém",
+   "categoria": "PORTAL_EVENTOS",
+   "instagram": null,
+   "site": "https://www.corridinhas.com.br/corridas/cidade/belem",
+   "descricao": "Calendário de corridas de rua em Belém",
+   "tipos_conteudo": [
+    "Corridas de rua e caminhadas"
+   ],
+   "fonte_oficial": false,
+   "status": "ativo",
+   "link_status": 200,
+   "ultima_verificacao": "2026-12-07",
+   "observacoes": "adicionada a pedido do dono em 07/12/2026"
+  },
+  {
+   "id": "src055",
+   "nome": "ChipBelém",
+   "municipio": "Belém",
+   "categoria": "PORTAL_EVENTOS",
+   "instagram": null,
+   "site": "https://www.chipbelem.com.br/",
+   "descricao": "Cronometragem e inscrições de corridas em Belém (via Central da Corrida)",
+   "tipos_conteudo": [
+    "Corridas de rua e caminhadas"
+   ],
+   "fonte_oficial": false,
+   "status": "ativo",
+   "link_status": 200,
+   "ultima_verificacao": "2026-12-07",
+   "observacoes": "adicionada a pedido do dono em 07/12/2026"
   }
  ],
  "modelo_evento": [
