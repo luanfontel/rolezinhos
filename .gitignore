@@ -9,3 +9,7 @@ app/android/build/
 app/android/app/build/
 app/android/local.properties
 app/ios/App/Pods/
+
+app/chaves/
+*.jks
+*.keystore
