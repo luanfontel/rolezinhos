@@ -32,8 +32,8 @@ Xcode: escolha "Any iOS Device (arm64)" > menu **Product > Archive** > **Distrib
 
 ## 5. TestFlight e revisão
 - Teste primeiro no TestFlight (interno, sem revisão). Depois, em "Versão do app", escolha a compilação e envie para revisão.
-- **Notas para o revisor** (a Apple costuma recusar app que é só um site, regra 4.2): explique que o app tem localização com mapa de rolês próximos, conta com login e exclusão, favoritos, check-ins, convites e modo viagem, e que o login é opcional (o conteúdo abre sem conta). Se pedirem login, crie uma conta de teste e coloque @usuário e senha nas notas.
-- Se a revisão recusar pela 4.2, as respostas mais fortes são recursos nativos (por exemplo notificações de rolês e compartilhamento nativo). Posso implementar se acontecer.
+- **Notas para o revisor** (a Apple costuma recusar app que é só um site, regra 4.2): explique que o app tem localização com mapa de rolês próximos, aviso por notificação antes do evento (tela do evento > "Me avise antes de começar"), compartilhamento pelo menu do iPhone, vibração ao favoritar e fazer check-in, conta com login e exclusão, favoritos, check-ins, convites e modo viagem, e que o login é opcional (o conteúdo abre sem conta). Se pedirem login, crie uma conta de teste e coloque @usuário e senha nas notas.
+- Recursos nativos já ligados (plugins `@capacitor/local-notifications`, `@capacitor/share` e `@capacitor/haptics`): por isso o passo 2 usa `npm install` (não `npm ci`), que atualiza o `package-lock.json`; faça commit dele depois.
 
 ## Atualizações
 Mude `MARKETING_VERSION` e `CURRENT_PROJECT_VERSION` (sempre maior) a cada envio, rode `python3 montar_app.py` e `npx cap sync ios` antes do Archive.

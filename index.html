@@ -1042,6 +1042,28 @@ function icsOf(e){const S=evSpan(e),x=t=>String(t).replace(/\\/g,"\\\\").replace
 async function saveIcs(e){const data=icsOf(e),name=("role-"+nrm(e.t).replace(/[^a-z0-9]+/g,"-").slice(0,40)+".ics").replace(/-+\.ics$/,".ics");
   try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:name,data:new Blob([data],{type:"text/calendar"})});toast("Lembrete salvo. Abra o arquivo pra adicionar à agenda.");return}}catch(err){if(err&&/declin|cancel|dismiss/i.test(String(err.code||err.message)))return}
   const u=URL.createObjectURL(new Blob([data],{type:"text/calendar;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast("Abrindo na agenda do celular…")}
+/* Recursos do celular, só dentro do app (Capacitor): aviso por notificação, compartilhar pelo menu do sistema e vibração leve. No site, NAT é null e nada disso aparece (o compartilhar usa navigator.share se existir). */
+const NAT=(()=>{try{const C=window.Capacitor;return C&&C.isNativePlatform&&C.isNativePlatform()?(C.Plugins||{}):null}catch(e){return null}})();
+const vibra=()=>{try{const H=NAT&&NAT.Haptics;if(H)H.impact({style:"LIGHT"}).catch(()=>{})}catch(e){}};
+const podeAvisar=()=>!!(NAT&&NAT.LocalNotifications);
+const podeShare=()=>!!((NAT&&NAT.Share)||navigator.share);
+const avisoId=e=>(Math.abs(+e.id|0)%2000000000)||1;
+const temAviso=e=>!!(ST.avisos&&ST.avisos[e.id]>Date.now());
+async function avisar(e){const L=NAT&&NAT.LocalNotifications;if(!L||!e)return;
+  try{
+    if(temAviso(e)){await L.cancel({notifications:[{id:avisoId(e)}]});delete ST.avisos[e.id];save();vibra();toast("Aviso cancelado.");return openEv(e.id)}
+    const hm=evHM(e),p=v=>String(v).padStart(2,"0"),ini=new Date(`${evDate(e)}T${hm?p(hm[0])+":"+p(hm[1]):"10:00"}:00`),quando=new Date(hm?ini.getTime()-2*36e5:ini.getTime());
+    if(quando.getTime()<=Date.now())return toast(hm&&ini.getTime()>Date.now()?"Falta menos de 2 horas: já é quase hora!":"Esse rolê já começou.");
+    let pm=await L.checkPermissions();if(pm.display!=="granted")pm=await L.requestPermissions();
+    if(pm.display!=="granted")return toast("Libere as notificações do Rolê Belém nos Ajustes do celular.");
+    await L.schedule({notifications:[{id:avisoId(e),title:"Daqui a pouco: "+e.t,body:[hm?"Começa às "+e.hora:"É hoje!",e.lugar].filter(Boolean).join(" · "),schedule:{at:quando,allowWhileIdle:true},extra:{ev:e.id}}]});
+    ST.avisos=ST.avisos||{};ST.avisos[e.id]=quando.getTime();save();vibra();
+    toast(hm?"Combinado! Te aviso 2 horas antes.":"Combinado! Te aviso às 10h do dia.");openEv(e.id)
+  }catch(err){console.warn("aviso:",err&&err.message||err);toast("Não deu pra agendar o aviso agora.")}}
+async function nshare(e){if(!e)return;const txt=shareText(e);
+  try{if(NAT&&NAT.Share)await NAT.Share.share({title:e.t,text:txt,dialogTitle:"Compartilhar rolê"});else if(navigator.share)await navigator.share({title:e.t,text:txt});else return copy(e.id);vibra()}
+  catch(err){/* a pessoa fechou o menu: nada a fazer */}}
+if(NAT&&NAT.LocalNotifications){try{NAT.LocalNotifications.addListener("localNotificationActionPerformed",a=>{const id=a&&a.notification&&a.notification.extra&&a.notification.extra.ev;if(id!=null&&byId(+id))setTimeout(()=>openEv(+id),300)})}catch(e){}}
 function openChat(k){chatId=k;ST.unread[k]=0;save();renderConv();renderChat();$("sheet").hidden=true}
 const BAIRROS={"Belém": ["Aeroporto", "Agulha", "Antônio Lemos", "Ariramba", "Aurá", "Barreiro", "Batista Campos", "Baía do Sol", "Benguí", "Bonfim", "Brasília", "Cabanagem", "Campina", "Campina de Icoaraci", "Canudos", "Carananduba", "Caruará", "Castanheira", "Chapéu Virado", "Cidade Velha", "Condor", "Coqueiro", "Cremação", "Cruzeiro", "Curió-Utinga", "Farol", "Fátima", "Guamá", "Guanabara", "Itaiteua", "Jurunas", "Mangueiras", "Mangueirão", "Maracacuera", "Maracajá", "Maracangalha", "Marahú", "Marambaia", "Marco", "Miramar", "Murubira", "Natal do Murubira", "Nazaré", "Paracuri", "Paraíso", "Parque Guajará", "Parque Verde", "Pedreira", "Ponta Grossa", "Porto Arthur", "Praia Grande", "Pratinha", "Reduto", "Sacramenta", "Souza", "Sucurijuquara", "São Brás", "São Clemente", "São Francisco", "São João do Outeiro", "Tapanã", "Telégrafo", "Tenoné", "Terra Firme", "Umarizal", "Una", "Universitário", "Val-de-Cans", "Vila", "Água Boa", "Águas Lindas", "Águas Negras"], "Ananindeua": ["40 Horas", "Atalaia", "Aurá", "Centro", "Cidade Nova", "Coqueiro", "Curuçambá", "Distrito Industrial", "Dom Bosco", "Guanabara", "Heliolândia", "Icuí-Guajará", "Icuí-Laranjeira", "Jaderlândia", "Jiboia Branca", "Júlia Sefer", "Maguari", "PAAR", "Providência", "Águas Brancas", "Águas Lindas"]};
 const FB_CONFIG={apiKey:"AIzaSyDCf6-OBmecbxi3NRDLjIK8nYOLpz0x8mA",authDomain:"rolezinhos-1d5b0.firebaseapp.com",projectId:"rolezinhos-1d5b0",storageBucket:"rolezinhos-1d5b0.firebasestorage.app",messagingSenderId:"279622683758",appId:"1:279622683758:web:a84c5b57dd403e822aea7f"}; // projeto Firebase "rolezinhos" (plano Spark). A chave de API web é pública por design; a proteção vem do login e das regras
@@ -1307,8 +1329,8 @@ function openEv(id){
   }
   sh.innerHTML=`<div class="panel" role="dialog" aria-label="${esc(e.t)}"><div style="position:relative">${art(e)}${p&&p[3]?`<a class="credit" href="${esc(p[3])}" target="_blank" rel="noopener">Foto: ${esc(p[1])} · ${esc(p[2])}</a>`:""}<button class="close" data-close aria-label="Fechar">×</button></div><div class="body"><h4>${esc(e.t)}</h4><span class="sub">${esc(CATS[e.cat].n)}${e.g?" · "+esc(e.g):""}${R.length?` · ${avg.toFixed(1).replace(".",",")} ★`:""}</span>
   <dl class="facts"><dt>Quando</dt><dd>${esc(e.dia)}${e.data?"":""}, ${esc(e.hora)}</dd><dt>Onde</dt><dd><a class="addr" href="${mapsUrl(e)}" target="_blank" rel="noopener">${IC.pin}<span>${esc(e.lugar)}, ${esc(e.bairro)}<small>Abrir no Google Maps</small></span></a></dd><dt>Valor</dt><dd>${esc(e.preco)}</dd></dl><p style="margin:0">${esc(e.d)}</p>${e.fonte?`<a class="addr" style="margin-top:8px" href="${esc(e.fonte)}" target="_blank" rel="noopener">${IC.copy}<span>Ver divulgação${e.fonteNome?" em "+esc(e.fonteNome):""}</span></a>`:""}
-  <div class="share"><div class="acts"><button class="btn main" data-share="${e.id}">${IC.friend}Compartilhar com amigo</button><a class="ibtn wa" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp">${IC.wa}</a><button class="ibtn" data-copy="${e.id}" aria-label="Copiar link">${IC.copy}</button></div><span class="outlbl">Fora do app: WhatsApp ou copiar link</span></div>
-  <div class="acts"><button class="btn" data-fav="${e.id}">${fav.has(e.id)?"Favoritado ♥":"Favoritar ♡"}</button><button class="btn${ST.checkins[e.id]?" done":""}" data-checkin="${e.id}">${IC.check}${ST.checkins[e.id]?"Check-in feito":"Check-in"}</button></div>${ST.checkins[e.id]?`<p class="note" style="text-align:right">Você fez check-in em ${fmt(ST.checkins[e.id])}</p>`:""}
+  <div class="share"><div class="acts"><button class="btn main" data-share="${e.id}">${IC.friend}Compartilhar com amigo</button><a class="ibtn wa" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp">${IC.wa}</a><button class="ibtn" data-copy="${e.id}" aria-label="Copiar link">${IC.copy}</button>${podeShare()?`<button class="ibtn" data-nshare="${e.id}" aria-label="Compartilhar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>`:""}</div><span class="outlbl">Fora do app: WhatsApp, copiar link${podeShare()?" ou outros apps":""}</span></div>
+  <div class="acts"><button class="btn" data-fav="${e.id}">${fav.has(e.id)?"Favoritado ♥":"Favoritar ♡"}</button><button class="btn${ST.checkins[e.id]?" done":""}" data-checkin="${e.id}">${IC.check}${ST.checkins[e.id]?"Check-in feito":"Check-in"}</button></div>${podeAvisar()?`<div class="acts"><button class="btn${temAviso(e)?" done":""}" data-avisar="${e.id}">${temAviso(e)?"🔔 Aviso marcado (toque pra cancelar)":"🔔 Me avise antes de começar"}</button></div>`:""}${ST.checkins[e.id]?`<p class="note" style="text-align:right">Você fez check-in em ${fmt(ST.checkins[e.id])}</p>`:""}
   <div class="sec"><h3>Avaliações <small>${esc(e.lugar)}</small></h3>${R.length?`<div class="avg">${stars(avg)} ${avg.toFixed(1).replace(".",",")} <span class="sub">(${R.length})</span></div>`:`<p class="note">Ninguém avaliou ainda. Seja o primeiro!</p>`}
   <h3 style="margin-top:16px">Sua avaliação</h3>${mineBlock}
   ${R.filter(r=>r.c).map(r=>`<div class="rv${r.u==="me"?" mine":""}"><header>${av(r.u,"sm")}${r.u==="me"?"Você":esc(FR[r.u].n)}${stars(r.s)}</header><p>${esc(r.c)}</p>${r.ph?`<img src="${r.ph}" alt="Foto do comentário">`:""}</div>`).join("")}</div></div></div>`;
@@ -1540,13 +1562,13 @@ function renderExplorar(){
   $("xdots").innerHTML=cards.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
   renderHoje();
 }
-const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour"];
+const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour","avisar","nshare"];
 $("phone").addEventListener("click",ev=>{
   const t=ev.target.closest(KEYS.map(k=>`[data-${k}]`).join(","))||(ev.target.id==="sheet"?ev.target:null);
   if(!t)return;
   const D=t.dataset,top=()=>{$("scroller").scrollTop=0},has=k=>D[k]!==undefined;
   if(t.id==="sheet"||has("close")){$("sheet").hidden=true;editing=false;return}
-  if(D.fav){const id=+D.fav;fav.has(id)?fav.delete(id):fav.add(id);save();renderHome();renderSearch();renderFav();if(tab==="perfil")renderPerfil();if(!$("sheet").hidden)openEv(id);return}
+  if(D.fav){const id=+D.fav;fav.has(id)?fav.delete(id):fav.add(id);vibra();save();renderHome();renderSearch();renderFav();if(tab==="perfil")renderPerfil();if(!$("sheet").hidden)openEv(id);return}
   if(D.open){editing=false;pendPh=undefined;return openEv(+D.open)}
   if(D.go)return go(D.go);
   if(has("goperfil")){$("sheet").hidden=true;return go("perfil")}
@@ -1592,7 +1614,9 @@ $("phone").addEventListener("click",ev=>{
   if(has("texample")){tour={on:true,step:4,int:new Set(["turismo"]),tempo:"dia",modo:"walking",sel:new Set([1,3,4,5,6,7,8,9,2])};renderSearch();return top()}
   if(has("treset")){tour=newTour(true);renderSearch();return top()}
   if(has("rmph")){pendPh=null;return updPrev()}
-  if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
+  if(D.avisar)return avisar(byId(+D.avisar));
+  if(D.nshare)return nshare(byId(+D.nshare));
+  if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
   if(D.ans){const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}step++;renderSearch();return top()}
   if(has("back")){step=Math.max(0,step-1);return renderSearch()}
   if(has("skip")){delete ans[qlist()[step].k];step++;renderSearch();return top()}

@@ -23,6 +23,9 @@ Para a Play Store é preciso um pacote assinado (`bundleRelease`) com chave pró
 ## iPhone
 Só num Mac com Xcode: `cd app && npx cap open ios`, escolha a equipe (Apple Developer) e gere. Ícones e splash saem de `icones.py`.
 
+## Recursos do celular
+Só dentro do app (no site não aparecem): botão "Me avise antes de começar" na tela do evento (notificação local 2 h antes, ou às 10h se o evento não tem hora; o aviso fica só no aparelho, em `ST.avisos`), botão de compartilhar pelo menu do sistema e vibração leve ao favoritar e fazer check-in. Código no bloco `NAT` de `fonte/roles-em-belem.html`.
+
 ## Limites conhecidos
 - O login do Google não abre dentro do app (o botão fica escondido); entra com @usuário e senha.
 - O seletor de contatos do navegador não existe no app; a busca de amigos por número digitado funciona.
