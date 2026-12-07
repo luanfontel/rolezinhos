@@ -42,6 +42,8 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
   - Texto e preço: `nrm()` normaliza texto; `esc()` escapa HTML; `entrada(preco)` lê o valor da entrada; `CONSUMO=30`.
   - Busca: `parseQ` e `nearEv` (se não tiver hoje, mostra os próximos dias); `byDay` agrupa por Hoje/Amanhã/...
   - Explorar: faixas de preço em `TIERS` ($ verde até 💎 Exclusivo).
+  - Sem filtro de valor (pedido do dono, 07/12/2026): nenhuma pergunta "quanto quer gastar" na busca nem no "Explore a cidade", e sem o filtro rápido "Entrada grátis". Toda lista ordena do mais barato pro mais caro (`freeFirst`, dentro de cada dia); "Valor a confirmar" fica no fim.
+  - Buscar rolê: escolhendo Entretenimento, a pergunta seguinte é o gênero musical (`k:"gen"`, `so:"Entretenimento"`; `qlist()` só mostra a pergunta nesse caso). O gênero sai do texto do evento pelas regex em `GEN` (`genOk`); sem resultado, cai pros outros rolês de entretenimento.
   - Convites: `renderChat`. Só convite com 👍/👎 e lembrete (.ics / Google Agenda). Os contatos são simulados.
 - **Modo viagem:** `renderTur` tem 3 roteiros (`GASTRO`, `HIST`, quiz `NQ` da noite com `NOITE_LGBT`). Notas do Google conferidas em 03/12/2026; atualize as notas quando mexer.
 - **Sexo e orientação:** opcionais, ficam em `ST.priv` só no aparelho (não vão pro Firestore nem pro perfil público). Orientação LGBT pula a pergunta da cena no quiz da noite.

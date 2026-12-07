@@ -645,14 +645,14 @@ const STAR0='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 const QS=[
 {k:"tur",q:"Quando você quer sair?",o:[["Dia","Manhã e começo da tarde","sun","#e0a000"],["Tarde","Fim de tarde e pôr do sol","sunset","#e07b00"],["Noite","Show, bar e festa","moon","#5b1670"]]},
 {k:"int",q:"Que tipo de rolê?",o:[["Entretenimento","Festas, shows, festivais de música e rolês de rua","loud","#d6336c"],["História e cultura","Museus, monumentos e galerias de arte","roof","#0c8599"],["Natureza","Pedal no Utinga, Combu, parques e trilhas","calm","#1f9d55"],["Compras","Brechós, feirinhas e mercados","bag","#7048e8"],["Gastronomia","Festivais gastronômicos e feiras de comida","food","#e07b00"],["Artesanato","Aprender cerâmica, pintura, música","any","#1c7ed6"],["Jogar","Card games, board games, torneios e games","any","#2b8a3e"],["Treinar","Academia, corrida de rua e esporte","any","#c2255c"]]},
-{k:"gasto",q:"Quanto você quer gastar em média?",sub:"Somamos a entrada do lugar + R$ 30 de consumo",o:[["Até R$ 30","Entrada franca + consumo","free","#1f9d55"],["Até R$ 60","","free","#1c7ed6"],["Até R$ 100","","free","#7048e8"],["Até R$ 150","","free","#5b1670"],["Tanto faz","Qualquer valor","any","#6f5876"]]},
+{k:"gen",so:"Entretenimento",q:"Que gênero musical você quer ouvir?",sub:"Mostramos primeiro os rolês mais baratos",o:[["Eletrônica","Festa, DJ, techno e house","loud","#7048e8"],["Pagode e samba","Roda de samba e pagode","loud","#e07b00"],["Rock","Rock, metal e indie","loud","#5b1670"],["MPB e pop","MPB, pop e acústico","loud","#1c7ed6"],["Funk e rap","Funk, rap, hip-hop e trap","loud","#c2255c"],["Brega e aparelhagem","Brega, tecnobrega e melody","loud","#d6336c"],["Reggae","Reggae e dub","loud","#1f9d55"],["Sertanejo e forró","Sertanejo, forró e piseiro","loud","#b07000"],["Carimbó e regional","Carimbó e música da Amazônia","loud","#0c8599"],["Tanto faz","Qualquer gênero","any","#6f5876"]]},
 {k:"sit",q:"Lugar pra sentar ou rolê em pé?",o:[["Lugar pra sentar","Mesa, cadeira ou banco","chair","#1c7ed6"],["Rolê em pé","Pista, roda, feira ou trilha","stand","#7048e8"]]}];
 const CONSUMO=30;
 const entrada=pr=>{const t=nrm(pr);if(!t)return null;if(/^(gratis|gratuit|entrada franca|entrada gratuita|free)/.test(t))return 0;for(const m of t.matchAll(/r\$\s*(\d+(?:\.\d{3})*(?:,\d+)?)/g)){if(/(chopp?|cerveja|drinks?|doses?|balde|combo|petiscos?|long ?neck)\s*(a partir de|por|de)?\s*$/.test(t.slice(Math.max(0,m.index-28),m.index)))continue;return parseFloat(m[1].replace(/\./g,"").replace(",","."))}return null};
 const custo=pr=>{const v=entrada(pr);return v==null?null:v+CONSUMO};
 const brl=v=>"R$ "+(Math.round(v*100)/100).toFixed(v%1?2:0).replace(".",",");
 const custoTxt=pr=>{const v=entrada(pr);return v==null?"Valor a confirmar":v===0?`~${brl(CONSUMO)} · entrada franca + consumo`:`~${brl(v+CONSUMO)} · entrada ${brl(v)} + ${brl(CONSUMO)} de consumo`};
-const BMAX={"Até R$ 30":30,"Até R$ 60":60,"Até R$ 100":100,"Até R$ 150":150};
+const GEN={"Eletrônica":/eletronic|\btechno\b|\bhouse\b|\brave\b|\bdj\b|psytrance|\btrance/,"Pagode e samba":/pagode|samba|chorinho|\bchoro\b/,"Rock":/\brock|metal|punk|grunge|\bindie|pink floyd|beatles/,"MPB e pop":/\bmpb\b|\bpop\b|bossa|acustic|voz e violao/,"Funk e rap":/\bfunk|\brap\b|hip.?hop|\btrap\b/,"Brega e aparelhagem":/brega|aparelhagem|melody/,"Reggae":/reggae|\bdub\b/,"Sertanejo e forró":/sertanej|forro|piseiro|arrocha/,"Carimbó e regional":/carimbo|guitarrada|lundu|boi bumba|marabaixo|musica da amazonia/};
 const tx2=e=>nrm([e.t,e.g,e.d,e.lugar].join(" "));
 const INTE={"Entretenimento":e=>["musica","festival"].includes(e.cat)||/festa|show|baiuca|balada|\bdj\b|carimbo|pagode|samba|rock|brega|aparelhagem|bloco|karaok|stand.?up|arraia|rave|baile/.test(tx2(e)),
 "História e cultura":e=>e.cat==="cultura"||/museu|monumento|galeria|exposic|historia|patrimon|acervo|teatro|cinema|visita guiada|arte/.test(tx2(e)),
@@ -666,13 +666,13 @@ const PINT={"Entretenimento":p=>p.tags.includes("noite"),"História e cultura":p
 const LINT={"Entretenimento":["Música ao vivo","Festival","Dança","Bar","Festas","Shows"],"História e cultura":["Exposição","Teatro","Cinema","Cultura"],"Natureza":["Natureza","Caminhada","Ciclismo","Corrida","Trilha","Passeio de barco","Ecoturismo"],"Treinar":["Academia","Esporte","Corrida"],"Compras":["Feira","Artesanato"],"Gastronomia":["Gastronomia"],"Artesanato":["Artesanato"],"Jogar":["TCG","Card games","Jogos de tabuleiro","Pokémon TCG","Yu-Gi-Oh!","Jogos","Lan house","Videogame"]};
 const turOk=e=>!ans.tur||(ans.tur==="Dia"?"Manhã":ans.tur)===e.tur;
 const sitOk=e=>!ans.sit||e.sit==="a"||(ans.sit==="Rolê em pé"?"p":"s")===e.sit;
-const budOk=v=>ans.gasto==null||ans.gasto==="Tanto faz"||(v!=null&&v<=BMAX[ans.gasto]);
+const genOk=e=>!ans.gen||ans.gen==="Tanto faz"||ans.int!=="Entretenimento"||!GEN[ans.gen]||GEN[ans.gen].test(nrm([e.t,e.g,e.d,e.mus].join(" ")));
 const freeFirst=(a,c)=>((a.v===CONSUMO?0:1)-(c.v===CONSUMO?0:1))||((a.v??1e9)-(c.v??1e9));
 const calmo=()=>false;
-const qlist=()=>QS;
+const qlist=()=>QS.filter(q=>!q.so||ans.int===q.so);
 const txt=e=>[e.t,e.g,e.d].join(" ");
 const CALM={"Oficina de artesanato":e=>e.cat==="oficina","Jogos e Pokémon TCG":e=>e.cat==="geek"&&/pok[eé]mon|tcg|carta|jogo|board|tabuleiro/i.test(txt(e)),"Cinema":e=>/cinema|cine |filme|mostra de cinema/i.test(txt(e)),"Teatro e dança":e=>/teatro|pe[çc]a|musical|bal[eé]|dan[çc]a|espet[aá]culo|quebra-nozes/i.test(e.g+" "+e.t)&&!/cinema/i.test(e.g),"Natureza e passeio":e=>e.cat==="manha"||e.cat==="feira","Tanto faz":()=>true};
-const QF=[["perto","Lugares próximos","pin"],["acess","Acessíveis","acess"],["fechado","Ambiente fechado","roof"],["gratis","Entrada grátis","free"]];
+const QF=[["perto","Lugares próximos","pin"],["acess","Acessíveis","acess"],["fechado","Ambiente fechado","roof"]];
 let pfs="todos",pall=false,dsel=0,step=0,ans={},qf=new Set(),cat=null,cur=null,editing=false,chatId=null,typing=null,tab="inicio",ptab="fav",pendPh,amRes=null;
 
 const DEF={fav:[2,7,12,15],profile:null,rev:{},checkins:{},unread:{},chats:{bia:[],rafa:[],ju:[],grupo:[]}};
@@ -960,25 +960,25 @@ function renderSearch(){
     return;
   }
   const I=ans.int,cv=e=>custo(e.preco);
-  const run=POOL=>{const r=POOL.filter(e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat)).map(e=>({e,v:cv(e)}));
-    let R=r.filter(x=>budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||(evDest(c.e)-evDest(a.e))||freeFirst(a,c)),near="";
-    if(!R.length){const base=e=>[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat),steps=[["sit",e=>(!I||INTE[I](e))&&turOk(e)&&base(e),1],["tur",e=>(!I||INTE[I](e))&&base(e),1],["gasto",e=>(!I||INTE[I](e))&&base(e),0],["int",e=>base(e),0]];
-      for(const [k,f,b] of steps){const c=POOL.filter(f).map(e=>({e,v:cv(e)})).filter(x=>!b||budOk(x.v)).sort((a,c)=>(a.e.off-c.e.off)||(evDest(c.e)-evDest(a.e))||freeFirst(a,c));if(c.length){R=c.slice(0,12);near={sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",gasto:"Dentro desse valor não tem. Os mais próximos:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
+  const run=POOL=>{const r=POOL.filter(e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&genOk(e)&&[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat)).map(e=>({e,v:cv(e)}));
+    let R=r.sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c)||(evDest(c.e)-evDest(a.e))),near="";
+    if(!R.length){const base=e=>[...qf].every(k=>QTEST[k](e))&&(!cat||e.cat===cat),steps=[["gen",e=>(!I||INTE[I](e))&&turOk(e)&&sitOk(e)&&base(e)],["sit",e=>(!I||INTE[I](e))&&turOk(e)&&base(e)],["tur",e=>(!I||INTE[I](e))&&base(e)],["int",e=>base(e)]];
+      for(const [k,f] of steps){const c=POOL.filter(f).map(e=>({e,v:cv(e)})).sort((a,c)=>(a.e.off-c.e.off)||freeFirst(a,c)||(evDest(c.e)-evDest(a.e)));if(c.length){R=c.slice(0,12);near={gen:"Desse gênero não tem na agenda agora. Outros rolês de entretenimento:",sit:"Sem essa opção de lugar, mas no mesmo estilo:",tur:"Nesse horário não tem. Os mais próximos em outros horários:",int:"Nada desse tipo na agenda agora. Outros rolês próximos:"}[k];break}}}
     return{r,R,near}};
   let {r,R,near}=run(EV);
   // Sem rolê na cidade escolhida: entrega os mais próximos das cidades vizinhas, dentro do mesmo filtro
   if(!R.length&&ST.cidade){const o=run(nearOther());if(o.R.length){r=o.r;R=o.R;near=`Não tem rolê em ${esc(ST.cidade)} com esse filtro. Eventos próximos, das cidades vizinhas:`}}
-  const U=ans.gasto&&ans.gasto!=="Tanto faz"?r.filter(x=>x.v==null).sort((a,c)=>evDest(c.e)-evDest(a.e)):[];
+  const U=[];
   const night=ans.tur==="Noite",okQ=pr=>!qf.has("gratis")||entrada(pr)===0;
   const P=cat?[]:[...PL.filter(p=>cidadeOK("Belém")&&(!I||PINT[I](p))&&(!night||p.tags.includes("noite")||p.fim)&&okQ(p.preco)).map(p=>({p,v:custo(p.preco)})),
     ...LOC.filter(l=>LSHOW(l)&&cityLoc(l)&&l.uso==="visita"&&(!I||l.tipos_de_role.some(t=>LINT[I].includes(t)))&&(!night||l.tipos_de_role.some(t=>["Música ao vivo","Gastronomia"].includes(t)))&&(!qf.has("gratis")||l.entrada_gratuita===true)).map(l=>({l,v:l.entrada_gratuita===true?CONSUMO:null}))]
-    .filter(x=>budOk(x.v)||(x.v==null&&(!ans.gasto||ans.gasto==="Tanto faz"))).sort((a,b)=>(I==="Jogar"?(!!b.l&&lDest(b.l))-(!!a.l&&lDest(a.l)):0)||freeFirst(a,b));
+    .sort((a,b)=>(I==="Jogar"?(!!b.l&&lDest(b.l))-(!!a.l&&lDest(a.l)):0)||freeFirst(a,b));
   const cost=v=>`<span class="${v===CONSUMO?"m":""}">${v==null?"Valor a confirmar":v===CONSUMO?"Entrada franca":"~"+brl(v)+" com consumo"}</span>`;
   const evI=({e,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)||(e.km!=null?" · "+String(e.km).replace(".",",")+" km":"")}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${evDest(e)?`<span class="m">Destaque TCG</span>`:""}${cost(v)}${v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}${e.acess?"<span>Acessível</span>":""}${e.fechado?"<span>Fechado</span>":""}</span></span>${heart(e)}</button>`;
   const plI=x=>x.p?`<button class="item tour" data-pl="${x.p.id}">${plArt(x.p,"thumb")}<span class="txt"><strong>${esc(x.p.n)}</strong><span class="sub">${esc(x.p.b)} · ${esc(TIPO[x.p.tipo])}</span><span class="when">${esc(x.p.h)}</span><span class="badges">${cost(x.v)}${x.v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}</span></span></button>`:lItem(x.l);
-  const got=QS.map(q=>ans[q.k]).filter(Boolean);
+  const got=qlist().map(q=>ans[q.k]).filter(Boolean);
   b.innerHTML=`<h2>Rolês pra você</h2><div class="ans">${got.length?got.map(a=>`<span>${esc(a)}</span>`).join(""):"<span>Sem preferências</span>"}</div><button class="redo" data-redo>Refazer perguntas</button>
-  <h3>${near?"Mais próximos do que você pediu":R.length+" "+(R.length===1?"rolê com data":"rolês com data")}</h3>${near?`<p class="note" style="margin:-4px 0 10px">${near}</p>`:""}${R.length?byDay(R,x=>x.e,evI,!near):`<div class="list"><div class="empty"><b>Nenhum rolê na agenda com essas respostas</b>Tente outro horário, valor ou tire um filtro.${qf.size?`<br><br><button class="btn" data-clearqf>Limpar filtro rápido</button>`:""}</div></div>`}
+  <h3>${near?"Mais próximos do que você pediu":R.length+" "+(R.length===1?"rolê com data":"rolês com data")}</h3>${near?`<p class="note" style="margin:-4px 0 10px">${near}</p>`:""}${R.length?byDay(R,x=>x.e,evI,!near):`<div class="list"><div class="empty"><b>Nenhum rolê na agenda com essas respostas</b>Tente outro horário, outro gênero ou tire um filtro.${qf.size?`<br><br><button class="btn" data-clearqf>Limpar filtro rápido</button>`:""}</div></div>`}
   ${P.length?`<h3>Lugares pra ir <small>${P.length}</small></h3><div class="list">${P.slice(0,12).map(plI).join("")}</div>`:""}
   ${U.length?`<h3>Valor a confirmar <small>${U.length}</small></h3><p class="note" style="margin:-4px 0 10px">Combinam com você, mas o preço ainda não foi divulgado.</p><div class="list">${U.slice(0,8).map(evI).join("")}</div>`:""}
   <h3 style="margin-top:28px">Filtro rápido</h3><div class="chips">${QF.map(([k,l,i])=>`<button class="chip${qf.has(k)?" on":""}" data-qf="${k}">${IC[i]}${l}</button>`).join("")}</div><h3>Categoria</h3><div class="chips">${catChips("cat")}</div><p class="note" style="margin:14px 0 0">Valor médio = entrada + ${brl(CONSUMO)} de consumo. Entrada franca aparece primeiro.</p>`;
@@ -1530,7 +1530,7 @@ function gostosBody(){
 }
 /* ---------- Rolê de hoje (tela inicial) ---------- */
 const HQ=[["bar","🍻","Quero tomar uma!",["bar"]],["jogo","🃏","Quero jogar!",["tcg","tab","vid"]],["nat","🌿","Quero natureza!",["iga","tri"]],["exe","🏃","Quero me exercitar!",["esp","tri"]],["com","🍔","Quero comer bem!",["res","caf","fei"]],["fes","🎉","Quero uma festa!",["fes","sho"]],["tra","📚","Programa tranquilo",["tra","ler","cin","mus","caf"]],["via","🏝️","Viajar pelas ilhas",["via","iga"]],["dif","🎲","Algo diferente",null],["sur","🤷","Me surpreenda!",null]];
-const HQ2=[{k:"gasto",h:"Quanto quer gastar hoje?",o:[["De graça!","🆓"],["Até R$ 30","💸"],["Até R$ 60","💵"],["Até R$ 100","💰"],["Até R$ 200","💳"],["Sem limite","🤑"]]},{k:"quando",h:"Quando quer sair?",o:[["Agora!","⚡"],["Hoje","📅"],["Amanhã","🌤️"],["Final de semana","🥳"],["Estou planejando","🗓️"]]}];
+const HQ2=[{k:"quando",h:"Quando quer sair?",o:[["Agora!","⚡"],["Hoje","📅"],["Amanhã","🌤️"],["Final de semana","🥳"],["Estou planejando","🗓️"]]}];
 const todayKey=()=>new Date().toDateString();
 function hojeState(){if(!ST.hoje||ST.hoje.day!==todayKey())ST.hoje={day:todayKey()};return ST.hoje}
 function renderHoje(){
@@ -1550,7 +1550,7 @@ function renderHoje(){
   if(H.quer==="via")R=R.filter(x=>/\bilha|barco|travessia|cotijuba|combu|mosqueiro|outeiro|on[çc]as|soure/i.test(tx(x.e)));
   if(H.quando==="Agora!")R=R.filter(x=>{const h=parseInt(x.e.hora);return isNaN(h)||h>=now-2});
   R=R.map(x=>({...x,v:entrada(x.e.preco)}));
-  const IN=R.filter(x=>x.v!=null&&(max==null||x.v<=max)).sort((a,c)=>(evDest(c.e)-evDest(a.e))||a.v-c.v||offOf(a.e)-offOf(c.e)),UP=max==null?[]:R.filter(x=>x.v!=null&&x.v>max).sort((a,c)=>(evDest(c.e)-evDest(a.e))||a.v-c.v),NV=R.filter(x=>x.v==null).sort((a,c)=>evDest(c.e)-evDest(a.e));
+  const IN=R.filter(x=>x.v!=null&&(max==null||x.v<=max)).sort((a,c)=>a.v-c.v||(evDest(c.e)-evDest(a.e))||offOf(a.e)-offOf(c.e)),UP=max==null?[]:R.filter(x=>x.v!=null&&x.v>max).sort((a,c)=>(evDest(c.e)-evDest(a.e))||a.v-c.v),NV=R.filter(x=>x.v==null).sort((a,c)=>evDest(c.e)-evDest(a.e));
   const P=H.quer==="via"?PL.filter(p=>p.tipo==="ilha").map(p=>({p,k:"via"})):(H.quando==="Agora!"||H.quando==="Hoje"||!H.quando)?lugares(ints,2):[];
   const lim=max==null?"":max===0?"de graça":"até "+brl(max);
   const leg=`<div class="tierleg">${TIERS.map(t=>`<span class="tier ${t[2]}">${t[1]} <small style="font-weight:600;opacity:.85">${t[3].replace("Até ","até ").replace("Acima de ","+")}</small></span>`).join("")}</div>`;
@@ -1558,7 +1558,7 @@ function renderHoje(){
   const upH=UP.length?`<h5>Passando um pouco do seu limite</h5><p class="note">Do mais barato pro mais caro</p><div class="list">${UP.slice(0,10).map(recItemP).join("")}</div>`:"";
   const nvH=NV.length?`<h5>Valor a confirmar</h5><p class="note">O preço ainda não foi divulgado</p><div class="list">${NV.slice(0,6).map(recItemP).join("")}</div>`:"";
   const plH=P.length?`<h5>Lugares pra ir</h5><div class="list">${P.map(plItem).join("")}</div>`:"";
-  el.innerHTML=`<div class="hoje">${head}<div class="ans">${["gasto","quando"].filter(k=>H[k]).map(k=>`<span>${esc(H[k])}</span>`).join("")}</div>${leg}${H.quer==="via"?`<p class="note" style="margin:6px 0 0">Passeios de barco e viagens pras ilhas ao redor de Belém. Toque pra ver como chegar, valor e dicas.</p>`+plH:""}${IN.length||UP.length||NV.length||P.length?inH+upH+nvH+(H.quer==="via"?"":plH):`<div class="empty" style="padding:18px 6px"><b>Nada assim na agenda real</b>Tente outro dia.</div>`}<button class="mini" data-hredo style="margin-top:8px">Recomeçar</button></div>`;
+  el.innerHTML=`<div class="hoje">${head}<div class="ans">${["quando"].filter(k=>H[k]).map(k=>`<span>${esc(H[k])}</span>`).join("")}</div>${leg}${H.quer==="via"?`<p class="note" style="margin:6px 0 0">Passeios de barco e viagens pras ilhas ao redor de Belém. Toque pra ver como chegar, valor e dicas.</p>`+plH:""}${IN.length||UP.length||NV.length||P.length?inH+upH+nvH+(H.quer==="via"?"":plH):`<div class="empty" style="padding:18px 6px"><b>Nada assim na agenda real</b>Tente outro dia.</div>`}<button class="mini" data-hredo style="margin-top:8px">Recomeçar</button></div>`;
 }
 
 /* ---------- Explorar: rolês fora da bolha ---------- */
