@@ -1050,6 +1050,8 @@ const podeAvisar=()=>!!(NAT&&NAT.LocalNotifications);
 const podeShare=()=>!!((NAT&&NAT.Share)||navigator.share);
 const avisoId=e=>(Math.abs(+e.id|0)%2000000000)||1;
 const temAviso=e=>!!(ST.avisos&&ST.avisos[e.id]>Date.now());
+const podeLembrar=()=>!!(NAT&&NAT.Lembretes);
+const temLembrete=e=>!!(ST.lembretes&&ST.lembretes[e.id]);
 async function avisar(e){const L=NAT&&NAT.LocalNotifications;if(!L||!e)return;
   try{
     if(temAviso(e)){await L.cancel({notifications:[{id:avisoId(e)}]});delete ST.avisos[e.id];save();vibra();toast("Aviso cancelado.");return openEv(e.id)}
@@ -1061,6 +1063,18 @@ async function avisar(e){const L=NAT&&NAT.LocalNotifications;if(!L||!e)return;
     ST.avisos=ST.avisos||{};ST.avisos[e.id]=quando.getTime();save();vibra();
     toast(hm?"Combinado! Te aviso 2 horas antes.":"Combinado! Te aviso às 10h do dia.");openEv(e.id)
   }catch(err){console.warn("aviso:",err&&err.message||err);toast("Não deu pra agendar o aviso agora.")}}
+/* Lembretes do iPhone: cria um item com data, local e alerta (plugin nativo do app, EventKit) */
+async function lembrar(e){const R=NAT&&NAT.Lembretes;if(!R||!e)return;
+  if(temLembrete(e))return toast("Esse rolê já está nos seus Lembretes.");
+  try{
+    const hm=evHM(e),p=v=>String(v).padStart(2,"0"),ini=new Date(`${evDate(e)}T${hm?p(hm[0])+":"+p(hm[1]):"10:00"}:00`);
+    if(ini.getTime()+12*36e5<Date.now())return toast("Esse rolê já passou.");
+    const al=hm?ini.getTime()-2*36e5:ini.getTime(),alerta=al>Date.now()?al:undefined;
+    await R.criar({titulo:e.t,notas:[`${e.dia} às ${e.hora}`,[e.lugar,e.bairro].filter(Boolean).join(", "),e.preco].filter(Boolean).join(" · ")+"\nComo chegar: "+mapsUrl(e)+"\nVi no Rolê Belém (rolebelem.com)",quando:ini.getTime(),alerta});
+    ST.lembretes=ST.lembretes||{};ST.lembretes[e.id]=1;save();vibra();
+    toast(alerta?(hm?"Salvo nos Lembretes, com alerta 2 horas antes.":"Salvo nos Lembretes, com alerta às 10h do dia."):"Salvo nos Lembretes.");openEv(e.id)
+  }catch(err){const c=err&&err.code;console.warn("lembrete:",c,err&&err.message);
+    toast(c==="sem_permissao"?"Libere os Lembretes pro Rolê Belém em Ajustes > Apps > Rolê Belém.":"Não deu pra salvar no Lembretes agora.")}}
 async function nshare(e){if(!e)return;const txt=shareText(e);
   try{if(NAT&&NAT.Share)await NAT.Share.share({title:e.t,text:txt,dialogTitle:"Compartilhar rolê"});else if(navigator.share)await navigator.share({title:e.t,text:txt});else return copy(e.id);vibra()}
   catch(err){/* a pessoa fechou o menu: nada a fazer */}}
@@ -1337,7 +1351,7 @@ function openEv(id){
   sh.innerHTML=`<div class="panel" role="dialog" aria-label="${esc(e.t)}"><div style="position:relative">${art(e)}${p&&p[3]?`<a class="credit" href="${esc(p[3])}" target="_blank" rel="noopener">Foto: ${esc(p[1])} · ${esc(p[2])}</a>`:""}<button class="close" data-close aria-label="Fechar">×</button></div><div class="body"><h4>${esc(e.t)}</h4><span class="sub">${esc(CATS[e.cat].n)}${e.g?" · "+esc(e.g):""}${R.length?` · ${avg.toFixed(1).replace(".",",")} ★`:""}</span>
   <dl class="facts"><dt>Quando</dt><dd>${esc(e.dia)}${e.data?"":""}, ${esc(e.hora)}</dd><dt>Onde</dt><dd><a class="addr" href="${mapsUrl(e)}" target="_blank" rel="noopener">${IC.pin}<span>${esc(e.lugar)}, ${esc(e.bairro)}<small>Abrir no Google Maps</small></span></a></dd><dt>Valor</dt><dd>${esc(e.preco)}</dd></dl><p style="margin:0">${esc(e.d)}</p>${e.fonte?`<a class="addr" style="margin-top:8px" href="${esc(e.fonte)}" target="_blank" rel="noopener">${IC.copy}<span>Ver divulgação${e.fonteNome?" em "+esc(e.fonteNome):""}</span></a>`:""}
   <div class="share"><div class="acts"><button class="btn main" data-share="${e.id}">${IC.friend}Compartilhar com amigo</button><a class="ibtn wa" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp">${IC.wa}</a><button class="ibtn" data-copy="${e.id}" aria-label="Copiar link">${IC.copy}</button>${podeShare()?`<button class="ibtn" data-nshare="${e.id}" aria-label="Compartilhar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>`:""}</div><span class="outlbl">Fora do app: WhatsApp, copiar link${podeShare()?" ou outros apps":""}</span></div>
-  <div class="acts"><button class="btn" data-fav="${e.id}">${fav.has(e.id)?"Favoritado ♥":"Favoritar ♡"}</button><button class="btn${ST.checkins[e.id]?" done":""}" data-checkin="${e.id}">${IC.check}${ST.checkins[e.id]?"Check-in feito":"Check-in"}</button></div>${podeAvisar()?`<div class="acts"><button class="btn${temAviso(e)?" done":""}" data-avisar="${e.id}">${temAviso(e)?"🔔 Aviso marcado (toque pra cancelar)":"🔔 Me avise antes de começar"}</button></div>`:""}${ST.checkins[e.id]?`<p class="note" style="text-align:right">Você fez check-in em ${fmt(ST.checkins[e.id])}</p>`:""}
+  <div class="acts"><button class="btn" data-fav="${e.id}">${fav.has(e.id)?"Favoritado ♥":"Favoritar ♡"}</button><button class="btn${ST.checkins[e.id]?" done":""}" data-checkin="${e.id}">${IC.check}${ST.checkins[e.id]?"Check-in feito":"Check-in"}</button></div>${podeAvisar()?`<div class="acts"><button class="btn${temAviso(e)?" done":""}" data-avisar="${e.id}">${temAviso(e)?"🔔 Aviso marcado (toque pra cancelar)":"🔔 Me avise antes de começar"}</button></div>`:""}${podeLembrar()?`<div class="acts"><button class="btn${temLembrete(e)?" done":""}" data-lembrar="${e.id}">${temLembrete(e)?"📝 Salvo nos Lembretes":"📝 Salvar nos Lembretes do iPhone"}</button></div>`:""}${ST.checkins[e.id]?`<p class="note" style="text-align:right">Você fez check-in em ${fmt(ST.checkins[e.id])}</p>`:""}
   <div class="sec"><h3>Avaliações <small>${esc(e.lugar)}</small></h3>${R.length?`<div class="avg">${stars(avg)} ${avg.toFixed(1).replace(".",",")} <span class="sub">(${R.length})</span></div>`:`<p class="note">Ninguém avaliou ainda. Seja o primeiro!</p>`}
   <h3 style="margin-top:16px">Sua avaliação</h3>${mineBlock}
   ${R.filter(r=>r.c).map(r=>`<div class="rv${r.u==="me"?" mine":""}"><header>${av(r.u,"sm")}${r.u==="me"?"Você":esc(FR[r.u].n)}${stars(r.s)}</header><p>${esc(r.c)}</p>${r.ph?`<img src="${r.ph}" alt="Foto do comentário">`:""}</div>`).join("")}</div></div></div>`;
@@ -1569,7 +1583,7 @@ function renderExplorar(){
   $("xdots").innerHTML=cards.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
   renderHoje();
 }
-const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour","avisar","nshare","convadd","convite"];
+const KEYS=["rot","nq","nqback","nqredo","invok","invno","remsend","remok","remno","ics","glogin","authmode","loc","lf","lall","xshuffle","gshare","gstart","gpick","gnext","gback","gcancel","gedit","gredo","hq","hredo","turista","turtour","fav","open","go","cat","ans","back","skip","redo","qf","clearqf","close","chat","closechat","pick","sendev","sendto","share","copy","reopen","star","postc","editc","editprof","canceledit","goperfil","catgo","checkin","rmph","ptab","day","tour","tint","tnext","tback","tans","tsel","tgen","tedit","texample","treset","pl","pf","pall","pltour","avisar","lembrar","nshare","convadd","convite"];
 $("phone").addEventListener("click",ev=>{
   const t=ev.target.closest(KEYS.map(k=>`[data-${k}]`).join(","))||(ev.target.id==="sheet"?ev.target:null);
   if(!t)return;
@@ -1623,7 +1637,7 @@ $("phone").addEventListener("click",ev=>{
   if(has("rmph")){pendPh=null;return updPrev()}
   if(has("convadd"))return convAdd();
   if(has("convite"))return convidar();
-  if(D.avisar)return avisar(byId(+D.avisar));
+  if(D.lembrar)return lembrar(byId(+D.lembrar));if(D.avisar)return avisar(byId(+D.avisar));
   if(D.nshare)return nshare(byId(+D.nshare));
   if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
   if(D.ans){const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}step++;renderSearch();return top()}
