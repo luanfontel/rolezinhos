@@ -3820,7 +3820,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_65.jpg",
+        "credito": "@universogeekpa, Instagram (Universo Geek)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/universogeekpa/reel/DcLbL_6yqcB/"
+      },
       "pendencias": [
         "verificar perfil no Instagram",
         "agenda de eventos e trocas"
@@ -9096,7 +9101,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_171.jpg",
+        "credito": "@bar.da.ruth, Instagram (Bar da Ruth)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/bar.da.ruth/reel/Dgh6KGhz9m1/"
+      },
       "pendencias": [
         "horário e valores"
       ],
@@ -16107,7 +16117,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_329.jpg",
+        "credito": "@bardoalirio, Instagram (Bar Do Alirio)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/bardoalirio/reel/DKlT_WDtQg5/"
+      },
       "pendencias": [
         "horário e valores"
       ],
@@ -20072,7 +20087,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_417.jpg",
+        "credito": "@acabana_ananindeua, Instagram (A Cabana Gastropub)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/acabana_ananindeua/reel/DgnLGrvRhWB/"
+      },
       "pendencias": [
         "endereço e coordenadas",
         "horário e valores"
@@ -20209,7 +20229,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_420.jpg",
+        "credito": "@explorapara, Instagram (Londres Lounge & Bistrô)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/explorapara/reel/DQaJCiADvyT/"
+      },
       "pendencias": [
         "endereço e coordenadas",
         "horário e valores"
@@ -22160,7 +22185,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_462.jpg",
+        "credito": "@tacaca_da_elvina, Instagram (Tacacá da Elvina)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/tacaca_da_elvina/reel/DglhFYRu5wD/"
+      },
       "pendencias": [
         "endereço e coordenadas",
         "horário e valores"
@@ -23440,7 +23470,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_490.jpg",
+        "credito": "@hitsburgers, Instagram (Hits Burgers)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/hitsburgers/reel/C98ift6NrpP/"
+      },
       "pendencias": [
         "endereço e coordenadas",
         "horário e valores"
@@ -25276,7 +25311,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_529.jpg",
+        "credito": "@hotelsolar, Instagram (Reserva Solar / Hotel Solar)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/hotelsolar/reel/DXHzZEJOAXk/"
+      },
       "pendencias": [
         "endereço e coordenadas",
         "horário e valores"
@@ -27053,7 +27093,12 @@
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
-      "foto": null,
+      "foto": {
+        "arquivo": "img/loc_567.jpg",
+        "credito": "@sambadasmangueiras, Instagram (Samba das Mangueiras)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/sambadasmangueiras/reel/Dgn0xVEpvAY/"
+      },
       "pendencias": [
         "endereço",
         "agenda"
