@@ -17,7 +17,7 @@ python3 montar_app.py
 npx cap sync ios
 npx cap open ios
 ```
-O projeto iOS usa **Swift Package Manager** (não precisa de CocoaPods). Se `npx cap add ios --packagemanager SPM` disser que falta CocoaPods, é um bug do Capacitor 7.6 (compara "spm" com "SPM"); o projeto já está criado, basta `npx cap sync ios`. Versão mínima: iOS 15 (o Xcode 27 não aceita menos).
+O projeto iOS usa **Swift Package Manager** (não precisa de CocoaPods). Se `npx cap add ios --packagemanager SPM` disser que falta CocoaPods, é um bug do Capacitor 7.6 (compara "spm" com "SPM"); o projeto já está criado, basta `npx cap sync ios`. Versão mínima: iOS 15 (o Xcode 27 não aceita menos). O app usa o ciclo de vida por cenas (`SceneDelegate` em `AppDelegate.swift` e `UIApplicationSceneManifest` no `Info.plist`): sem isso o iOS 27 fecha o app logo ao abrir.
 
 No Xcode: clique no projeto **App** > aba **Signing & Capabilities** > marque "Automatically manage signing" e escolha seu **Team**. O Bundle Identifier deve ficar `br.com.rolebelem.app`.
 
