@@ -21,9 +21,9 @@ service cloud.firestore {
         && request.resource.data.rev is map
         && request.resource.data.rev.size() <= 500;
     }
-    // Busca de amigos pelo @: qualquer pessoa logada le; so o dono cria, atualiza ou apaga o proprio @.
+    // Busca de amigos pelo @: qualquer pessoa logada consulta um @ por vez (sem listar); so o dono cria, atualiza ou apaga o proprio @.
     match /usernames/{user} {
-      allow read: if request.auth != null;
+      allow get: if request.auth != null;
       allow create: if request.auth != null
         && request.resource.data.keys().hasOnly(['uid', 'nome'])
         && request.resource.data.uid == request.auth.uid
@@ -46,10 +46,16 @@ service cloud.firestore {
         && request.resource.data.nome is string && request.resource.data.nome.size() <= 80;
       allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
     }
-    // Amigos conectados: cada pessoa gerencia somente a propria lista.
+    // Amigos conectados: cada pessoa gerencia somente a propria lista, com os campos de sempre.
     match /usuarios/{uid}/amigos/{amigo} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
-    }    // Todo o resto fica bloqueado.
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['uid', 'user', 'nome'])
+        && request.resource.data.uid == amigo
+        && request.resource.data.get('user', '') is string && request.resource.data.get('user', '').size() <= 24
+        && request.resource.data.get('nome', '') is string && request.resource.data.get('nome', '').size() <= 80;
+    }
+    // Todo o resto fica bloqueado.
     match /{document=**} { allow read, write: if false; }
   }
 }
