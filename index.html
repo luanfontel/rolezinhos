@@ -298,7 +298,10 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .tbar .btn{flex:none;background:var(--tucupi);color:#2b0b33}
 .stats>div{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:9px 2px}
 .mmap{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:12px 0;overflow:hidden}
-.mmap svg{display:block;width:100%;height:auto}
+#rmap:not(.live)>svg{display:block;width:100%;height:auto}
+#rmap.live{height:300px}
+.mmap .mnote{margin:0;padding:8px 12px;font-size:12px;color:var(--mute)}.mmap .mnote:empty{display:none}
+.rpin b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;font:700 13px/1 inherit;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
 .btn.maps{background:#1c7ed6;color:#fff;width:100%;display:flex;gap:8px;justify-content:center;align-items:center;padding:15px;font-size:16px;margin:4px 0 14px}
 .btn.maps svg{width:20px;height:20px}
 .stop{display:grid;grid-template-columns:50px minmax(0,1fr);gap:10px}
@@ -854,13 +857,27 @@ function buildRoute(){
 }
 const mapsPl=p=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.mq||p.n+", Belém - PA");
 function dirUrl(d){const q=d.map(s=>s.p.n+", Belém - PA");if(q.length===1)return mapsPl(d[0].p);const u=new URLSearchParams({api:"1",origin:q[0],destination:q.at(-1),travelmode:tour.modo});if(q.length>2)u.set("waypoints",q.slice(1,-1).join("|"));return "https://www.google.com/maps/dir/?"+u.toString()}
+let RM=null,_rpts=[];
+/* Mapa real do roteiro (Leaflet + OpenStreetMap). Sem internet fica o esquema em SVG. */
+function rotaMapa(){const el=$("rmap");if(!el||!_rpts.length)return;
+  loadLeaflet().then(()=>{const el=$("rmap");if(!el||!el.isConnected)return;if(RM){RM.remove();RM=null}
+    el.innerHTML="";el.classList.add("live");
+    RM=L.map(el,{zoomControl:true,scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false});
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; OpenStreetMap"}).addTo(RM);
+    const ll=_rpts.map(x=>[x.lat,x.lng]);
+    L.polyline(ll,{color:"#f2a900",weight:4,dashArray:"8 7",opacity:.95}).addTo(RM);
+    _rpts.forEach((x,i)=>L.marker([x.lat,x.lng],{icon:L.divIcon({className:"rpin",html:`<b style="background:${i===0?"#1f9d55":"#5b1670"}">${i+1}</b>`,iconSize:[28,28],iconAnchor:[14,14]}),zIndexOffset:i===0?1000:0}).bindPopup(`<b>${i+1}. ${esc(x.n)}</b>`).addTo(RM));
+    RM.fitBounds(L.latLngBounds(ll),{padding:[30,30],maxZoom:16});
+    const n=$("rmapnote");if(n)n.textContent=(L.Browser.mobile?"Use dois dedos pra mover e dar zoom · ":"")+"Verde é o início · a rota de verdade abre no Google Maps";
+  }).catch(()=>{})}
 function miniMap(all){
+  _rpts=all.map(s=>({lat:s.p.lat,lng:s.p.lng,n:s.p.n}));setTimeout(rotaMapa,0);
   const W=350,H=190,P=26,la=all.map(s=>s.p.lat),lo=all.map(s=>s.p.lng),a0=Math.min(...la),a1=Math.max(...la),o0=Math.min(...lo),o1=Math.max(...lo);
   const sc=Math.min((W-2*P)/Math.max(o1-o0,.002),(H-2*P)/Math.max(a1-a0,.002)),cx=(o0+o1)/2,cy=(a0+a1)/2;
   const pts=all.map(s=>[W/2+(s.p.lng-cx)*sc,H/2-(s.p.lat-cy)*sc]);
   for(let it=0;it<60;it++)for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){let dx=pts[j][0]-pts[i][0],dy=pts[j][1]-pts[i][1],d=Math.hypot(dx,dy);if(d<25){if(!d){dx=1;dy=.5;d=1.1}const k=(25-d)/2/d;pts[i][0]-=dx*k;pts[i][1]-=dy*k;pts[j][0]+=dx*k;pts[j][1]+=dy*k}}
   pts.forEach(p=>{p[0]=+Math.min(W-14,Math.max(14,p[0])).toFixed(1);p[1]=+Math.min(H-30,Math.max(14,p[1])).toFixed(1)});
-  return `<div class="mmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa esquemático do roteiro com ${all.length} paradas"><rect width="${W}" height="${H}" fill="var(--soft)"/><polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--tucupi)" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>${pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="${i===0?"#1f9d55":"#5b1670"}" stroke="#fff" stroke-width="2"/><text x="${p[0]}" y="${p[1]+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${i+1}</text>`).join("")}<text x="10" y="${H-10}" font-size="11" fill="var(--mute)">Esquema sem escala · norte pra cima · verde é o início</text></svg></div>`;
+  return `<div class="mmap"><div id="rmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa esquemático do roteiro com ${all.length} paradas"><rect width="${W}" height="${H}" fill="var(--soft)"/><polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--tucupi)" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>${pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="${i===0?"#1f9d55":"#5b1670"}" stroke="#fff" stroke-width="2"/><text x="${p[0]}" y="${p[1]+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${i+1}</text>`).join("")}<text x="10" y="${H-10}" font-size="11" fill="var(--mute)">Esquema sem escala · norte pra cima · verde é o início</text></svg></div><p class="mnote" id="rmapnote"></p></div>`;
 }
 const PF=[["todos","Todos"],["gratis","De graça"],["pago","Pagos"],["museu","Museus"],["igreja","Igrejas"],["arq","Arquitetura"],["parque","Parques e orla"],["ilha","Ilhas e barco"],["mercado","Mercados"]];
 const TIPO={ilha:"Ilha e passeio de barco",museu:"Museu",igreja:"Igreja",arq:"Arquitetura e monumento",parque:"Parque e orla",mercado:"Mercado e feira"};
