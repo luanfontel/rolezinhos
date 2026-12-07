@@ -752,6 +752,9 @@ h3{font-size:18px;margin-top:30px}
 :root.cena-museu #ceu .c-rio,:root.cena-museu #ceu .c-boto,:root.cena-museu #ceu .c-iara{opacity:0!important}
 @media(max-width:899px){#ceu .c-museu{height:210px;bottom:calc(70px + env(safe-area-inset-bottom,0px))}}
 #matinta,#arrastao{z-index:0}
+/* Página inicial à noite: todos os personagens juntos (museu vira uma vitrine na beira do rio). */
+:root.inicio:not(.tema-manha):not(.tema-tarde):not(.viagem) #ceu .c-museu{opacity:.92;left:2%;right:auto;bottom:118px;width:380px;height:160px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 3px #2b1f17,0 18px 40px -18px #000}
+@media(max-width:899px){:root.inicio:not(.tema-manha):not(.tema-tarde):not(.viagem) #ceu .c-museu{left:8px;bottom:calc(150px + env(safe-area-inset-bottom,0px));width:210px;height:88px;border-radius:12px}}
 #mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 #mapov[hidden]{display:none}
 .mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
@@ -1236,7 +1239,7 @@ function renderTour(){
   const txt="Meu roteiro em Belém:\n"+days.map((d,i)=>(days.length>1?`Dia ${i+1}\n`:"")+d.map(s=>`${hm(s.at)} ${s.p.n}`).join("\n")+"\nRota: "+dirUrl(d)).join("\n\n");
   b.innerHTML=`<h2>Seu roteiro em Belém</h2><p class="date">${esc(mode[1])} · ordem pensada pra andar menos</p><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${all.length}</b><span>Paradas</span></div><div><b>${dur(tot)}</b><span>Duração</span></div><div><b>${dist.toFixed(1).replace(".",",")}</b><span>km no total</span></div></div>${over}${miniMap(all)}${days.map((d,i)=>{let lunch=0;return `${days.length>1?`<h3>Dia ${i+1}</h3>`:""}<a class="btn maps" href="${esc(dirUrl(d))}" target="_blank" rel="noopener">${IC.pin}Abrir ${days.length>1?"dia "+(i+1):"rota"} no Google Maps</a>${d.map(s=>{const e=evAt(s.p),L=!lunch&&s.end>=690&&s.at<=810;if(L)lunch=1;return `${s.leg?`<div class="leg"><span></span><div>${IC[s.leg.ic]}${esc(s.leg.how)} · ${s.leg.d.toFixed(1).replace(".",",")} km · ~${s.leg.min} min</div></div>`:""}<div class="stop"><span class="tm">${hm(s.at)}</span><div class="sbody" data-n="${all.indexOf(s)+1}"><strong>${esc(s.p.n)}</strong><span class="sub">${esc(s.p.b)} · fica ~${dur(s.p.min)} · ${esc(s.p.preco)}</span>${s.p.tip?`<p class="note">${esc(s.p.tip)}</p>`:""}${L?`<p class="lunch">Boa hora pra almoçar por aqui</p>`:""}${e?`<span class="badges"><span class="m">${esc(e.dia)} ${esc(e.hora)}: ${esc(e.t)}</span></span>`:""}<a class="addr" href="${mapsPl(s.p)}" target="_blank" rel="noopener">${IC.pin}<span>Ver no mapa</span></a></div></div>`}).join("")}`}).join("")}<div class="acts" style="margin-top:16px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener" style="color:#1f9d55">${IC.wa}WhatsApp</a><button class="btn" data-tedit>Editar lugares</button></div><button class="redo" data-treset style="margin-top:14px">Começar outro roteiro</button><p class="note">Horários, preços e distâncias são aproximados. Confira o funcionamento de cada lugar antes de ir. No Google Maps a rota abre com o meio de transporte escolhido.</p>`;
 }
-function cenaMuseu(){document.documentElement.classList.toggle("cena-museu",tab==="buscar"&&museu())}
+function cenaMuseu(){const c=document.documentElement.classList;c.toggle("cena-museu",tab==="buscar"&&museu());c.toggle("inicio",tab==="inicio")}
 function tema(){cenaMuseu();const r=document.documentElement,v={Dia:"manha",Tarde:"tarde"}[ans.tur]||"",cur=r.classList.contains("tema-manha")?"manha":r.classList.contains("tema-tarde")?"tarde":"";if(v===cur)return;suave();r.classList.remove("tema-manha","tema-tarde");if(v)r.classList.add("tema-"+v)}
 const CENA_MUSEU='<div class="museu" aria-hidden="true"><svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="mz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff3c8" stop-opacity="0"/></linearGradient></defs><rect width="600" height="220" fill="#17110d"/><rect y="182" width="600" height="38" fill="#2b1f17"/><rect x="40" y="40" width="46" height="62" rx="3" fill="#241a14" stroke="#3a2b20" stroke-width="3"/><circle cx="63" cy="62" r="9" fill="#a4432a" opacity=".7"/><circle cx="63" cy="84" r="6" fill="#a4432a" opacity=".5"/><rect x="520" y="44" width="40" height="54" rx="3" fill="#241a14" stroke="#3a2b20" stroke-width="3"/><path d="M530 80q10-22 20 0" stroke="#e9dcc2" stroke-width="3" fill="none" opacity=".6"/><polygon class="mu-luz" points="122,0 138,0 190,182 70,182" fill="url(#mz)"/><polygon class="mu-luz l2" points="292,0 308,0 372,182 228,182" fill="url(#mz)"/><polygon class="mu-luz l3" points="462,0 478,0 530,182 410,182" fill="url(#mz)"/><rect x="98" y="150" width="64" height="34" fill="#3a2b20"/><path d="M114 92h32l-4 10c14 10 16 34 6 48h-36c-10-14-8-38 6-48z" fill="#a4432a"/><rect x="110" y="88" width="40" height="6" rx="3" fill="#7d2f1e"/><path d="M120 120a7 7 0 1 1 7 7a4 4 0 1 1-4-4M140 120a7 7 0 1 0-7 7" stroke="#e9dcc2" stroke-width="2.4" fill="none"/><path d="M114 140h32" stroke="#2a1d17" stroke-width="3"/><rect x="256" y="182" width="88" height="2" fill="#3a2b20"/><rect x="250" y="160" width="100" height="24" fill="#3a2b20"/><rect x="262" y="62" width="76" height="9" rx="4" fill="#b4553a"/><path d="M270 71h60l-4 18h-52z" fill="#e9dcc2"/><path d="M274 89c-46 8-52 62-12 71h76c40-9 34-63-12-71z" fill="#e9dcc2"/><path d="M278 92h44l-2 34c-6 6-34 6-40 0z" fill="#a4432a"/><circle cx="289" cy="106" r="8" fill="#e9dcc2" stroke="#2a1d17" stroke-width="3"/><circle cx="289" cy="106" r="3" fill="#2a1d17"/><circle cx="311" cy="106" r="8" fill="#e9dcc2" stroke="#2a1d17" stroke-width="3"/><circle cx="311" cy="106" r="3" fill="#2a1d17"/><path d="M294 93h12v3h-4.5v8h-3v-8h-4.5z" fill="#7d2f1e"/><circle cx="300" cy="120" r="4.5" fill="none" stroke="#2a1d17" stroke-width="2.5"/><path d="M262 138a9 9 0 1 1 9 9a5 5 0 1 1-5-5M338 138a9 9 0 1 0-9 9a5 5 0 1 0 5-5" stroke="#2a1d17" stroke-width="3" fill="none"/><path d="M258 152h8v-5h8v5h8v-5h8v5h8v-5h8v5h8v-5h8v5h8v-5h8v5h8" stroke="#a4432a" stroke-width="3" fill="none"/><rect x="436" y="156" width="72" height="28" fill="#3a2b20"/><path d="M446 118h52c4 22-6 38-26 38s-30-16-26-38z" fill="#e9dcc2"/><path d="M446 118h52" stroke="#a4432a" stroke-width="5"/><path d="M456 132l8 8 8-8 8 8 8-8" stroke="#2a1d17" stroke-width="2.6" fill="none"/><g transform="translate(424 176)"><ellipse rx="9" ry="6" fill="#a4432a"/><circle cx="10" cy="-1" r="3" fill="#a4432a"/><path d="M-5-2l4 3 4-3" stroke="#e9dcc2" stroke-width="1.4" fill="none"/></g><g class="mu-p"><g class="mu-bob"><g class="mu-l1"><rect x="-6" y="-26" width="6" height="26" rx="3" fill="#2a2f45"/></g><g class="mu-l2"><rect x="1" y="-26" width="6" height="26" rx="3" fill="#232838"/></g><rect x="-10" y="-56" width="20" height="32" rx="8" fill="#f2b705"/><rect x="-14" y="-52" width="8" height="20" rx="4" fill="#c8102e"/><g class="mu-h"><circle cx="0" cy="-66" r="9" fill="#9a6a4a"/><path d="M-9-68a9 9 0 0 1 18-2c-6-4-12-3-18 2z" fill="#1a120d"/><circle cx="5" cy="-67" r="1.3" fill="#1a120d"/></g></g></g></svg></div>';
 const museu=()=>ans.tur==="Noite"&&ans.int==="História e cultura";
@@ -2010,7 +2013,7 @@ function renderStatus(){const el=$("fonteinfo");if(!el)return;
   if(MYID){PFOK=true;db.collection("perfis").onSnapshot(snap=>{PERFIS=snap.docs.filter(d=>d.id!==MYID).map(d=>cleanPerfil(d.id,d.data())).filter(Boolean);if(tab==="perfil"&&ptab==="gos"&&gstep<0&&!editing)renderPerfil()},()=>{});
     if(ST.gostos&&shareOn())syncPerfil();if(tab==="perfil"&&ptab==="gos")renderPerfil()}
 }catch(e){}})();
-$("ceu").insertAdjacentHTML("beforeend",'<i class="c-museu">'+CENA_MUSEU+"</i>");renderAll();renderStatus();
+$("ceu").insertAdjacentHTML("beforeend",'<i class="c-museu">'+CENA_MUSEU+"</i>");cenaMuseu();renderAll();renderStatus();
 {const sc=$("scroller");let f=false;sc.addEventListener("scroll",()=>{const n=sc.scrollTop>sc.clientHeight*1.4;if(n!==f){f=n;document.documentElement.classList.toggle("fundo",n)}},{passive:true})}
 /* Matinta Pereira: anda pela tela, para em botões e rolês visíveis e às vezes se assusta. */
 (()=>{const el=$("matinta");if(!el||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
@@ -2019,7 +2022,7 @@ $("ceu").insertAdjacentHTML("beforeend",'<i class="c-museu">'+CENA_MUSEU+"</i>")
   const pos=()=>{el.style.transform=`translateX(${x}px)`};
   const fala=async(t,ms)=>{bal.textContent=t;el.classList.add("fala");await w(ms);el.classList.remove("fala")};
   const vai=async(nx,vel=70)=>{const d=Math.abs(nx-x);if(d<4)return;el.classList.toggle("esq",nx<x);el.classList.add("anda");el.style.transitionDuration=(d/vel)+"s";x=nx;pos();await w(d/vel*1000);el.classList.remove("anda")};
-  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden&&!$("arrastao").classList.contains("passa");
+  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden;
   const alvos=()=>{const H=innerHeight;return [...document.querySelectorAll("#scroller .item,#scroller .big,#busca .opt,#scroller .btn,.slgo,#scroller .gcard")].filter(e=>{if(!e.offsetParent)return false;const r=e.getBoundingClientRect();return r.width>40&&r.top>70&&r.bottom<H-60&&r.left>-10&&r.right<innerWidth+10})};
   async function passeio(){if(ocupada||!livre())return;ocupada=true;const W=el.offsetWidth;x=-W-20;el.style.transitionDuration="0s";el.classList.remove("esq");pos();el.hidden=false;await w(60);
     if(Math.random()<.5)fala("Fiiiiu…",1600);
@@ -2030,16 +2033,16 @@ $("ceu").insertAdjacentHTML("beforeend",'<i class="c-museu">'+CENA_MUSEU+"</i>")
       await w(500);el.classList.remove("olha")}
     if(x>-W&&x<innerWidth)await vai(innerWidth+30);
     el.hidden=true;ocupada=false}
-  setTimeout(passeio,7000);setInterval(passeio,55000);
+  setTimeout(passeio,4000);setInterval(passeio,32000);
 })();
 
 /* Arrastão do Pavulagem: o cortejo passa na frente da tela, só no tema de noite. */
 (()=>{const el=$("arrastao");if(!el||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
   const noite=()=>{const c=document.documentElement.classList;return !c.contains("tema-manha")&&!c.contains("tema-tarde")&&!c.contains("viagem")};
-  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden&&$("matinta").hidden;
+  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden;
   const passa=()=>{if(el.classList.contains("passa")||!noite()||!livre())return;el.hidden=false;void el.offsetWidth;el.classList.add("passa")};
   el.addEventListener("animationend",ev=>{if(ev.animationName!=="arpassa")return;el.classList.remove("passa");el.hidden=true});
-  setTimeout(passa,30000);setInterval(passa,80000);
+  setTimeout(passa,1500);setInterval(passa,8000);
 })();
 }
 </script>
