@@ -1153,6 +1153,41 @@ document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.clos
   if(t.hasAttribute("data-telvison"))return telVisSet(true);if(t.hasAttribute("data-telvisoff"))return telVisSet(false);if(t.hasAttribute("data-contpick"))return contPick();if(t.hasAttribute("data-telbusca"))return telBusca();
   const a=amCont&&amCont.list&&amCont.list[+t.dataset.amaddc];if(a){amRes=a;amAdd()}});
 setTimeout(fbWarm,600);
+// ===== Sair da conta e excluir conta (a Play Store exige o caminho de exclusão dentro do app) =====
+let delOpen=false,delMsg="",delBusy=false;
+function delPanel(P){
+  if(!P||!P.uid)return "";
+  const wrap=h=>`<div style="margin-top:22px;padding-top:14px;border-top:1px solid var(--line)">${h}</div>`;
+  if(!delOpen)return wrap(`<button class="btn sm" data-sair style="width:100%">Sair da conta</button><button class="btn sm" data-delconta style="width:100%;margin-top:8px;color:#e0245e">Excluir minha conta</button>`);
+  return wrap(`<b>Excluir minha conta</b><p class="note" style="margin:6px 0 10px">Apaga seu perfil, @usuário, favoritos, check-ins, comentários, amigos e o código do seu número, na nuvem e neste aparelho. Não dá para desfazer.</p>${P.via==="google"?"":`<div class="field"><label for="del-senha">Digite sua senha para confirmar</label><input id="del-senha" type="password" autocomplete="current-password" maxlength="64"></div>`}${delMsg?`<p class="note" style="color:#e0245e">${esc(delMsg)}</p>`:""}<div class="acts"><button class="btn" data-delok style="color:#e0245e"${delBusy?" disabled":""}>${delBusy?"Excluindo…":"Excluir para sempre"}</button><button class="btn" data-delcancel>Cancelar</button></div>`);
+}
+function localReset(){ST.profile=null;fav.clear();ST.checkins={};ST.rev={};delete ST.gostos;ST.amigos=[];delete ST.telMeu;delete ST.telMeuTxt;ST.telVis=false;delete ST.priv;GPRE=null;authMode="criar";delOpen=false;delMsg="";save()}
+async function sairConta(){try{const F=await fbAuth();if(F)await F.A.signOut(F.a)}catch(e){console.warn("sair:",e&&e.code||e)}localReset();renderAll();toast("Você saiu da conta.")}
+async function excluirConta(){
+  const P=ST.profile;if(!P||!P.uid||delBusy)return;
+  delMsg="";delBusy=true;renderPerfil();
+  try{
+    const F=await fbAuth();if(!F)throw{code:"sem-firebase"};
+    if(F.a.authStateReady)await F.a.authStateReady();
+    const u=F.a.currentUser;if(!u||u.uid!==P.uid)throw{code:"sessao"};
+    if(P.via!=="google"){const s=($("del-senha")||{}).value||"";if(!s)throw{code:"sem-senha"};await F.A.reauthenticateWithCredential(u,F.A.EmailAuthProvider.credential(UEMAIL(P.user),s))}
+    else{try{await F.A.reauthenticateWithPopup(u,new F.A.GoogleAuthProvider())}catch(e){if(e&&e.code!=="auth/popup-blocked"&&e.code!=="auth/operation-not-supported-in-this-environment")throw e}}
+    const C=await fbCloud(),S=C.S,db=C.db;
+    const am=await S.getDocs(S.collection(db,"usuarios",u.uid,"amigos"));await Promise.all(am.docs.map(d=>S.deleteDoc(d.ref)));
+    if(ST.telMeu)await S.deleteDoc(S.doc(db,"telefones",await telHash(ST.telMeu))).catch(()=>{});
+    await S.deleteDoc(S.doc(db,"usernames",P.user)).catch(()=>{});
+    await S.deleteDoc(S.doc(db,"usuarios",u.uid));
+    await F.A.deleteUser(u);
+  }catch(e){
+    delBusy=false;const c=e&&e.code;
+    delMsg=c==="sem-senha"?"Digite sua senha para confirmar.":(c==="auth/wrong-password"||c==="auth/invalid-credential")?"Senha incorreta.":c==="auth/requires-recent-login"?"Por segurança, saia da conta, entre de novo e tente outra vez.":c==="sessao"?"Entre na sua conta de novo e tente outra vez.":c==="auth/network-request-failed"?"Sem conexão. Verifique a internet.":"Não deu pra excluir agora. Tente de novo ou fale com a gente pelo contato da política de privacidade.";
+    console.warn("excluir conta:",c||e);renderPerfil();return}
+  delBusy=false;localReset();renderAll();toast("Sua conta foi excluída.")}
+document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("[data-sair],[data-delconta],[data-delok],[data-delcancel]");if(!t)return;
+  if(t.hasAttribute("data-sair"))return sairConta();
+  if(t.hasAttribute("data-delconta")){delOpen=true;delMsg="";return renderPerfil()}
+  if(t.hasAttribute("data-delcancel")){delOpen=false;delMsg="";return renderPerfil()}
+  if(t.hasAttribute("data-delok"))return excluirConta()});
 async function saveConta(){const g=id=>$(id)?$(id).value.trim():"",P=ST.profile,user=g("pf-user").replace(/^@/,"").toLowerCase(),[cid,bai]=(g("pf-bairro")||"|").split("|");
   if(!/^[a-z0-9._]{3,24}$/.test(user)){toast("Usuário: 3 a 24 letras minúsculas, números, ponto ou _");$("pf-user").focus();return}
   if(!bai){toast("Escolha seu bairro");$("pf-bairro").focus();return}
@@ -1242,7 +1277,7 @@ function renderPerfil(){
   else body=amBody();
   const GP=ST.gostos?persona(ST.gostos).p:null;
   const gbtn=`<button class="gbtn${ptab==="gos"?" on":""}" data-ptab="gos" role="tab" aria-selected="${ptab==="gos"}"><span class="ge">${GP?GP.e:"✨"}</span><span style="flex:1">${GP?esc(GP.n):"Pesquisa de gostos"}<small>${GP?"Sua persona · rolês e gente que combina com você":"Descubra sua persona de rolê em 1 minuto"}</small></span></button>`;
-  b.innerHTML=`<div class="prof"><span class="av lg">${esc(ini(P.nome))}</span><div><h2>${esc(P.nome)}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button>${MAPBTN}<div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}`;
+  b.innerHTML=`<div class="prof"><span class="av lg">${esc(ini(P.nome))}</span><div><h2>${esc(P.nome)}</h2><span class="sub">@${esc(P.user)}${P.bairro?" · "+esc(P.bairro)+(P.cidade==="Ananindeua"?", Ananindeua":""):""}</span>${GP?`<span class="why" style="font-size:13px">${GP.e} ${esc(GP.n)}</span>`:""}</div></div>${P.bio?`<p style="margin:12px 0 0">${esc(P.bio)}</p>`:""}<button class="btn sm" data-editprof style="width:100%;margin-top:14px">Editar perfil</button>${MAPBTN}<div class="field" style="margin-top:14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Usar minha localização</button></div><div class="stats" role="tablist">${T.map(([k,l,n])=>`<button role="tab" aria-selected="${ptab===k}" class="${ptab===k?"on":""}" data-ptab="${k}"><b>${n}</b><span>${l}</span></button>`).join("")}</div>${gbtn}${ptab==="gos"?gostosBody():`<h3>${T.find(x=>x[0]===ptab)[1]}${ptab==="com"?" <small>1 por lugar</small>":""}</h3>${body}`}${delPanel(P)}`;
 }
 const reviewsBy=k=>Object.values(REV0).flat().filter(r=>r[0]===k).length;
 function renderAll(){renderHome();renderSearch();renderFav();renderConv();renderPerfil()}
