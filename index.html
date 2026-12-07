@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>RolÃª BelÃ©m Â· RegiÃ£o Metropolitana de BelÃ©m</title><meta name="description" content="RolÃªs, eventos e lugares em BelÃ©m do ParÃ¡."><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="RolÃª BelÃ©m"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolê Belém · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"><script>if(location.protocol==="http:"&&/(^|\.)rolebelem\.com$|\.github\.io$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolê Belém"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>
 <meta charset="utf-8">
 <title>Rolê Belém</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -1182,8 +1182,8 @@ const fkmT=d=>d<1?Math.max(50,Math.round(d*20)*50)+" m":fkm(d);
 const MP={pos:null,watch:null,raio:5,dias:7,map:null,layer:null,me:null,erro:"",t:0,ok:false};
 let _lf=null;
 function loadLeaflet(){if(window.L)return Promise.resolve();if(_lf)return _lf;
-  return _lf=new Promise((ok,no)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";document.head.appendChild(c);
-    const s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.onload=ok;s.onerror=()=>{_lf=null;no(new Error("leaflet"))};document.head.appendChild(s)})}
+  return _lf=new Promise((ok,no)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";c.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";c.crossOrigin="anonymous";document.head.appendChild(c);
+    const s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="anonymous";s.onload=ok;s.onerror=()=>{_lf=null;no(new Error("leaflet"))};document.head.appendChild(s)})}
 function mapaClose(){if(MP.watch!=null&&navigator.geolocation)navigator.geolocation.clearWatch(MP.watch);MP.watch=null;if(MP.map){MP.map.remove();MP.map=null;MP.layer=null;MP.me=null;MP.circ=null}MP.pos=null;MP.ok=false;$("mapov").hidden=true;$("mapov").innerHTML=""}
 function mapaOpen(){const o=$("mapov");o.hidden=false;MP.erro="";MP.pos=null;MP.ok=false;
   o.innerHTML=`<div class="mp-top"><h2>📍 Rolês perto de você</h2><button type="button" class="mp-x" data-mapfecha>Fechar</button></div>
@@ -1594,7 +1594,7 @@ $("phone").addEventListener("submit",ev=>{
   if(ev.target.id==="composer"){const i=$("msgin"),v=i.value.trim();if(!v)return;i.value="";sendMsg(chatId,{t:v});setTimeout(()=>$("msgin")?.focus(),0)}
 });
 $("phone").addEventListener("change",ev=>{
-  if(ev.target.id!=="cmph")return;const f=ev.target.files&&ev.target.files[0];if(!f)return;
+  if(ev.target.id!=="cmph")return;const f=ev.target.files&&ev.target.files[0];if(!f)return;if(!/^image\//.test(f.type)||f.size>20e6){ev.target.value="";return toast("Escolha uma foto de até 20 MB")}
   const rd=new FileReader();
   rd.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,720/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);pendPh=c.toDataURL("image/jpeg",.72);updPrev()};im.onerror=()=>toast("Não deu para abrir essa imagem");im.src=rd.result};
   rd.readAsDataURL(f);ev.target.value="";
@@ -1652,7 +1652,7 @@ renderAll();renderStatus();
 #pwa .x{background:transparent;color:#777;font-size:20px;padding:4px 8px}
 @media (min-width:900px){#pwa{left:auto;right:20px;bottom:20px;margin:0}}
 </style>
-<div id="pwa" hidden><img src="icons/icon-192.png" alt=""><div class="t"><b>Instalar o RolÃª BelÃ©m</b><span id="pwa-s">Abre direto da tela inicial, em tela cheia.</span></div><button class="go" id="pwa-go" type="button">Instalar</button><button class="x" id="pwa-x" type="button" aria-label="Fechar">Ã—</button></div>
+<div id="pwa" hidden><img src="icons/icon-192.png" alt=""><div class="t"><b>Instalar o Rolê Belém</b><span id="pwa-s">Abre direto da tela inicial, em tela cheia.</span></div><button class="go" id="pwa-go" type="button">Instalar</button><button class="x" id="pwa-x" type="button" aria-label="Fechar">×</button></div>
 <script>
 (()=>{
 if(!/^https?:$/.test(location.protocol)||/claude\.ai$|claudeusercontent\.com$/.test(location.hostname))return;
@@ -1666,8 +1666,8 @@ const show=()=>{box.hidden=false};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;setTimeout(show,4000)});
 addEventListener("appinstalled",()=>{box.hidden=true});
 const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua),android=/android/i.test(ua);
-if(ios){sub.textContent="Toque em Compartilhar (â–¡â†‘) e depois em Adicionar Ã  Tela de InÃ­cio.";go.hidden=true;setTimeout(show,4000)}
-else if(android){setTimeout(()=>{if(!ev){sub.textContent="Abra o menu â‹® do navegador e toque em Instalar app ou Adicionar Ã  tela inicial.";go.hidden=true;show()}},7000)}
+if(ios){sub.textContent="Toque em Compartilhar (□↑) e depois em Adicionar à Tela de Início.";go.hidden=true;setTimeout(show,4000)}
+else if(android){setTimeout(()=>{if(!ev){sub.textContent="Abra o menu ⋮ do navegador e toque em Instalar app ou Adicionar à tela inicial.";go.hidden=true;show()}},7000)}
 go.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;box.hidden=true};
 document.getElementById("pwa-x").onclick=()=>{box.hidden=true;try{localStorage.setItem(KEY,Date.now())}catch(e){}};
 })();
