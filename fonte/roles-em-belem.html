@@ -627,9 +627,6 @@ h3{font-size:18px;margin-top:30px}
 @keyframes vzz{to{background-position:36px 0}}
 @media(min-width:900px){:root.viagem:not(#_) .nav::after{bottom:-14px}:root.viagem:not(#_) .nav button:hover{background:#ffffff1f}}
 @media(max-width:899px){:root.viagem:not(#_) .nav::after{top:-13px;border-radius:0}:root.viagem:not(#_) .nav{overflow:visible}}
-:root.viagem:not(#_) .nav .orb{background:#c8102e;color:#ffd34d;box-shadow:0 0 0 3px #f2b705,0 0 22px -2px #f2b705aa}
-:root.viagem:not(#_) .slgo{background:#c8102e;border-color:#123a26;box-shadow:0 0 0 3px #f2b705,0 0 38px -4px #f2b705aa,0 16px 34px -14px #000a}
-:root.viagem:not(#_) .slgo:hover{background:#a50d26}
 :root.viagem:not(#_) .btn.main{background:#c8102e;color:#fbf3dc;box-shadow:0 10px 22px -12px #c8102e}
 :root.viagem:not(#_) .btn{border:1px solid var(--line)}
 :root.viagem:not(#_) .chip.on{background:#f2b705;color:#123a26}
@@ -642,6 +639,63 @@ h3{font-size:18px;margin-top:30px}
 :root.viagem:not(#_) .travel .infop{background:var(--soft)}
 :root.viagem:not(#_) .tcard{background:#1f5a32}
 @media(prefers-reduced-motion:reduce){#ceu .v,#ceu .v::before,#ceu .v::after,:root.viagem:not(#_) .nav::after{animation:none!important}}
+/* Cena: História e cultura à noite (museu com cerâmica de inspiração marajoara). SVG flat próprio. */
+.museu{position:relative;height:190px;border-radius:22px;overflow:hidden;margin:6px auto 16px;max-width:680px;box-shadow:inset 0 0 0 1px #ffffff14}
+.museu svg{position:absolute;inset:0;width:100%;height:100%}
+.museu .mu-luz{animation:muluz 5s ease-in-out infinite alternate}.museu .l2{animation-delay:-2s}.museu .l3{animation-delay:-3.5s}
+.museu .mu-p{animation:muanda 18s linear infinite}
+.museu .mu-bob{animation:mubob 18s linear infinite}
+.museu .mu-l1,.museu .mu-l2{transform-box:fill-box;transform-origin:50% 0}
+.museu .mu-l1{animation:mul1 18s linear infinite}.museu .mu-l2{animation:mul2 18s linear infinite}
+.museu .mu-h{transform-box:fill-box;transform-origin:50% 100%;animation:mucab 18s ease-in-out infinite}
+@keyframes muanda{0%{transform:translate(-30px,200px)}20%{transform:translate(200px,200px)}38%{transform:translate(200px,200px)}58%{transform:translate(400px,200px)}76%{transform:translate(400px,200px)}100%{transform:translate(640px,200px)}}
+@keyframes mucab{0%,21%{transform:none}24%,35%{transform:rotate(-14deg) translateY(-1px)}38%,59%{transform:none}62%,73%{transform:rotate(-8deg)}76%,100%{transform:none}}
+@keyframes mubob{0%{transform:translateY(0)}1.25%{transform:translateY(-2px)}2.5%{transform:translateY(0)}3.75%{transform:translateY(-2px)}5.0%{transform:translateY(0)}6.25%{transform:translateY(-2px)}7.5%{transform:translateY(0)}8.75%{transform:translateY(-2px)}10.0%{transform:translateY(0)}11.25%{transform:translateY(-2px)}12.5%{transform:translateY(0)}13.75%{transform:translateY(-2px)}15.0%{transform:translateY(0)}16.25%{transform:translateY(-2px)}17.5%{transform:translateY(0)}18.75%{transform:translateY(-2px)}20%{transform:translateY(0)}38%{transform:translateY(0)}39.25%{transform:translateY(-2px)}40.5%{transform:translateY(0)}41.75%{transform:translateY(-2px)}43.0%{transform:translateY(0)}44.25%{transform:translateY(-2px)}45.5%{transform:translateY(0)}46.75%{transform:translateY(-2px)}48.0%{transform:translateY(0)}49.25%{transform:translateY(-2px)}50.5%{transform:translateY(0)}51.75%{transform:translateY(-2px)}53.0%{transform:translateY(0)}54.25%{transform:translateY(-2px)}55.5%{transform:translateY(0)}56.75%{transform:translateY(-2px)}58%{transform:translateY(0)}76%{transform:translateY(0)}77.25%{transform:translateY(-2px)}78.5%{transform:translateY(0)}79.75%{transform:translateY(-2px)}81.0%{transform:translateY(0)}82.25%{transform:translateY(-2px)}83.5%{transform:translateY(0)}84.75%{transform:translateY(-2px)}86.0%{transform:translateY(0)}87.25%{transform:translateY(-2px)}88.5%{transform:translateY(0)}89.75%{transform:translateY(-2px)}91.0%{transform:translateY(0)}92.25%{transform:translateY(-2px)}93.5%{transform:translateY(0)}94.75%{transform:translateY(-2px)}96.0%{transform:translateY(0)}97.25%{transform:translateY(-2px)}98.5%{transform:translateY(0)}99.75%{transform:translateY(-2px)}100%{transform:translateY(0)}}
+@keyframes mul1{0%{transform:rotate(18deg)}2.5%{transform:rotate(-18deg)}5.0%{transform:rotate(18deg)}7.5%{transform:rotate(-18deg)}10.0%{transform:rotate(18deg)}12.5%{transform:rotate(-18deg)}15.0%{transform:rotate(18deg)}17.5%{transform:rotate(-18deg)}20%{transform:rotate(0deg)}38%{transform:rotate(0deg)}40.5%{transform:rotate(-18deg)}43.0%{transform:rotate(18deg)}45.5%{transform:rotate(-18deg)}48.0%{transform:rotate(18deg)}50.5%{transform:rotate(-18deg)}53.0%{transform:rotate(18deg)}55.5%{transform:rotate(-18deg)}58%{transform:rotate(0deg)}76%{transform:rotate(0deg)}78.5%{transform:rotate(-18deg)}81.0%{transform:rotate(18deg)}83.5%{transform:rotate(-18deg)}86.0%{transform:rotate(18deg)}88.5%{transform:rotate(-18deg)}91.0%{transform:rotate(18deg)}93.5%{transform:rotate(-18deg)}96.0%{transform:rotate(18deg)}98.5%{transform:rotate(-18deg)}100%{transform:rotate(0deg)}}
+@keyframes mul2{0%{transform:rotate(-18deg)}2.5%{transform:rotate(18deg)}5.0%{transform:rotate(-18deg)}7.5%{transform:rotate(18deg)}10.0%{transform:rotate(-18deg)}12.5%{transform:rotate(18deg)}15.0%{transform:rotate(-18deg)}17.5%{transform:rotate(18deg)}20%{transform:rotate(0deg)}38%{transform:rotate(0deg)}40.5%{transform:rotate(18deg)}43.0%{transform:rotate(-18deg)}45.5%{transform:rotate(18deg)}48.0%{transform:rotate(-18deg)}50.5%{transform:rotate(18deg)}53.0%{transform:rotate(-18deg)}55.5%{transform:rotate(18deg)}58%{transform:rotate(0deg)}76%{transform:rotate(0deg)}78.5%{transform:rotate(18deg)}81.0%{transform:rotate(-18deg)}83.5%{transform:rotate(18deg)}86.0%{transform:rotate(-18deg)}88.5%{transform:rotate(18deg)}91.0%{transform:rotate(-18deg)}93.5%{transform:rotate(18deg)}96.0%{transform:rotate(-18deg)}98.5%{transform:rotate(18deg)}100%{transform:rotate(0deg)}}
+@keyframes muluz{from{opacity:.75}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.museu *{animation:none!important}.museu .mu-p{transform:translate(200px,200px)}}
+/* Matinta Pereira: passeia pela tela, olha botões e rolês e às vezes se assusta. Só transform/opacity. */
+#matinta{position:fixed;left:0;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:72px;height:94px;z-index:4;pointer-events:none;transition-property:transform;transition-timing-function:linear}
+#matinta[hidden]{display:none}
+@media(min-width:900px){#matinta{bottom:6px;width:96px;height:125px}}
+#matinta .mt-vira{width:100%;height:100%}
+#matinta.esq .mt-vira{transform:scaleX(-1)}
+#matinta .mt-svg{width:100%;height:100%;overflow:visible;transform-origin:50% 100%}
+#matinta .mt-cab{transform-box:fill-box;transform-origin:30% 90%;transition:transform .5s ease}
+#matinta.olha .mt-cab{transform:rotate(-16deg)}
+#matinta.anda .mt-svg{animation:mtbob .5s ease-in-out infinite alternate}
+#matinta.anda .mt-saia{transform-box:fill-box;transform-origin:50% 0;animation:mtsaia 1s ease-in-out infinite alternate}
+#matinta .mt-asa{transform-box:fill-box;transform-origin:100% 50%;animation:mtasa 3s ease-in-out infinite}
+#matinta.susto .mt-svg{animation:mtsusto .9s ease-out}
+#matinta.susto .mt-olho{r:2.4px}
+#matinta.susto .mt-asa{animation:mtasa .18s ease-in-out 6}
+#matinta .mt-bal{position:absolute;bottom:100%;left:50%;transform:translate(-50%,6px) scale(.6);opacity:0;background:#fffbe8;color:#2b0b33;font:800 13px/1 Montserrat,sans-serif;padding:7px 10px;border-radius:14px;white-space:nowrap;box-shadow:0 6px 16px -8px #000a;transition:opacity .25s,transform .25s cubic-bezier(.3,1.6,.5,1)}
+#matinta .mt-bal::after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:#fffbe8}
+#matinta.fala .mt-bal{opacity:1;transform:translate(-50%,0) scale(1)}
+@keyframes mtbob{to{transform:translateY(-3px) rotate(1.5deg)}}
+@keyframes mtsaia{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@keyframes mtasa{0%,80%,100%{transform:none}88%{transform:rotate(-30deg)}}
+@keyframes mtsusto{0%{transform:none}20%{transform:translateY(-20px) rotate(-6deg)}35%{transform:translateY(0) rotate(4deg)}50%{transform:translateX(-3px) rotate(-3deg)}65%{transform:translateX(3px)}80%{transform:translateX(-2px)}100%{transform:none}}
+/* Buscar rolê = o sol (o site é de noite por padrão). Lua orbitando o site quando a pessoa rola bem pra baixo. */
+.slgo{background:#ffc93c;color:#4a2a00;border-color:var(--bg);box-shadow:0 0 0 8px #ffc93c33,0 0 0 18px #ffc93c17,0 0 60px 12px #ffc93c66}
+.slgo:hover{background:#ffd65c;transform:scale(1.05)}
+.slgo::after{inset:16px;background:#ffd968;border-radius:50%}
+.slgo::before{inset:-34px;border:0;border-radius:50%;opacity:.95;background:repeating-conic-gradient(#ffc93c 0 6deg,#0000 6deg 30deg);-webkit-mask:radial-gradient(circle,#0000 86px,#000 87px 104px,#0000 105px);mask:radial-gradient(circle,#0000 86px,#000 87px 104px,#0000 105px);animation:cgira 36s linear infinite}
+.slgo .sl-lupa,.slgo .sl-txt{z-index:1}
+.slgo .sl-lupa svg{color:#5a3300;filter:none}
+.slgo .sl-txt{color:#4a2a00}
+.slgo .o-sol,.nav .go .o-sol{display:none}
+.slgo .orbita{inset:-48px;border-color:#f6e7b544}
+.nav .go .orb{background:#ffc93c;color:#5a3300;box-shadow:0 0 0 4px #ffc93c33,0 0 24px 4px #ffc93c88}
+.nav .go .orb svg{filter:none}
+#ceu .c-luaorb{left:50%;top:50%;width:0;height:0;opacity:0;transition:opacity 1.6s ease;animation:luax 48s ease-in-out infinite alternate}
+#ceu .c-luaorb b{position:absolute;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;box-shadow:inset -22px 11px 0 0 #f6e7b5;animation:luay 48s ease-in-out infinite alternate;animation-delay:-12s}
+@keyframes luax{from{transform:translateX(-42vw)}to{transform:translateX(42vw)}}
+@keyframes luay{0%{transform:translateY(-34vh) scale(.8)}25%{transform:translateY(0) scale(1)}50%{transform:translateY(34vh) scale(1.25)}75%{transform:translateY(0) scale(1)}100%{transform:translateY(-34vh) scale(.8)}}
+:root.fundo:not(.tema-manha):not(.tema-tarde):not(.viagem) #ceu .c-luaorb{opacity:1}
+:root.fundo:not(.tema-manha):not(.tema-tarde):not(.viagem) #ceu .c-lua{opacity:0;transform:translateY(-40px)}
+@media(prefers-reduced-motion:reduce){#ceu .c-luaorb,#ceu .c-luaorb b{animation:none}.slgo::before{animation:none}}
 #mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 #mapov[hidden]{display:none}
 .mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
@@ -668,7 +722,7 @@ h3{font-size:18px;margin-top:30px}
     <small>Fotos: Wikimedia Commons, com crédito em cada rolê.</small>
   </div>
   <div class="phone" id="phone">
-    <div id="ceu" aria-hidden="true"><i class="c-estrelas"></i><i class="c-lua"></i><i class="c-poente"></i><i class="c-soltarde"></i><i class="c-sol"></i><i class="c-raios"></i><i class="v v-mata"></i><i class="v v-lado e"></i><i class="v v-lado d"></i><i class="v v-olho o1"></i><i class="v v-olho o2"></i><i class="v v-olho o3"></i><i class="v v-olho o4"></i></div>
+    <div id="ceu" aria-hidden="true"><i class="c-estrelas"></i><i class="c-lua"></i><i class="c-poente"></i><i class="c-soltarde"></i><i class="c-sol"></i><i class="c-raios"></i><i class="c-luaorb"><b></b></i><i class="v v-mata"></i><i class="v v-lado e"></i><i class="v v-lado d"></i><i class="v v-olho o1"></i><i class="v v-olho o2"></i><i class="v v-olho o3"></i><i class="v v-olho o4"></i></div>
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
         <header class="top">
@@ -737,6 +791,7 @@ h3{font-size:18px;margin-top:30px}
     <div id="geo" style="display:none;position:fixed;inset:0;z-index:90;background:rgba(20,8,30,.62);align-items:flex-end;justify-content:center"></div>
     <div id="mapov" role="dialog" aria-label="Rolês perto de você" hidden></div>
     <div class="toast" id="toast" hidden></div>
+    <div id="matinta" aria-hidden="true" hidden><b class="mt-bal"></b><div class="mt-vira"><svg class="mt-svg" viewBox="0 0 100 130"><ellipse cx="44" cy="126" rx="34" ry="4" fill="#0005"/><path class="mt-bg" d="M74 40Q79 82 72 124" stroke="#6b3f22" stroke-width="3.6" fill="none" stroke-linecap="round"/><circle cx="72" cy="124" r="2.6" fill="#6b3f22"/><g class="mt-ave"><ellipse cx="74" cy="33" rx="7" ry="5" fill="#d9ccb0"/><circle cx="79" cy="28" r="3.6" fill="#d9ccb0"/><path d="M82 28l5 1-5 1.4z" fill="#e0b84a"/><circle cx="80" cy="27" r=".9" fill="#111"/><path d="M77 25l1-4 1 3 1-4 1 4" stroke="#111" stroke-width="1" fill="none"/><path class="mt-asa" d="M73 32q-9-8-13-1q6 2 13 4z" fill="#8a6a4a"/></g><ellipse class="mt-pe" cx="32" cy="124" rx="7" ry="3" fill="#3a2a1a"/><ellipse class="mt-pe p2" cx="52" cy="124" rx="7" ry="3" fill="#3a2a1a"/><path class="mt-saia" d="M24 70Q15 108 8 124H70Q64 100 60 70Z" fill="#6e6b2c"/><path d="M34 78Q30 104 26 122M48 78Q50 104 52 122" stroke="#55531f" stroke-width="3" fill="none"/><path d="M24 46Q19 70 26 82Q44 88 62 77Q66 58 58 44Q42 37 24 46Z" fill="#7b4b5c"/><path d="M22 48Q30 68 41 72Q34 56 36 44Z" fill="#5a3a2a"/><path d="M50 58Q62 61 70 58" stroke="#c98a2e" stroke-width="7" stroke-linecap="round" fill="none"/><circle cx="73" cy="58" r="3.6" fill="#e2b08a"/><g class="mt-cab"><path d="M30 46Q24 22 42 15Q59 12 59 30Q59 41 52 47Q40 51 30 46Z" fill="#a8323a"/><path d="M48 25Q56 25 57 31L64 35Q59 37 57 38Q56 44 50 44Q45 40 48 25Z" fill="#e2b08a"/><circle class="mt-olho" cx="53" cy="30" r="1.3" fill="#222"/><path d="M52 41q2 1 3.4 0" stroke="#7a3b2a" stroke-width="1.1" fill="none"/><path d="M47 25q-3 6-1 15" stroke="#cfcfcf" stroke-width="2.2" fill="none"/></g></svg></div></div>
   </div>
 </div>
 
@@ -806,7 +861,7 @@ const QS=[
 {k:"tur",q:"Quando você quer sair?",o:[["Dia","Manhã e começo da tarde","sun","#e0a000"],["Tarde","Fim de tarde e pôr do sol","sunset","#e07b00"],["Noite","Show, bar e festa","moon","#5b1670"]]},
 {k:"int",q:"Que tipo de rolê?",o:[["Vibes","Festas, shows, festivais de música e rolês de rua","loud","#d6336c"],["História e cultura","Museus, monumentos e galerias de arte","roof","#0c8599"],["Natureza","Pedal no Utinga, Combu, parques e trilhas","calm","#1f9d55"],["Compras","Brechós, feirinhas e mercados","bag","#7048e8"],["Gastronomia","Festivais gastronômicos e feiras de comida","food","#e07b00"],["Artesanato","Aprender cerâmica, pintura, música","any","#1c7ed6"],["Jogar","Card games, board games, torneios e games","any","#2b8a3e"],["Treinar","Academia, corrida de rua e esporte","any","#c2255c"]]},
 {k:"gen",so:"Vibes",q:"Que gênero musical você quer ouvir?",sub:"Mostramos primeiro os rolês mais baratos",o:[["Eletrônica","Festa, DJ, techno e house","loud","#7048e8"],["Pagode e samba","Roda de samba e pagode","loud","#e07b00"],["Rock","Rock, metal e indie","loud","#5b1670"],["MPB e pop","MPB, pop e acústico","loud","#1c7ed6"],["Funk e rap","Funk, rap, hip-hop e trap","loud","#c2255c"],["Brega e aparelhagem","Brega, tecnobrega e melody","loud","#d6336c"],["Reggae","Reggae e dub","loud","#1f9d55"],["Sertanejo e forró","Sertanejo, forró e piseiro","loud","#b07000"],["Carimbó e regional","Carimbó e música da Amazônia","loud","#0c8599"],["Tanto faz","Qualquer gênero","any","#6f5876"]]},
-{k:"sit",q:"Lugar pra sentar ou rolê em pé?",o:[["Lugar pra sentar","Mesa, cadeira ou banco","chair","#1c7ed6"],["Rolê em pé","Pista, roda, feira ou trilha","stand","#7048e8"]]}];
+{k:"sit",nao:"Treinar",q:"Lugar pra sentar ou rolê em pé?",o:[["Lugar pra sentar","Mesa, cadeira ou banco","chair","#1c7ed6"],["Rolê em pé","Pista, roda, feira ou trilha","stand","#7048e8"]]}];
 const CONSUMO=30;
 const entrada=pr=>{const t=nrm(pr);if(!t)return null;if(/^(gratis|gratuit|entrada franca|entrada gratuita|free)/.test(t))return 0;for(const m of t.matchAll(/r\$\s*(\d+(?:\.\d{3})*(?:,\d+)?)/g)){if(/(chopp?|cerveja|drinks?|doses?|balde|combo|petiscos?|long ?neck)\s*(a partir de|por|de)?\s*$/.test(t.slice(Math.max(0,m.index-28),m.index)))continue;return parseFloat(m[1].replace(/\./g,"").replace(",","."))}return null};
 const custo=pr=>{const v=entrada(pr);return v==null?null:v+CONSUMO};
@@ -829,7 +884,7 @@ const sitOk=e=>!ans.sit||e.sit==="a"||(ans.sit==="Rolê em pé"?"p":"s")===e.sit
 const genOk=e=>!ans.gen||ans.gen==="Tanto faz"||ans.int!=="Vibes"||!GEN[ans.gen]||GEN[ans.gen].test(nrm([e.t,e.g,e.d,e.mus].join(" ")));
 const freeFirst=(a,c)=>((a.v===CONSUMO?0:1)-(c.v===CONSUMO?0:1))||((a.v??1e9)-(c.v??1e9));
 const calmo=()=>false;
-const qlist=()=>QS.filter(q=>!q.so||ans.int===q.so);
+const qlist=()=>QS.filter(q=>(!q.so||ans.int===q.so)&&(!q.nao||ans.int!==q.nao));
 const txt=e=>[e.t,e.g,e.d].join(" ");
 const CALM={"Oficina de artesanato":e=>e.cat==="oficina","Jogos e Pokémon TCG":e=>e.cat==="geek"&&/pok[eé]mon|tcg|carta|jogo|board|tabuleiro/i.test(txt(e)),"Cinema":e=>/cinema|cine |filme|mostra de cinema/i.test(txt(e)),"Teatro e dança":e=>/teatro|pe[çc]a|musical|bal[eé]|dan[çc]a|espet[aá]culo|quebra-nozes/i.test(e.g+" "+e.t)&&!/cinema/i.test(e.g),"Natureza e passeio":e=>e.cat==="manha"||e.cat==="feira","Tanto faz":()=>true};
 const QF=[["perto","Lugares próximos","pin"],["acess","Acessíveis","acess"],["fechado","Ambiente fechado","roof"]];
@@ -1125,6 +1180,8 @@ function renderTour(){
   b.innerHTML=`<h2>Seu roteiro em Belém</h2><p class="date">${esc(mode[1])} · ordem pensada pra andar menos</p><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${all.length}</b><span>Paradas</span></div><div><b>${dur(tot)}</b><span>Duração</span></div><div><b>${dist.toFixed(1).replace(".",",")}</b><span>km no total</span></div></div>${over}${miniMap(all)}${days.map((d,i)=>{let lunch=0;return `${days.length>1?`<h3>Dia ${i+1}</h3>`:""}<a class="btn maps" href="${esc(dirUrl(d))}" target="_blank" rel="noopener">${IC.pin}Abrir ${days.length>1?"dia "+(i+1):"rota"} no Google Maps</a>${d.map(s=>{const e=evAt(s.p),L=!lunch&&s.end>=690&&s.at<=810;if(L)lunch=1;return `${s.leg?`<div class="leg"><span></span><div>${IC[s.leg.ic]}${esc(s.leg.how)} · ${s.leg.d.toFixed(1).replace(".",",")} km · ~${s.leg.min} min</div></div>`:""}<div class="stop"><span class="tm">${hm(s.at)}</span><div class="sbody" data-n="${all.indexOf(s)+1}"><strong>${esc(s.p.n)}</strong><span class="sub">${esc(s.p.b)} · fica ~${dur(s.p.min)} · ${esc(s.p.preco)}</span>${s.p.tip?`<p class="note">${esc(s.p.tip)}</p>`:""}${L?`<p class="lunch">Boa hora pra almoçar por aqui</p>`:""}${e?`<span class="badges"><span class="m">${esc(e.dia)} ${esc(e.hora)}: ${esc(e.t)}</span></span>`:""}<a class="addr" href="${mapsPl(s.p)}" target="_blank" rel="noopener">${IC.pin}<span>Ver no mapa</span></a></div></div>`}).join("")}`}).join("")}<div class="acts" style="margin-top:16px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener" style="color:#1f9d55">${IC.wa}WhatsApp</a><button class="btn" data-tedit>Editar lugares</button></div><button class="redo" data-treset style="margin-top:14px">Começar outro roteiro</button><p class="note">Horários, preços e distâncias são aproximados. Confira o funcionamento de cada lugar antes de ir. No Google Maps a rota abre com o meio de transporte escolhido.</p>`;
 }
 function tema(){const r=document.documentElement,v={Dia:"manha",Tarde:"tarde"}[ans.tur]||"",cur=r.classList.contains("tema-manha")?"manha":r.classList.contains("tema-tarde")?"tarde":"";if(v===cur)return;suave();r.classList.remove("tema-manha","tema-tarde");if(v)r.classList.add("tema-"+v)}
+const CENA_MUSEU='<div class="museu" role="img" aria-label="Ilustração: uma pessoa visitando, à noite, um museu com urnas de cerâmica de inspiração marajoara"><svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="mz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff3c8" stop-opacity="0"/></linearGradient></defs><rect width="600" height="220" fill="#17110d"/><rect y="182" width="600" height="38" fill="#2b1f17"/><rect x="40" y="40" width="46" height="62" rx="3" fill="#241a14" stroke="#3a2b20" stroke-width="3"/><circle cx="63" cy="62" r="9" fill="#a4432a" opacity=".7"/><circle cx="63" cy="84" r="6" fill="#a4432a" opacity=".5"/><rect x="520" y="44" width="40" height="54" rx="3" fill="#241a14" stroke="#3a2b20" stroke-width="3"/><path d="M530 80q10-22 20 0" stroke="#e9dcc2" stroke-width="3" fill="none" opacity=".6"/><polygon class="mu-luz" points="122,0 138,0 190,182 70,182" fill="url(#mz)"/><polygon class="mu-luz l2" points="292,0 308,0 372,182 228,182" fill="url(#mz)"/><polygon class="mu-luz l3" points="462,0 478,0 530,182 410,182" fill="url(#mz)"/><rect x="98" y="150" width="64" height="34" fill="#3a2b20"/><path d="M114 92h32l-4 10c14 10 16 34 6 48h-36c-10-14-8-38 6-48z" fill="#a4432a"/><rect x="110" y="88" width="40" height="6" rx="3" fill="#7d2f1e"/><path d="M120 120a7 7 0 1 1 7 7a4 4 0 1 1-4-4M140 120a7 7 0 1 0-7 7" stroke="#e9dcc2" stroke-width="2.4" fill="none"/><path d="M114 140h32" stroke="#2a1d17" stroke-width="3"/><rect x="256" y="182" width="88" height="2" fill="#3a2b20"/><rect x="250" y="160" width="100" height="24" fill="#3a2b20"/><rect x="262" y="62" width="76" height="9" rx="4" fill="#b4553a"/><path d="M270 71h60l-4 18h-52z" fill="#e9dcc2"/><path d="M274 89c-46 8-52 62-12 71h76c40-9 34-63-12-71z" fill="#e9dcc2"/><path d="M278 92h44l-2 34c-6 6-34 6-40 0z" fill="#a4432a"/><circle cx="289" cy="106" r="8" fill="#e9dcc2" stroke="#2a1d17" stroke-width="3"/><circle cx="289" cy="106" r="3" fill="#2a1d17"/><circle cx="311" cy="106" r="8" fill="#e9dcc2" stroke="#2a1d17" stroke-width="3"/><circle cx="311" cy="106" r="3" fill="#2a1d17"/><path d="M294 93h12v3h-4.5v8h-3v-8h-4.5z" fill="#7d2f1e"/><circle cx="300" cy="120" r="4.5" fill="none" stroke="#2a1d17" stroke-width="2.5"/><path d="M262 138a9 9 0 1 1 9 9a5 5 0 1 1-5-5M338 138a9 9 0 1 0-9 9a5 5 0 1 0 5-5" stroke="#2a1d17" stroke-width="3" fill="none"/><path d="M258 152h8v-5h8v5h8v-5h8v5h8v-5h8v5h8v-5h8v5h8v-5h8v5h8" stroke="#a4432a" stroke-width="3" fill="none"/><rect x="436" y="156" width="72" height="28" fill="#3a2b20"/><path d="M446 118h52c4 22-6 38-26 38s-30-16-26-38z" fill="#e9dcc2"/><path d="M446 118h52" stroke="#a4432a" stroke-width="5"/><path d="M456 132l8 8 8-8 8 8 8-8" stroke="#2a1d17" stroke-width="2.6" fill="none"/><g transform="translate(424 176)"><ellipse rx="9" ry="6" fill="#a4432a"/><circle cx="10" cy="-1" r="3" fill="#a4432a"/><path d="M-5-2l4 3 4-3" stroke="#e9dcc2" stroke-width="1.4" fill="none"/></g><g class="mu-p"><g class="mu-bob"><g class="mu-l1"><rect x="-6" y="-26" width="6" height="26" rx="3" fill="#2a2f45"/></g><g class="mu-l2"><rect x="1" y="-26" width="6" height="26" rx="3" fill="#232838"/></g><rect x="-10" y="-56" width="20" height="32" rx="8" fill="#f2b705"/><rect x="-14" y="-52" width="8" height="20" rx="4" fill="#c8102e"/><g class="mu-h"><circle cx="0" cy="-66" r="9" fill="#9a6a4a"/><path d="M-9-68a9 9 0 0 1 18-2c-6-4-12-3-18 2z" fill="#1a120d"/><circle cx="5" cy="-67" r="1.3" fill="#1a120d"/></g></g></g></svg></div>';
+const museu=()=>ans.tur==="Noite"&&ans.int==="História e cultura";
 let pickT=0;
 function suave(){const r=document.documentElement;r.classList.add("mudando");clearTimeout(suave.t);suave.t=setTimeout(()=>r.classList.remove("mudando"),3200)}
 function renderSearch(){
@@ -1133,7 +1190,7 @@ function renderSearch(){
   if(tour.on)return renderTour();
   if(step<QQ.length){
     const Q=QQ[step];
-    b.innerHTML=`${step===0?tcard():""}<div class="quiz"><div class="prog">${QQ.map((_,i)=>`<b class="${i<=step?"on":""}"></b>`).join("")}</div><span class="step">Pergunta ${step+1} de ${QQ.length}</span><h2>${Q.q}</h2>${Q.sub?`<p class="date">${Q.sub}</p>`:""}<div class="opts">${Q.o.map(o=>`<button class="opt${ans[Q.k]===o[0]?" sel":""}" data-ans="${o[0]}" style="--c:${o[3]}"><span class="ic">${IC[o[2]]}</span><span>${o[0]}${o[1]?`<small>${o[1]}</small>`:""}</span></button>`).join("")}</div><div class="qnav"><button class="link" data-back${step?"":" style=\"visibility:hidden\""}>← Voltar</button><button class="link" data-skip>Pular pergunta</button></div>${step===0?`<h3 style="margin-top:26px">Ou vá direto por categoria</h3><div class="chips">${catChips("catgo")}</div>`:""}</div>`;
+    b.innerHTML=`${museu()?CENA_MUSEU:""}${step===0?tcard():""}<div class="quiz"><div class="prog">${QQ.map((_,i)=>`<b class="${i<=step?"on":""}"></b>`).join("")}</div><span class="step">Pergunta ${step+1} de ${QQ.length}</span><h2>${Q.q}</h2>${Q.sub?`<p class="date">${Q.sub}</p>`:""}<div class="opts">${Q.o.map(o=>`<button class="opt${ans[Q.k]===o[0]?" sel":""}" data-ans="${o[0]}" style="--c:${o[3]}"><span class="ic">${IC[o[2]]}</span><span>${o[0]}${o[1]?`<small>${o[1]}</small>`:""}</span></button>`).join("")}</div><div class="qnav"><button class="link" data-back${step?"":" style=\"visibility:hidden\""}>← Voltar</button><button class="link" data-skip>Pular pergunta</button></div>${step===0?`<h3 style="margin-top:26px">Ou vá direto por categoria</h3><div class="chips">${catChips("catgo")}</div>`:""}</div>`;
     return;
   }
   const I=ans.int,cv=e=>custo(e.preco);
@@ -1154,7 +1211,7 @@ function renderSearch(){
   const evI=({e,v})=>`<button class="item sq${tz(e)}" data-open="${e.id}">${art(e,"thumb")}<span class="txt"><strong>${esc(e.t)}</strong><span class="sub">${esc(e.lugar)}${nearTag(e)||(e.km!=null?" · "+String(e.km).replace(".",",")+" km":"")}</span><span class="when">${esc(e.dia)}, ${esc(e.hora)} · ${esc(e.preco)}</span><span class="badges">${evDest(e)?`<span class="m">Destaque TCG</span>`:""}${cost(v)}${v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}${e.acess?"<span>Acessível</span>":""}${e.fechado?"<span>Fechado</span>":""}</span></span>${heart(e)}</button>`;
   const plI=x=>x.p?`<button class="item tour" data-pl="${x.p.id}">${plArt(x.p,"thumb")}<span class="txt"><strong>${esc(x.p.n)}</strong><span class="sub">${esc(x.p.b)} · ${esc(TIPO[x.p.tipo])}</span><span class="when">${esc(x.p.h)}</span><span class="badges">${cost(x.v)}${x.v===CONSUMO?`<span>~${brl(CONSUMO)} com consumo</span>`:""}</span></span></button>`:lItem(x.l);
   const got=qlist().map(q=>ans[q.k]).filter(Boolean);
-  b.innerHTML=`<h2>Rolês pra você</h2><div class="ans">${got.length?got.map(a=>`<span>${esc(a)}</span>`).join(""):"<span>Sem preferências</span>"}</div><button class="redo" data-redo>Refazer perguntas</button>
+  b.innerHTML=`${museu()?CENA_MUSEU:""}<h2>Rolês pra você</h2><div class="ans">${got.length?got.map(a=>`<span>${esc(a)}</span>`).join(""):"<span>Sem preferências</span>"}</div><button class="redo" data-redo>Refazer perguntas</button>
   <h3>${near?"Mais próximos do que você pediu":R.length+" "+(R.length===1?"rolê com data":"rolês com data")}</h3>${near?`<p class="note" style="margin:-4px 0 10px">${near}</p>`:""}${R.length?byDay(R,x=>x.e,evI,!near):`<div class="list"><div class="empty"><b>Nenhum rolê na agenda com essas respostas</b>Tente outro horário, outro gênero ou tire um filtro.${qf.size?`<br><br><button class="btn" data-clearqf>Limpar filtro rápido</button>`:""}</div></div>`}
   ${P.length?`<h3>Lugares pra ir <small>${P.length}</small></h3><div class="list">${P.slice(0,12).map(plI).join("")}</div>`:""}
   ${U.length?`<h3>Valor a confirmar <small>${U.length}</small></h3><p class="note" style="margin:-4px 0 10px">Combinam com você, mas o preço ainda não foi divulgado.</p><div class="list">${U.slice(0,8).map(evI).join("")}</div>`:""}
@@ -1816,7 +1873,7 @@ $("phone").addEventListener("click",ev=>{
   if(D.lembrar)return lembrar(byId(+D.lembrar));if(D.avisar)return avisar(byId(+D.avisar));
   if(D.nshare)return nshare(byId(+D.nshare));
   if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
-  if(D.ans){if(t.classList.contains("pick"))return;const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}const r=t.getBoundingClientRect(),kb=!ev.detail;t.style.setProperty("--x",(kb?r.width/2:ev.clientX-r.left)+"px");t.style.setProperty("--y",(kb?r.height/2:ev.clientY-r.top)+"px");t.closest(".opts")?.classList.add("busy");t.classList.add("pick");vibra();if(k==="tur")tema();pickT=setTimeout(()=>{step++;renderSearch();top()},matchMedia("(prefers-reduced-motion:reduce)").matches?80:440);return}
+  if(D.ans){if(t.classList.contains("pick"))return;const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}if(k==="int"&&D.ans==="Treinar")delete ans.sit;const r=t.getBoundingClientRect(),kb=!ev.detail;t.style.setProperty("--x",(kb?r.width/2:ev.clientX-r.left)+"px");t.style.setProperty("--y",(kb?r.height/2:ev.clientY-r.top)+"px");t.closest(".opts")?.classList.add("busy");t.classList.add("pick");vibra();if(k==="tur")tema();pickT=setTimeout(()=>{step++;renderSearch();top()},matchMedia("(prefers-reduced-motion:reduce)").matches?80:440);return}
   if(has("back")){step=Math.max(0,step-1);return renderSearch()}
   if(has("skip")){delete ans[qlist()[step].k];step++;renderSearch();return top()}
   if(has("redo")){step=0;ans={};cat=null;qf.clear();renderSearch();return top()}
@@ -1896,5 +1953,26 @@ function renderStatus(){const el=$("fonteinfo");if(!el)return;
     if(ST.gostos&&shareOn())syncPerfil();if(tab==="perfil"&&ptab==="gos")renderPerfil()}
 }catch(e){}})();
 renderAll();renderStatus();
+{const sc=$("scroller");let f=false;sc.addEventListener("scroll",()=>{const n=sc.scrollTop>sc.clientHeight*1.4;if(n!==f){f=n;document.documentElement.classList.toggle("fundo",n)}},{passive:true})}
+/* Matinta Pereira: anda pela tela, para em botões e rolês visíveis e às vezes se assusta. */
+(()=>{const el=$("matinta");if(!el||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const bal=el.querySelector(".mt-bal"),w=ms=>new Promise(r=>setTimeout(r,ms)),SUSTO=/terror|assombr|halloween|rave|aparelhagem|metal|rock|funk|brega|techno|festival|bloco/i,FRASE=["Vixe!","Égua!","Ai, credo!","Misericórdia!"];
+  let x=-140,ocupada=false;
+  const pos=()=>{el.style.transform=`translateX(${x}px)`};
+  const fala=async(t,ms)=>{bal.textContent=t;el.classList.add("fala");await w(ms);el.classList.remove("fala")};
+  const vai=async(nx,vel=70)=>{const d=Math.abs(nx-x);if(d<4)return;el.classList.toggle("esq",nx<x);el.classList.add("anda");el.style.transitionDuration=(d/vel)+"s";x=nx;pos();await w(d/vel*1000);el.classList.remove("anda")};
+  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden;
+  const alvos=()=>{const H=innerHeight;return [...document.querySelectorAll("#scroller .item,#scroller .big,#busca .opt,#scroller .btn,.slgo,#scroller .gcard")].filter(e=>{if(!e.offsetParent)return false;const r=e.getBoundingClientRect();return r.width>40&&r.top>70&&r.bottom<H-60&&r.left>-10&&r.right<innerWidth+10})};
+  async function passeio(){if(ocupada||!livre())return;ocupada=true;const W=el.offsetWidth;x=-W-20;el.style.transitionDuration="0s";el.classList.remove("esq");pos();el.hidden=false;await w(60);
+    if(Math.random()<.5)fala("Fiiiiu…",1600);
+    const A=alvos().sort(()=>Math.random()-.5).slice(0,3).sort((a,b)=>a.getBoundingClientRect().left-b.getBoundingClientRect().left);
+    for(const a of A){if(!livre())break;const r=a.getBoundingClientRect();await vai(Math.max(0,Math.min(innerWidth-W,r.left+r.width/2-W/2)));
+      el.classList.add("olha");await w(1100);
+      if(SUSTO.test(a.textContent)||Math.random()<.25){el.classList.remove("olha");el.classList.add("susto");fala(FRASE[Math.floor(Math.random()*FRASE.length)],1400);await w(1000);el.classList.remove("susto");await vai(x<innerWidth/2?-W-30:innerWidth+30,170);break}
+      await w(500);el.classList.remove("olha")}
+    if(x>-W&&x<innerWidth)await vai(innerWidth+30);
+    el.hidden=true;ocupada=false}
+  setTimeout(passeio,7000);setInterval(passeio,55000);
+})();
 }
 </script>
