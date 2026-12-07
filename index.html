@@ -506,6 +506,49 @@ h3{font-size:18px;margin-top:30px}
 .chat{top:76px}
 .toast{left:auto;right:32px;bottom:32px;width:min(400px,calc(100% - 64px))}
 }
+/* Buscar rolê: centralizado, tema por período (manhã/tarde/noite) e animação flat das opções */
+#busca .quiz,#busca .tcard{max-width:680px;margin-inline:auto}
+#busca .quiz{text-align:center}
+#busca .prog{max-width:420px;margin-inline:auto}
+#busca .opts{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+#busca .opt{flex-direction:column;justify-content:center;text-align:center;gap:10px;padding:18px 12px;position:relative;overflow:hidden;isolation:isolate}
+#busca .qnav{justify-content:center;gap:32px}
+#busca .chips,#busca>.ans{justify-content:center}
+#busca>h2,#busca>h3,#busca>.note{text-align:center}
+#busca>.redo{display:block;margin:2px auto 0}
+@media(max-width:899px){#busca .opts .opt:last-child:nth-child(odd){grid-column:1/-1}}
+#busca .opt::before{content:"";position:absolute;left:var(--x,50%);top:var(--y,50%);width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--c);transform:scale(0);z-index:-1}
+#busca .opt.pick{color:#fff;border-color:var(--c);animation:oppop .42s cubic-bezier(.3,1.6,.5,1)}
+#busca .opt.pick::before{animation:openche .42s cubic-bezier(.2,.7,.3,1) forwards}
+#busca .opt.pick small{color:#ffffffd9}
+#busca .opt.pick .ic{background:#fff;color:var(--c);animation:oppula .42s ease}
+#busca .opts.busy{pointer-events:none}
+#busca .opts.busy .opt:not(.pick){opacity:.4;transition:opacity .2s}
+@keyframes openche{to{transform:scale(70)}}
+@keyframes oppop{30%{transform:scale(.95)}70%{transform:scale(1.04)}100%{transform:none}}
+@keyframes oppula{40%{transform:translateY(-6px) rotate(-10deg)}100%{transform:none}}
+:root.tema-manha,:root.tema-tarde{color-scheme:light}
+:root.tema-noite{color-scheme:dark}
+:root.tema-tarde{--bg:#fff6ec;--page:#fff0e0;--soft:#ffeedd;--line:#f6dfc6}
+.phone{transition:background-color .5s}
+.screens{position:relative;z-index:1}
+#ceu{--ct:18px;position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .6s}
+.tema-manha #ceu,.tema-tarde #ceu,.tema-noite #ceu{opacity:1}
+#ceu::before,#ceu::after{content:"";position:absolute}
+.tema-manha #ceu::after{top:var(--ct);right:22px;width:56px;height:56px;border-radius:50%;background:#ffc83d;box-shadow:0 0 0 10px #ffc83d26}
+.tema-manha #ceu::before{top:calc(var(--ct) - 22px);right:0;width:100px;height:100px;border-radius:50%;background:repeating-conic-gradient(#ffc83d 0 7deg,#0000 7deg 30deg);-webkit-mask:radial-gradient(circle,#0000 41px,#000 42px 50px,#0000 51px);mask:radial-gradient(circle,#0000 41px,#000 42px 50px,#0000 51px);animation:cgira 40s linear infinite}
+.tema-tarde #ceu{background:linear-gradient(180deg,#ffd9b0,#ffd9b000 340px)}
+.tema-tarde #ceu::after{top:calc(var(--ct) - 10px);right:-34px;width:140px;height:140px;border-radius:50%;background:#ffa24c;box-shadow:0 0 0 16px #ffa24c30,0 0 0 38px #ffa24c17;animation:cpulsa 5s ease-in-out infinite alternate}
+.tema-noite #ceu{background-image:radial-gradient(1.6px 1.6px at 12% 22%,#fff 95%,#0000),radial-gradient(1.2px 1.2px at 38% 8%,#ffffffcc 95%,#0000),radial-gradient(1.8px 1.8px at 64% 30%,#fff 95%,#0000),radial-gradient(1.1px 1.1px at 86% 62%,#ffffffb3 95%,#0000),radial-gradient(1.4px 1.4px at 24% 74%,#ffffffd9 95%,#0000),radial-gradient(1px 1px at 52% 88%,#ffffffa6 95%,#0000);background-size:300px 260px}
+.tema-noite #ceu::before{inset:0;background-image:radial-gradient(2px 2px at 30% 40%,#fff 95%,#0000),radial-gradient(1.6px 1.6px at 72% 14%,#fff 95%,#0000),radial-gradient(2px 2px at 90% 84%,#fff8d6 95%,#0000);background-size:420px 380px;animation:cpisca 3.2s ease-in-out infinite alternate}
+.tema-noite #ceu::after{top:var(--ct);right:26px;width:46px;height:46px;border-radius:50%;box-shadow:inset -13px 7px 0 0 #f6e7b5}
+@keyframes cgira{to{transform:rotate(1turn)}}
+@keyframes cpulsa{to{transform:scale(1.05)}}
+@keyframes cpisca{from{opacity:.25}to{opacity:1}}
+#busca .quiz h3{justify-content:center}
+.tema-noite .brand img{background:#fff;border-radius:14px;padding:6px 12px;box-sizing:border-box}
+@media(min-width:900px){#ceu{--ct:100px}#s-buscar{margin-inline:auto}.tema-noite .nav::before{background-color:#fff;background-origin:content-box;background-clip:border-box;padding:6px 12px;border-radius:12px;box-sizing:border-box;width:200px;height:48px}}
+@media(prefers-reduced-motion:reduce){#ceu::before,#ceu::after,#busca .opt.pick,#busca .opt.pick::before,#busca .opt.pick .ic{animation-duration:.01s!important;animation-iteration-count:1!important}}
 #mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 #mapov[hidden]{display:none}
 .mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
@@ -532,6 +575,7 @@ h3{font-size:18px;margin-top:30px}
     <small>Fotos: Wikimedia Commons, com crédito em cada rolê.</small>
   </div>
   <div class="phone" id="phone">
+    <div id="ceu" aria-hidden="true"></div>
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
         <header class="top">
@@ -987,8 +1031,10 @@ function renderTour(){
   const txt="Meu roteiro em Belém:\n"+days.map((d,i)=>(days.length>1?`Dia ${i+1}\n`:"")+d.map(s=>`${hm(s.at)} ${s.p.n}`).join("\n")+"\nRota: "+dirUrl(d)).join("\n\n");
   b.innerHTML=`<h2>Seu roteiro em Belém</h2><p class="date">${esc(mode[1])} · ordem pensada pra andar menos</p><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${all.length}</b><span>Paradas</span></div><div><b>${dur(tot)}</b><span>Duração</span></div><div><b>${dist.toFixed(1).replace(".",",")}</b><span>km no total</span></div></div>${over}${miniMap(all)}${days.map((d,i)=>{let lunch=0;return `${days.length>1?`<h3>Dia ${i+1}</h3>`:""}<a class="btn maps" href="${esc(dirUrl(d))}" target="_blank" rel="noopener">${IC.pin}Abrir ${days.length>1?"dia "+(i+1):"rota"} no Google Maps</a>${d.map(s=>{const e=evAt(s.p),L=!lunch&&s.end>=690&&s.at<=810;if(L)lunch=1;return `${s.leg?`<div class="leg"><span></span><div>${IC[s.leg.ic]}${esc(s.leg.how)} · ${s.leg.d.toFixed(1).replace(".",",")} km · ~${s.leg.min} min</div></div>`:""}<div class="stop"><span class="tm">${hm(s.at)}</span><div class="sbody" data-n="${all.indexOf(s)+1}"><strong>${esc(s.p.n)}</strong><span class="sub">${esc(s.p.b)} · fica ~${dur(s.p.min)} · ${esc(s.p.preco)}</span>${s.p.tip?`<p class="note">${esc(s.p.tip)}</p>`:""}${L?`<p class="lunch">Boa hora pra almoçar por aqui</p>`:""}${e?`<span class="badges"><span class="m">${esc(e.dia)} ${esc(e.hora)}: ${esc(e.t)}</span></span>`:""}<a class="addr" href="${mapsPl(s.p)}" target="_blank" rel="noopener">${IC.pin}<span>Ver no mapa</span></a></div></div>`}).join("")}`}).join("")}<div class="acts" style="margin-top:16px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener" style="color:#1f9d55">${IC.wa}WhatsApp</a><button class="btn" data-tedit>Editar lugares</button></div><button class="redo" data-treset style="margin-top:14px">Começar outro roteiro</button><p class="note">Horários, preços e distâncias são aproximados. Confira o funcionamento de cada lugar antes de ir. No Google Maps a rota abre com o meio de transporte escolhido.</p>`;
 }
+function tema(){const r=document.documentElement,v={Dia:"manha",Tarde:"tarde",Noite:"noite"}[ans.tur];r.classList.remove("tema-manha","tema-tarde","tema-noite");if(v)r.classList.add("tema-"+v)}
+let pickT=0;
 function renderSearch(){
-  const QQ=qlist();
+  clearTimeout(pickT);tema();const QQ=qlist();
   const b=$("busca");
   if(tour.on)return renderTour();
   if(step<QQ.length){
@@ -1675,7 +1721,7 @@ $("phone").addEventListener("click",ev=>{
   if(D.lembrar)return lembrar(byId(+D.lembrar));if(D.avisar)return avisar(byId(+D.avisar));
   if(D.nshare)return nshare(byId(+D.nshare));
   if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
-  if(D.ans){const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}step++;renderSearch();return top()}
+  if(D.ans){if(t.classList.contains("pick"))return;const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}const r=t.getBoundingClientRect(),kb=!ev.detail;t.style.setProperty("--x",(kb?r.width/2:ev.clientX-r.left)+"px");t.style.setProperty("--y",(kb?r.height/2:ev.clientY-r.top)+"px");t.closest(".opts")?.classList.add("busy");t.classList.add("pick");vibra();if(k==="tur")tema();pickT=setTimeout(()=>{step++;renderSearch();top()},matchMedia("(prefers-reduced-motion:reduce)").matches?80:440);return}
   if(has("back")){step=Math.max(0,step-1);return renderSearch()}
   if(has("skip")){delete ans[qlist()[step].k];step++;renderSearch();return top()}
   if(has("redo")){step=0;ans={};cat=null;qf.clear();renderSearch();return top()}
