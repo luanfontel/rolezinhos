@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-05",
-  "total": 790,
+  "atualizadoEm": "2026-12-07",
+  "total": 792,
   "locais": [
     {
       "id": "loc01",
@@ -37080,6 +37080,119 @@
       "pendencias": [
         "endereço",
         "instagram"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc802",
+      "nome": "BDR | Bar da Residência",
+      "descricao": "Complexo de bar, música, gastronomia e entretenimento em São Brás, com shows, pagode e festas. Dentro dele fica o Bar da Oca.",
+      "cidade": "Belém",
+      "bairro": "São Brás",
+      "endereco": "Tv. Três de Maio, 1525",
+      "latitude": -1.4532787,
+      "longitude": -48.4739255,
+      "categoria_principal": "Bar",
+      "categorias_secundarias": [
+        "Casa de shows"
+      ],
+      "tipos_de_role": [
+        "Música ao vivo",
+        "Festas",
+        "Pagode",
+        "Gastronomia",
+        "Encontros sociais"
+      ],
+      "instagram_url": "https://www.instagram.com/bardaresidencia/",
+      "site_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BDR+Bar+da+Resid%C3%AAncia%2C+Tv.+Tr%C3%AAs+de+Maio%2C+1525%2C+Bel%C3%A9m+-+PA",
+      "telefone": "(91) 98148-0518",
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url/descricao",
+          "origem": "Perfil enviado pelo dono do app em 07/12/2026 (lido como visitante): 'BDR | Bar da Residência', ~26,8 mil seguidores; bio: 'Cultura, música, gastronomia e entretenimento. Um complexo para viver a Amazônia'"
+        },
+        {
+          "campo": "endereco/bairro/latitude/longitude/telefone",
+          "origem": "Google Maps em 07/12/2026: Tv. Três de Maio, 1525 - São Braz, 66063-388; nota 3,6 (71 avaliações)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": true,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "No Google Maps abre a partir das 17h. Dias de funcionamento e eventos com ingresso: confira no perfil.",
+      "data_da_ultima_verificacao": "2026-12-07",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [
+        "loc803"
+      ],
+      "foto": {
+        "arquivo": "img/loc_802.jpg",
+        "credito": "@bardaresidencia, Instagram (BDR | Bar da Residência)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/bardaresidencia/reel/DgTsNZhMZkh/"
+      },
+      "pendencias": [
+        "agenda"
+      ],
+      "correcoes": []
+    },
+    {
+      "id": "loc803",
+      "nome": "Bar da Oca · Refúgio Amazônico",
+      "descricao": "Bar de drinks, gastronomia e música dentro do Complexo BDR, em São Brás. Tem feijoada e roda de samba nas sextas, segundo o perfil.",
+      "cidade": "Belém",
+      "bairro": "São Brás",
+      "endereco": "Complexo BDR, Tv. Três de Maio, 1525",
+      "latitude": -1.4532787,
+      "longitude": -48.4739255,
+      "categoria_principal": "Bar",
+      "categorias_secundarias": [],
+      "tipos_de_role": [
+        "Gastronomia",
+        "Encontros sociais",
+        "Samba",
+        "Música ao vivo"
+      ],
+      "instagram_url": "https://www.instagram.com/ocabarbelem/",
+      "site_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BDR+Bar+da+Resid%C3%AAncia%2C+Tv.+Tr%C3%AAs+de+Maio%2C+1525%2C+Bel%C3%A9m+-+PA",
+      "telefone": null,
+      "fonte_de_dados": [
+        {
+          "campo": "nome/instagram_url/descricao",
+          "origem": "Perfil enviado pelo dono do app em 07/12/2026 (lido como visitante): 'Bar da Oca - Refúgio Amazônico', 572 seguidores; bio: 'OCA BAR. Drinks, gastronomia e música. Seu novo ponto de encontro em Belém. Complexo BDR'; posts de Sexta Sambaoca e Feijuca do OCA"
+        },
+        {
+          "campo": "endereco/latitude/longitude",
+          "origem": "Mesmo endereço do Complexo BDR (Google Maps, 07/12/2026)"
+        }
+      ],
+      "status_de_verificacao": "social_pending",
+      "aceita_eventos_publicos": true,
+      "possui_programacao_recorrente": null,
+      "entrada_gratuita": null,
+      "observacoes": "Aberto desde novembro de 2026. Horários: confira no perfil.",
+      "data_da_ultima_verificacao": "2026-12-07",
+      "acesso": "privado",
+      "uso": "visita",
+      "pl_id": null,
+      "unidade_de": null,
+      "relacionados": [
+        "loc802"
+      ],
+      "foto": {
+        "arquivo": "img/loc_803.jpg",
+        "credito": "@ocabarbelem, Instagram (Bar da Oca)",
+        "licenca": "Instagram",
+        "url": "https://www.instagram.com/ocabarbelem/p/DgQD_1-p0dP/"
+      },
+      "pendencias": [
+        "horário"
       ],
       "correcoes": []
     }
