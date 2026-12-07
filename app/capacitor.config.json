@@ -1,0 +1,8 @@
+{
+  "appId": "br.com.rolebelem.app",
+  "appName": "Rolê Belém",
+  "webDir": "www",
+  "backgroundColor": "#ffffff",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https", "iosScheme": "https" }
+}

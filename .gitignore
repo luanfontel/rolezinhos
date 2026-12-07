@@ -1,3 +1,11 @@
 agente/.env
 agente/saida/
 agente/__pycache__/
+
+app/node_modules/
+app/www/
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+app/ios/App/Pods/
