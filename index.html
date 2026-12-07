@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolê Belém · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"><script>if(location.protocol==="http:"&&/(^|\.)rolebelem\.com$|\.github\.io$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolê Belém"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:light}body{margin:0;background:#fff}</style></head><body>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolê Belém · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"><script>if(location.protocol==="http:"&&/(^|\.)rolebelem\.com$|\.github\.io$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e1628"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolê Belém"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:dark}body{margin:0;background:#0e1628}</style></head><body>
 <meta charset="utf-8">
 <title>Rolê Belém</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -527,28 +527,61 @@ h3{font-size:18px;margin-top:30px}
 @keyframes openche{to{transform:scale(70)}}
 @keyframes oppop{30%{transform:scale(.95)}70%{transform:scale(1.04)}100%{transform:none}}
 @keyframes oppula{40%{transform:translateY(-6px) rotate(-10deg)}100%{transform:none}}
+/* Tema: noite por padrão; Dia clareia devagar com o sol subindo, Tarde esquenta. Só CSS, transições de opacidade e posição. */
+:root:not(.tema-manha):not(.tema-tarde){color-scheme:dark}
 :root.tema-manha,:root.tema-tarde{color-scheme:light}
-:root.tema-noite{color-scheme:dark}
 :root.tema-tarde{--bg:#fff6ec;--page:#fff0e0;--soft:#ffeedd;--line:#f6dfc6}
-.phone{transition:background-color .5s}
+:root.mudando *:not(#ceu *),:root.mudando *::before,:root.mudando *::after{transition:background-color var(--tt) ease,color var(--tt) ease,border-color var(--tt) ease,box-shadow var(--tt) ease!important}
+:root{--tt:2.6s}
 .screens{position:relative;z-index:1}
-#ceu{--ct:18px;position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .6s}
-.tema-manha #ceu,.tema-tarde #ceu,.tema-noite #ceu{opacity:1}
-#ceu::before,#ceu::after{content:"";position:absolute}
-.tema-manha #ceu::after{top:var(--ct);right:22px;width:56px;height:56px;border-radius:50%;background:#ffc83d;box-shadow:0 0 0 10px #ffc83d26}
-.tema-manha #ceu::before{top:calc(var(--ct) - 22px);right:0;width:100px;height:100px;border-radius:50%;background:repeating-conic-gradient(#ffc83d 0 7deg,#0000 7deg 30deg);-webkit-mask:radial-gradient(circle,#0000 41px,#000 42px 50px,#0000 51px);mask:radial-gradient(circle,#0000 41px,#000 42px 50px,#0000 51px);animation:cgira 40s linear infinite}
-.tema-tarde #ceu{background:linear-gradient(180deg,#ffd9b0,#ffd9b000 340px)}
-.tema-tarde #ceu::after{top:calc(var(--ct) - 10px);right:-34px;width:140px;height:140px;border-radius:50%;background:#ffa24c;box-shadow:0 0 0 16px #ffa24c30,0 0 0 38px #ffa24c17;animation:cpulsa 5s ease-in-out infinite alternate}
-.tema-noite #ceu{background-image:radial-gradient(1.6px 1.6px at 12% 22%,#fff 95%,#0000),radial-gradient(1.2px 1.2px at 38% 8%,#ffffffcc 95%,#0000),radial-gradient(1.8px 1.8px at 64% 30%,#fff 95%,#0000),radial-gradient(1.1px 1.1px at 86% 62%,#ffffffb3 95%,#0000),radial-gradient(1.4px 1.4px at 24% 74%,#ffffffd9 95%,#0000),radial-gradient(1px 1px at 52% 88%,#ffffffa6 95%,#0000);background-size:300px 260px}
-.tema-noite #ceu::before{inset:0;background-image:radial-gradient(2px 2px at 30% 40%,#fff 95%,#0000),radial-gradient(1.6px 1.6px at 72% 14%,#fff 95%,#0000),radial-gradient(2px 2px at 90% 84%,#fff8d6 95%,#0000);background-size:420px 380px;animation:cpisca 3.2s ease-in-out infinite alternate}
-.tema-noite #ceu::after{top:var(--ct);right:26px;width:46px;height:46px;border-radius:50%;box-shadow:inset -13px 7px 0 0 #f6e7b5}
+#ceu{--ct:18px;--t:3s;position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#ceu i{position:absolute;display:block;opacity:0;transition:opacity var(--t) ease,transform var(--t) cubic-bezier(.22,.8,.25,1)}
+#ceu .c-estrelas{inset:0;background-image:radial-gradient(1.6px 1.6px at 12% 22%,#fff 95%,#0000),radial-gradient(1.2px 1.2px at 38% 8%,#ffffffcc 95%,#0000),radial-gradient(1.8px 1.8px at 64% 30%,#fff 95%,#0000),radial-gradient(1.1px 1.1px at 86% 62%,#ffffffb3 95%,#0000),radial-gradient(1.4px 1.4px at 24% 74%,#ffffffd9 95%,#0000),radial-gradient(1px 1px at 52% 88%,#ffffffa6 95%,#0000);background-size:300px 260px}
+#ceu .c-estrelas::before{content:"";position:absolute;inset:0;background-image:radial-gradient(2px 2px at 30% 40%,#fff 95%,#0000),radial-gradient(1.6px 1.6px at 72% 14%,#fff 95%,#0000),radial-gradient(2px 2px at 90% 84%,#fff8d6 95%,#0000);background-size:420px 380px;animation:cpisca 3.2s ease-in-out infinite alternate}
+#ceu .c-lua{top:var(--ct);right:26px;width:46px;height:46px;border-radius:50%;box-shadow:inset -13px 7px 0 0 #f6e7b5;transform:translateY(-40px)}
+:root:not(.tema-manha):not(.tema-tarde) #ceu .c-estrelas,:root:not(.tema-manha):not(.tema-tarde) #ceu .c-lua{opacity:1;transform:none}
+#ceu .c-sol{top:var(--ct);right:18px;width:64px;height:64px;border-radius:50%;background:#ffc83d;box-shadow:0 0 0 12px #ffc83d2e,0 0 0 28px #ffc83d14;transform:translateY(calc(100vh - var(--ct)))}
+#ceu .c-raios{top:calc(var(--ct) - 23px);right:-5px;width:110px;height:110px;border-radius:50%;background:repeating-conic-gradient(#ffc83d 0 7deg,#0000 7deg 30deg);-webkit-mask:radial-gradient(circle,#0000 44px,#000 45px 55px,#0000 56px);mask:radial-gradient(circle,#0000 44px,#000 45px 55px,#0000 56px);transform:scale(.6)}
+#ceu .c-raios::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:cgira 40s linear infinite}
+#ceu .c-raios{background:none}#ceu .c-raios::after{background:repeating-conic-gradient(#ffc83d 0 7deg,#0000 7deg 30deg)}
+.tema-manha #ceu .c-sol{opacity:1;transform:none;transition-duration:.8s,var(--t)}
+.tema-manha #ceu .c-raios{opacity:1;transform:none;transition-duration:.8s;transition-delay:calc(var(--t) - .5s)}
+#ceu .c-poente{top:0;left:0;right:0;height:340px;background:linear-gradient(180deg,#ffd9b0,#ffd9b000)}
+#ceu .c-soltarde{top:calc(var(--ct) - 10px);right:-34px;width:140px;height:140px;border-radius:50%;background:#ffa24c;box-shadow:0 0 0 16px #ffa24c30,0 0 0 38px #ffa24c17;transform:translateY(60vh)}
+.tema-tarde #ceu .c-poente,.tema-tarde #ceu .c-soltarde{opacity:1;transform:none}
+.tema-tarde #ceu .c-soltarde{transition-duration:.8s,var(--t)}
 @keyframes cgira{to{transform:rotate(1turn)}}
-@keyframes cpulsa{to{transform:scale(1.05)}}
 @keyframes cpisca{from{opacity:.25}to{opacity:1}}
 #busca .quiz h3{justify-content:center}
-.tema-noite .brand img{background:#fff;border-radius:14px;padding:6px 12px;box-sizing:border-box}
-@media(min-width:900px){#ceu{--ct:100px}#s-buscar{margin-inline:auto}.tema-noite .nav::before{background-color:#fff;background-origin:content-box;background-clip:border-box;padding:6px 12px;border-radius:12px;box-sizing:border-box;width:200px;height:48px}}
-@media(prefers-reduced-motion:reduce){#ceu::before,#ceu::after,#busca .opt.pick,#busca .opt.pick::before,#busca .opt.pick .ic{animation-duration:.01s!important;animation-iteration-count:1!important}}
+:root:not(.tema-manha):not(.tema-tarde) .brand img{background:#fff;border-radius:14px;padding:6px 12px;box-sizing:border-box}
+@media(min-width:900px){#ceu{--ct:100px}#s-buscar{margin-inline:auto}:root:not(.tema-manha):not(.tema-tarde) .nav::before{background-color:#fff;background-origin:content-box;background-clip:border-box;padding:6px 12px;border-radius:12px;box-sizing:border-box;width:200px;height:48px}}
+@media(prefers-reduced-motion:reduce){:root{--tt:.01s}#ceu{--t:.01s}#ceu *,#ceu *::before,#ceu *::after,#busca .opt.pick,#busca .opt.pick::before,#busca .opt.pick .ic{animation-duration:.01s!important;animation-iteration-count:1!important;transition-delay:0s!important}}
+/* Buscar rolê: lupa brilhando (toque mágico) e portal ao abrir. Flat, só transform/opacity. */
+.brilhos{position:absolute;inset:-14px;pointer-events:none;z-index:3}
+.brilhos i{position:absolute;width:13px;height:13px;background:#ffe27a;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;animation:cbrilho 2.6s ease-in-out infinite}
+.brilhos i:nth-child(1){top:4%;right:6%}
+.brilhos i:nth-child(2){bottom:12%;left:0;width:9px;height:9px;animation-delay:.9s;background:#fff}
+.brilhos i:nth-child(3){top:26%;left:-4%;width:7px;height:7px;animation-delay:1.7s}
+@keyframes cbrilho{0%,100%{opacity:0;transform:scale(.3) rotate(0)}45%{opacity:1;transform:scale(1) rotate(45deg)}}
+.nav .go .orb{box-shadow:0 0 0 2px #ffd34d88,0 0 22px -2px #ffd34daa}.nav .go .orb svg{filter:drop-shadow(0 0 5px #ffe27acc)}
+.nav .go .brilhos{inset:auto;top:-6px;left:50%;width:64px;height:60px;margin-left:-32px}
+.slgo>svg{color:#ffd34d;width:40px!important;height:40px!important;filter:drop-shadow(0 0 8px #ffd34daa)}
+.slgo{box-shadow:0 0 0 2px #ffd34d66,0 0 38px -4px #ffd34d99,0 16px 34px -14px #000a}
+.slgo::before{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid #ffd34d;opacity:0;animation:chalo 2.6s ease-out infinite;pointer-events:none}
+.slgo::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffd34d33,#0000 60%);pointer-events:none}
+@keyframes chalo{0%{opacity:.75;transform:scale(.92)}100%{opacity:0;transform:scale(1.3)}}
+.portal{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:hidden;transition:opacity .4s ease}
+.portal i{position:absolute;left:var(--x);top:var(--y);width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);border-radius:50%;transform:scale(0);animation:cportal .52s cubic-bezier(.65,0,.3,1) forwards}
+.portal i:nth-child(1){background:#ffd34d}
+.portal i:nth-child(2){background:#176ff2;animation-delay:.07s}
+.portal i:nth-child(3){background:var(--bg);animation-delay:.14s}
+.portal b{position:absolute;left:var(--x);top:var(--y);width:46px;height:46px;margin:-23px 0 0 -23px;background:#fff;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:cpstar .6s ease-out forwards}
+@keyframes cportal{to{transform:scale(1)}}
+@keyframes cpstar{0%{transform:scale(.2) rotate(0);opacity:1}60%{opacity:1}100%{transform:scale(2.4) rotate(180deg);opacity:0}}
+.portal.sai{opacity:0}
+.entra{animation:centra .45s ease-out}
+@keyframes centra{from{opacity:0;transform:scale(.97)}}
+@media(prefers-reduced-motion:reduce){.brilhos i,.slgo::before{animation:none}}
 #mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 #mapov[hidden]{display:none}
 .mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
@@ -575,7 +608,7 @@ h3{font-size:18px;margin-top:30px}
     <small>Fotos: Wikimedia Commons, com crédito em cada rolê.</small>
   </div>
   <div class="phone" id="phone">
-    <div id="ceu" aria-hidden="true"></div>
+    <div id="ceu" aria-hidden="true"><i class="c-estrelas"></i><i class="c-lua"></i><i class="c-poente"></i><i class="c-soltarde"></i><i class="c-sol"></i><i class="c-raios"></i></div>
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
         <header class="top">
@@ -593,7 +626,7 @@ h3{font-size:18px;margin-top:30px}
         <div id="turbox"></div>
         <h3>Destaques de hoje <small id="hcount"></small></h3>
         <div class="hero" id="hero"></div>
-        <button type="button" class="slgo" data-go="buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Buscar<br>rolê</span></button>
+        <button type="button" class="slgo" data-go="buscar"><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg><span>Buscar<br>rolê</span></button>
         <div class="dots" id="dots"></div>
         <h3 id="ltitle">Próximos rolês</h3>
         <div class="chips row" id="days" style="margin-bottom:12px"></div>
@@ -635,7 +668,7 @@ h3{font-size:18px;margin-top:30px}
     <nav class="nav">
       <button data-go="inicio" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Início</button>
       <button data-go="conv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span class="lbm">Convites</span><span class="lbd">Amigos</span><span class="badge" id="nbadge" hidden></span></button>
-      <button data-go="buscar" class="go"><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span>Buscar rolê</span></button>
+      <button data-go="buscar" class="go"><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span>Buscar rolê</span></button>
       <button data-go="explorar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Explorar</button>
       <button data-go="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg><span class="lbm">Meu perfil</span><span class="lbd">Perfil</span></button>
     </nav>
@@ -1031,7 +1064,7 @@ function renderTour(){
   const txt="Meu roteiro em Belém:\n"+days.map((d,i)=>(days.length>1?`Dia ${i+1}\n`:"")+d.map(s=>`${hm(s.at)} ${s.p.n}`).join("\n")+"\nRota: "+dirUrl(d)).join("\n\n");
   b.innerHTML=`<h2>Seu roteiro em Belém</h2><p class="date">${esc(mode[1])} · ordem pensada pra andar menos</p><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${all.length}</b><span>Paradas</span></div><div><b>${dur(tot)}</b><span>Duração</span></div><div><b>${dist.toFixed(1).replace(".",",")}</b><span>km no total</span></div></div>${over}${miniMap(all)}${days.map((d,i)=>{let lunch=0;return `${days.length>1?`<h3>Dia ${i+1}</h3>`:""}<a class="btn maps" href="${esc(dirUrl(d))}" target="_blank" rel="noopener">${IC.pin}Abrir ${days.length>1?"dia "+(i+1):"rota"} no Google Maps</a>${d.map(s=>{const e=evAt(s.p),L=!lunch&&s.end>=690&&s.at<=810;if(L)lunch=1;return `${s.leg?`<div class="leg"><span></span><div>${IC[s.leg.ic]}${esc(s.leg.how)} · ${s.leg.d.toFixed(1).replace(".",",")} km · ~${s.leg.min} min</div></div>`:""}<div class="stop"><span class="tm">${hm(s.at)}</span><div class="sbody" data-n="${all.indexOf(s)+1}"><strong>${esc(s.p.n)}</strong><span class="sub">${esc(s.p.b)} · fica ~${dur(s.p.min)} · ${esc(s.p.preco)}</span>${s.p.tip?`<p class="note">${esc(s.p.tip)}</p>`:""}${L?`<p class="lunch">Boa hora pra almoçar por aqui</p>`:""}${e?`<span class="badges"><span class="m">${esc(e.dia)} ${esc(e.hora)}: ${esc(e.t)}</span></span>`:""}<a class="addr" href="${mapsPl(s.p)}" target="_blank" rel="noopener">${IC.pin}<span>Ver no mapa</span></a></div></div>`}).join("")}`}).join("")}<div class="acts" style="margin-top:16px"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener" style="color:#1f9d55">${IC.wa}WhatsApp</a><button class="btn" data-tedit>Editar lugares</button></div><button class="redo" data-treset style="margin-top:14px">Começar outro roteiro</button><p class="note">Horários, preços e distâncias são aproximados. Confira o funcionamento de cada lugar antes de ir. No Google Maps a rota abre com o meio de transporte escolhido.</p>`;
 }
-function tema(){const r=document.documentElement,v={Dia:"manha",Tarde:"tarde",Noite:"noite"}[ans.tur];r.classList.remove("tema-manha","tema-tarde","tema-noite");if(v)r.classList.add("tema-"+v)}
+function tema(){const r=document.documentElement,v={Dia:"manha",Tarde:"tarde"}[ans.tur]||"",cur=r.classList.contains("tema-manha")?"manha":r.classList.contains("tema-tarde")?"tarde":"";if(v===cur)return;r.classList.add("mudando");clearTimeout(tema.t);tema.t=setTimeout(()=>r.classList.remove("mudando"),3200);r.classList.remove("tema-manha","tema-tarde");if(v)r.classList.add("tema-"+v)}
 let pickT=0;
 function renderSearch(){
   clearTimeout(pickT);tema();const QQ=qlist();
@@ -1406,6 +1439,7 @@ function renderPerfil(){
 const reviewsBy=k=>Object.values(REV0).flat().filter(r=>r[0]===k).length;
 function renderAll(){renderHome();renderSearch();renderFav();renderConv();renderPerfil()}
 
+function portal(btn){if(document.querySelector(".portal"))return;const r=btn.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)),p=document.createElement("div");p.className="portal";p.style.cssText=`--x:${x}px;--y:${y}px;--d:${Math.ceil(2*R)+4}px`;p.innerHTML="<i></i><i></i><i></i><b></b>";document.body.appendChild(p);vibra();setTimeout(()=>{go("buscar");const sc=$("s-buscar");sc.classList.remove("entra");void sc.offsetWidth;sc.classList.add("entra");p.classList.add("sai")},680);setTimeout(()=>p.remove(),1150)}
 function go(s){
   tab=s;editing=false;
   for(const k of ["inicio","conv","buscar","explorar","perfil"])$("s-"+k).hidden=k!==s;
@@ -1672,7 +1706,7 @@ $("phone").addEventListener("click",ev=>{
   if(t.id==="sheet"||has("close")){$("sheet").hidden=true;editing=false;return}
   if(D.fav){const id=+D.fav;fav.has(id)?fav.delete(id):fav.add(id);vibra();save();renderHome();renderSearch();renderFav();if(tab==="perfil")renderPerfil();if(!$("sheet").hidden)openEv(id);return}
   if(D.open){editing=false;pendPh=undefined;return openEv(+D.open)}
-  if(D.go)return go(D.go);
+  if(D.go){if(D.go==="buscar"&&t.matches(".slgo,.nav .go")&&tab!=="buscar"&&!matchMedia("(prefers-reduced-motion:reduce)").matches)return portal(t);return go(D.go)}
   if(has("goperfil")){$("sheet").hidden=true;return go("perfil")}
   if(D.cat){cat=cat===D.cat?null:D.cat;return renderSearch()}
   if(D.catgo){cat=D.catgo;step=QS.length;renderSearch();return top()}
