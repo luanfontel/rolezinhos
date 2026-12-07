@@ -189,7 +189,7 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .friends{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}
 .friends button{display:grid;justify-items:center;gap:4px;font-size:12px;font-weight:500;flex:none;width:58px}
 .friends .av{width:54px;height:54px}
-.chat{position:absolute;inset:0;z-index:5;background:var(--bg);display:flex;flex-direction:column}
+.chat{position:absolute;inset:0;z-index:5;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 .chead{display:flex;align-items:center;gap:10px;padding:46px 14px 10px;border-bottom:1px solid var(--line);background:var(--card)}
 .chead .back{width:40px;height:40px;display:grid;place-items:center;font-size:22px}
 .chead strong{display:block}
@@ -486,7 +486,7 @@ h3{font-size:18px;margin-top:30px}
 .chat{left:248px}
 .toast{left:auto;right:32px;bottom:32px;width:min(400px,calc(100% - 64px))}
 }
-#mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+#mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 #mapov[hidden]{display:none}
 .mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
 .mp-x{border-radius:12px;padding:9px 14px;background:var(--soft);font-weight:700;font-size:14px}
@@ -495,7 +495,7 @@ h3{font-size:18px;margin-top:30px}
 .mp-msg{margin:0 16px 8px;padding:10px 12px;border-radius:14px;background:var(--soft);font-size:13px;line-height:1.4}
 .mp-body{flex:1;min-height:0;display:flex;flex-direction:column}
 #mapbox{flex:0 0 42%;min-height:220px;background:var(--soft);position:relative;z-index:0}
-.mp-list{flex:1;overflow:auto;padding:10px 16px 20px}.mp-list h3{margin:6px 0 8px;font-size:15px}
+.mp-list{flex:1;overflow:auto;padding:10px 16px calc(20px + env(safe-area-inset-bottom,0px))}.mp-list h3{margin:6px 0 8px;font-size:15px}
 .mpin{width:30px;height:30px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--hi);border:2px solid #fff;box-shadow:0 2px 6px #0006;display:grid;place-items:center}.mpin i{transform:rotate(45deg);font-style:normal;font-size:14px}
 .mme{width:18px;height:18px;border-radius:50%;background:#176ff2;border:3px solid #fff;box-shadow:0 0 0 0 #176ff2aa;animation:mpulse 2s infinite}
 @keyframes mpulse{70%{box-shadow:0 0 0 16px #176ff200}100%{box-shadow:0 0 0 0 #176ff200}}
