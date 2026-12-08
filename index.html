@@ -936,11 +936,16 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 }
 /* Celular: sem a logo no topo; o solzinho da logo vira o botão Buscar rolê da barra */
 @media(max-width:899px){#s-inicio .brand{display:none}}
-:root .nav .go .orb{width:58px;height:58px;background:none;box-shadow:none;overflow:visible;animation:none;border-radius:0}
-:root .nav .go .orb::after{display:none}
-:root .nav .go .solz{width:58px;height:auto;display:block;filter:drop-shadow(0 4px 8px #0006) drop-shadow(0 0 10px #ffc93c66);animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
-:root .nav .go .orb svg{position:absolute;right:-4px;bottom:-2px;width:20px!important;height:20px!important;padding:3px;box-sizing:content-box;border-radius:50%;background:#176ff2;color:#fff;filter:none;box-shadow:0 0 0 2px var(--card)}
-:root .nav .go:active .solz{transform:scale(.92)}
+:root .nav .go .orb{width:54px;height:54px;border-radius:50%;background:#ffc93c;box-shadow:0 0 0 3px #ffc93c22,0 0 18px 4px #ffc93c55;overflow:visible;animation:none;position:relative}
+:root .nav .go .orb::before{content:"";position:absolute;inset:-9px;border-radius:50%;pointer-events:none;background:repeating-conic-gradient(#ffc93c 0 10deg,#0000 10deg 30deg);-webkit-mask:radial-gradient(circle,#0000 29px,#000 30px 35px,#0000 36px);mask:radial-gradient(circle,#0000 29px,#000 30px 35px,#0000 36px);opacity:.85;animation:cgira 40s linear infinite}
+:root .nav .go .orb::after{content:"";display:block;position:absolute;inset:5px;border-radius:50%;background:#ffd968;animation:none;pointer-events:none}
+:root .nav .go .solz{position:relative;z-index:1;width:38px;height:auto;display:block;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
+:root .nav .go .orb svg{display:none}
+:root .nav .go{gap:9px}
+:root .nav .go:active .orb{transform:scale(.93)}
+.slgo .sl-lupa,.slgo .sl-txt{display:none!important}
+.slgo .solz-g{position:relative;z-index:1;width:92px;height:auto;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
+@media(prefers-reduced-motion:reduce){:root .nav .go .orb::before,.slgo .solz-g{animation:none}}
 @keyframes solbal{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){:root .nav .go .solz{animation:none}}
 @keyframes glbr{to{background-position:150% 0}}
@@ -982,7 +987,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
         <div id="turbox"></div>
         <h3>Destaques de hoje <small id="hcount"></small></h3>
         <div class="hero" id="hero"></div><i class="hsol" aria-hidden="true"></i>
-        <button type="button" class="slgo" data-go="buscar" aria-label="Buscar rolê"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="sl-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span class="sl-txt" aria-hidden="true">Buscar<br>rolê</span></button>
+        <button type="button" class="slgo" data-go="buscar" aria-label="Buscar rolê"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="sl-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span class="sl-txt" aria-hidden="true">Buscar<br>rolê</span><img class="solz-g" src="img/sol.webp" alt="" width="144" height="160"></button>
         <div class="dots" id="dots"></div>
         <h3 id="ltitle">Próximos rolês</h3>
         <div class="chips row" id="days" style="margin-bottom:12px"></div>
