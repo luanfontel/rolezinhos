@@ -943,14 +943,17 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 :root .nav .go .orb svg{display:none}
 :root .nav .go{gap:9px}
 :root .nav .go:active .orb{transform:scale(.93)}
-.slgo .sl-lupa,.slgo .sl-txt{display:none!important}
+.slgo .sl-lupa{display:none!important}
 /* Sem raios: aura que vai do sol (dourado) à noite (azul-lua) e volta */
 .slgo::before{display:none!important}
 .slgo,:root .slgo{animation:aurag 10s ease-in-out infinite}
 @keyframes aurag{0%,100%{box-shadow:0 0 0 6px #ffc93c33,0 0 0 18px #ffc93c14,0 0 46px 14px #ffb93c88,0 0 100px 26px #ff9f1c44}50%{box-shadow:0 0 0 6px #b8d4ff40,0 0 0 18px #9cc4ff1c,0 0 46px 14px #6fa8ffaa,0 0 100px 26px #4f6ff066}}
 @keyframes auram{0%,100%{box-shadow:0 0 0 3px #ffc93c33,0 0 16px 5px #ffb93c99,0 0 36px 10px #ff9f1c44}50%{box-shadow:0 0 0 3px #b8d4ff44,0 0 16px 5px #6fa8ffbb,0 0 36px 10px #4f6ff066}}
-.slgo .solz-g{position:relative;z-index:1;width:92px;height:auto;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
-@media(prefers-reduced-motion:reduce){:root .nav .go .orb,.slgo,.slgo .solz-g{animation:none!important}}
+.slgo .solz-g{position:relative;z-index:1;width:92px;height:auto;animation:cvez1 9s ease-in-out infinite;transform-origin:50% 55%}
+.slgo .sl-txt{display:grid!important;z-index:2;animation:cvez2 9s ease-in-out infinite;color:#4a2a00;font:800 21px/1.05 Montserrat,sans-serif}
+/* solzinho orbitando o botão (fica em pé enquanto gira) */
+.slgo .o-sol{display:block!important;top:-17px;width:34px;height:38px;margin-left:-17px;background:url(img/sol.webp) center/contain no-repeat;box-shadow:none;border-radius:0;filter:drop-shadow(0 0 8px #ffc93caa);animation:corb 16s linear infinite reverse}
+@media(prefers-reduced-motion:reduce){:root .nav .go .orb,.slgo,.slgo .solz-g,.slgo .o-sol{animation:none!important}.slgo .sl-txt{animation:none!important;opacity:0}}
 @keyframes solbal{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){:root .nav .go .solz{animation:none}}
 @keyframes glbr{to{background-position:150% 0}}
@@ -992,7 +995,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
         <div id="turbox"></div>
         <h3>Destaques de hoje <small id="hcount"></small></h3>
         <div class="hero" id="hero"></div><i class="hsol" aria-hidden="true"></i>
-        <button type="button" class="slgo" data-go="buscar" aria-label="Buscar rolê"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="sl-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span class="sl-txt" aria-hidden="true">Buscar<br>rolê</span><img class="solz-g" src="img/sol.webp" alt="" width="144" height="160"></button>
+        <button type="button" class="slgo" data-go="buscar" aria-label="Buscar rolê"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="sl-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span class="sl-txt" aria-hidden="true">Buscar<br>Rolê</span><img class="solz-g" src="img/sol.webp" alt="" width="144" height="160"></button>
         <div class="dots" id="dots"></div>
         <h3 id="ltitle">Próximos rolês</h3>
         <div class="chips row" id="days" style="margin-bottom:12px"></div>
