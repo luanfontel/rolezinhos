@@ -912,6 +912,29 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 #paq .fotoprev{width:110px;height:110px;margin:0 auto 14px;border-radius:50%;background:#d81e2c center/cover;display:grid;place-items:center;font-size:40px;box-shadow:0 0 0 5px #f5b400}
 #paq label.btn{cursor:pointer}
 #paq .btn.ghost{background:transparent;color:#2a1330;text-decoration:underline}
+
+/* ===== Botões de vidro: transparentes, borda clara; brilham só ao tocar/clicar ===== */
+:root .btn,:root .ibtn,:root .chip,:root .tbar .btn,:root .btn.maps,:root .mp-x{--gl:var(--ink);background:linear-gradient(180deg,color-mix(in srgb,var(--gl) 11%,transparent),color-mix(in srgb,var(--gl) 3%,transparent));color:var(--ink);border:1px solid color-mix(in srgb,var(--gl) 24%,transparent);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 16%,transparent),0 6px 18px -12px #0006;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:box-shadow .25s,background .25s,transform .12s,border-color .25s}
+:root .btn{border-radius:999px}
+:root .ibtn{border-radius:50%}
+:root .chip{border-radius:999px;color:color-mix(in srgb,var(--ink) 78%,transparent)}
+:root .btn.main{background:linear-gradient(180deg,color-mix(in srgb,var(--gl) 22%,transparent),color-mix(in srgb,var(--gl) 8%,transparent));border-color:color-mix(in srgb,var(--gl) 40%,transparent);color:var(--ink);font-weight:800}
+:root .btn.done{color:var(--jambu);border-color:color-mix(in srgb,var(--jambu) 45%,transparent)}
+:root .chip.on,:root .mp-flt .chip.on{background:color-mix(in srgb,var(--ink) 92%,transparent);color:var(--bg);border-color:transparent;box-shadow:inset 0 1px 0 #fff3}
+:root :is(.btn,.ibtn,.chip,.mp-x):hover{border-color:color-mix(in srgb,var(--gl) 40%,transparent)}
+:root :is(.btn,.ibtn,.chip,.mp-x):is(:active,.brilha){transform:scale(.97);border-color:color-mix(in srgb,#fff 70%,transparent);background:linear-gradient(180deg,color-mix(in srgb,var(--gl) 28%,transparent),color-mix(in srgb,var(--gl) 10%,transparent));box-shadow:inset 0 1px 0 #fffa,inset 0 0 14px color-mix(in srgb,#fff 22%,transparent),0 0 0 1px color-mix(in srgb,#fff 35%,transparent),0 0 22px color-mix(in srgb,var(--hi) 70%,transparent),0 0 44px -8px color-mix(in srgb,var(--hi) 60%,transparent)}
+:root :is(.btn,.ibtn,.chip).brilha::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,#0000 30%,#fff6 50%,#0000 70%) -150% 0/250% 100% no-repeat;animation:glbr .55s ease-out}
+:root :is(.btn,.ibtn,.chip){position:relative;overflow:hidden}
+:root .chips.row{padding-block:12px;margin-top:-12px}
+@keyframes glbr{to{background-position:150% 0}}
+@media(prefers-reduced-motion:reduce){:root :is(.btn,.ibtn,.chip).brilha::after{animation:none;display:none}}
+/* ===== Saudação da home: foto à esquerda, nome e pergunta embaixo ===== */
+.ola{display:flex;margin:6px 0 4px;align-items:center;gap:12px;text-align:left;background:none;border:0;padding:4px 2px;color:var(--ink);font:inherit;cursor:pointer;width:100%}
+.ola .av{width:50px;height:50px;font-size:17px;box-shadow:0 0 0 2px color-mix(in srgb,var(--ink) 25%,transparent)}
+.ola .ot{display:flex;flex-direction:column;min-width:0}
+.ola b{font:800 19px/1.15 Montserrat,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ola small{font-size:14px;color:color-mix(in srgb,var(--ink) 72%,transparent);margin-top:2px}
+@media(min-width:900px){#s-inicio>.ola{order:-6;margin-bottom:14px}.ola .av{width:58px;height:58px}.ola b{font-size:22px}.ola small{font-size:15px}}
 </style>
 
 <div class="stage">
@@ -926,6 +949,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
     <div id="ceu" aria-hidden="true"><i class="c-estrelas"></i><i class="c-lua"></i><i class="c-poente"></i><i class="c-soltarde"></i><i class="c-sol"></i><i class="c-raios"></i><i class="c-luaorb"><b></b></i><i class="cs cs-agua"><b class="ref"></b></i><i class="cs cs-mata"><span class="tl1"></span><span class="tl2"></span><b class="vg" style="left:8%;bottom:140px;animation-delay:0s"></b><b class="vg" style="left:22%;bottom:90px;animation-delay:1.3s"></b><b class="vg" style="left:37%;bottom:160px;animation-delay:0.6s"></b><b class="vg" style="left:55%;bottom:110px;animation-delay:2.1s"></b><b class="vg" style="left:68%;bottom:170px;animation-delay:1.0s"></b><b class="vg" style="left:81%;bottom:95px;animation-delay:2.6s"></b><b class="vg" style="left:92%;bottom:150px;animation-delay:0.3s"></b></i><i class="cs cs-rua"><span class="bd1"></span><span class="bd2"></span><span class="cas"></span></i><i class="cs cs-vila"><span class="mg"></span><span class="cas"></span><b class="nev n1"></b><b class="nev n2"></b></i><i class="c-mata"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 300" preserveAspectRatio="xMinYMax meet"><path d="M0 300V60Q20 20 40 70Q50 10 80 60Q96 30 110 90Q130 60 140 120Q170 110 160 170Q200 170 180 230Q220 240 200 300Z" fill="#0b2418"/><path d="M0 300V130Q30 100 50 150Q70 120 90 170Q120 160 110 210Q150 210 140 260Q170 270 160 300Z" fill="#0f3020"/><path d="M20 300V180M60 300V200M100 300V230" stroke="#081a11" stroke-width="7"/><g fill="#16422b"><ellipse cx="40" cy="160" rx="22" ry="12" transform="rotate(-20 40 160)"/><ellipse cx="96" cy="200" rx="20" ry="10" transform="rotate(25 96 200)"/><ellipse cx="130" cy="250" rx="22" ry="11" transform="rotate(-15 130 250)"/></g></svg></i><i class="c-rio"><span class="r1"></span><span class="r2"></span></i><i class="c-boto"><span class="bx"><span class="by"><span class="br"><svg viewBox="0 0 120 50" class="boto-svg"><path d="M8 30Q30 10 70 14Q96 16 106 24L118 27Q106 30 100 31Q80 40 50 38Q30 37 18 33Z" fill="#f4a6c0"/><path d="M8 30L0 20Q6 26 12 27L4 40Q10 34 16 33Z" fill="#e88aa8"/><path d="M58 15Q62 6 70 8Q66 12 66 15Z" fill="#e88aa8"/><path d="M62 33Q58 44 50 44Q54 38 54 34Z" fill="#e88aa8"/><circle cx="96" cy="23" r="1.6" fill="#3a1a2a"/><path d="M30 26Q60 22 92 27" stroke="#fbd0de" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span></span></span><span class="sp a"></span><span class="sp b"></span></i><i class="c-iara"><svg viewBox="0 0 120 140" class="iara-svg"><path d="M20 140Q22 104 50 98Q92 92 108 112Q118 126 116 140Z" fill="#2a3346"/><path d="M40 108Q60 100 84 104" stroke="#3a4560" stroke-width="3" fill="none"/><g class="ia-cauda"><path d="M52 100Q40 86 46 72L66 74Q70 92 62 104Q74 112 88 110Q80 120 66 116Q52 112 52 100Z" fill="#6e2a2a"/><path class="ia-nad" d="M86 110Q100 98 104 108Q96 112 100 124Q92 116 86 116Z" fill="#d9544f"/></g><g class="ia-cabelo"><path d="M40 20Q60 6 78 22Q86 50 80 78Q70 70 60 76Q50 70 40 78Q32 50 40 20Z" fill="#141018"/></g><path d="M48 44Q60 40 70 44L72 74H46Z" fill="#8a5a3c"/><ellipse cx="53" cy="52" rx="5" ry="4" fill="#d9b277"/><ellipse cx="65" cy="52" rx="5" ry="4" fill="#d9b277"/><path d="M46 70Q59 74 72 70" stroke="#b33a3a" stroke-width="3" fill="none"/><path d="M46 48Q36 60 40 72M72 48Q84 58 82 70" stroke="#8a5a3c" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="59" cy="30" r="11" fill="#8a5a3c"/><path d="M48 28h22v5H48z" fill="#c8102e" opacity=".85"/><circle cx="55" cy="30" r="1.3" fill="#141018"/><circle cx="63" cy="30" r="1.3" fill="#141018"/><path d="M56 36q3 2 6 0" stroke="#7a2a2a" stroke-width="1.4" fill="none"/><path d="M47 26Q50 16 60 17Q70 17 71 26L71 22Q60 12 48 22Z" fill="#141018"/></svg><span class="bolha b1"></span><span class="bolha b2"></span><span class="bolha b3"></span></i><i class="v v-mata"></i><i class="v v-lado e"></i><i class="v v-lado d"></i><i class="v v-olho o1"></i><i class="v v-olho o2"></i><i class="v v-olho o3"></i><i class="v v-olho o4"></i></div>
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
+        <button type="button" class="ola" id="ola" data-go="perfil" aria-label="Abrir meu perfil"></button>
         <header class="top">
           <p class="igtop">siga <a href="https://www.instagram.com/role.belem/" target="_blank" rel="noopener noreferrer">@role.belem</a> no Instagram</p>
           <h2 class="brand"><img src="img/logo-h.webp" alt="Rolê Belém" width="1200" height="245"></h2>
@@ -1129,7 +1153,10 @@ const tick=()=>{const d=new Date();$("hoje").textContent=d.toLocaleDateString("p
 
 const heroPor=()=>matchMedia("(min-width:900px)").matches?2:1;
 const heroPasso=h=>heroPor()===2?h.clientWidth+(parseFloat(getComputedStyle(h).columnGap)||0):h.firstElementChild.offsetWidth+(parseFloat(getComputedStyle(h).columnGap)||0);
-function renderHome(){
+document.addEventListener("pointerdown",ev=>{const b=ev.target.closest&&ev.target.closest(".btn,.ibtn,.chip");if(!b||b.disabled)return;b.classList.remove("brilha");void b.offsetWidth;b.classList.add("brilha");clearTimeout(b._gl);b._gl=setTimeout(()=>b.classList.remove("brilha"),600)},{passive:true});
+function renderOla(){const o=$("ola");if(!o)return;const P=ST.profile,n=P?(P.nome1||(P.nome||"").split(" ")[0]||P.user||""):"";
+  o.innerHTML=(P?av("me"):`<span class="av" style="--c:#176ff2">🙂</span>`)+`<span class="ot"><b>${n?esc(n):"Olá!"}</b><small>Eaí, que rolê vamos hoje?</small></span>`}
+function renderHome(){renderOla();
   let hl=(isTur()?turSort(EV.filter(e=>offOf(e)===0)).concat(EV.filter(e=>e.hl)).filter((e,i,a)=>a.indexOf(e)===i):REAL?[...EV.filter(e=>e.hl),...EV.filter(e=>!e.hl)]:EV.filter(e=>e.hl)).slice(0,6);
   if(!hl.length&&ST.cidade)hl=nearOther().slice(0,6);
   $("hcount").textContent=hl.length+" rolês";
@@ -1689,6 +1716,7 @@ document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.clos
   if(t.dataset.mapdia){MP.dias=+t.dataset.mapdia;return mapaDraw()}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("mapov").hidden&&!$("mapov").classList.contains("tab")&&$("sheet").hidden)mapaClose()});
 function renderPerfil(){
+  renderOla();
   const P=ST.profile,b=$("perfil");
   if(!P||editing==="perfil"){
     b.innerHTML=(P?"":paBtn()+MAPBTN+`<div class="field" style="margin:0 0 14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button type="button" class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Ativar minha localização</button></div>`)+contaForm(P);
@@ -1721,6 +1749,7 @@ function go(s){
   document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("on",b.dataset.go===s));
   if(s==="buscar"){step=0;ans={};cat=null;qf.clear();tour=newTour();renderSearch()}
   if(s==="perfil")renderPerfil();
+  if(s==="inicio")renderOla();
   if(s==="saudade")renderSaudade();
   $("scroller").scrollTop=0;
 }
@@ -2230,7 +2259,7 @@ const CENA={};
   const pos=()=>{el.style.transform=`translateX(${x}px)`};
   const fala=async(t,ms)=>{bal.textContent=t;el.classList.add("fala");await w(ms);el.classList.remove("fala")};
   const vai=async(nx,vel=70)=>{const d=Math.abs(nx-x);if(d<4)return;el.classList.toggle("esq",nx<x);el.classList.add("anda");el.style.transitionDuration=(d/vel)+"s";x=nx;pos();await w(d/vel*1000);el.classList.remove("anda")};
-  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden;
+  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden;
   const alvos=()=>{const H=innerHeight;return [...document.querySelectorAll("#scroller .item,#scroller .big,#busca .opt,#scroller .btn,.slgo,#scroller .gcard")].filter(e=>{if(!e.offsetParent)return false;const r=e.getBoundingClientRect();return r.width>40&&r.top>70&&r.bottom<H-60&&r.left>-10&&r.right<innerWidth+10})};
   async function passeio(){const cl=document.documentElement.classList;if(ocupada||!livre()||cl.contains("tema-manha")||cl.contains("tema-tarde")||cl.contains("viagem"))return;ocupada=true;const W=el.offsetWidth;x=-W-20;el.style.transitionDuration="0s";el.classList.remove("esq");pos();el.hidden=false;await w(60);
     if(Math.random()<.5)fala("Fiiiiu…",1600);
@@ -2247,7 +2276,7 @@ const CENA={};
 /* Arrastão do Pavulagem: o cortejo passa na frente da tela, só no tema de noite. */
 (()=>{const el=$("arrastao");if(!el||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
   const noite=()=>{const c=document.documentElement.classList;return !c.contains("tema-manha")&&!c.contains("tema-tarde")&&!c.contains("viagem")};
-  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden&&$("chat").hidden;
+  const livre=()=>!document.hidden&&$("sheet").hidden&&$("mapov").hidden;
   const passa=()=>{if(el.classList.contains("passa")||!noite()||!livre())return;el.hidden=false;void el.offsetWidth;el.classList.add("passa")};
   el.addEventListener("animationend",ev=>{if(ev.animationName!=="arpassa")return;el.classList.remove("passa");el.hidden=true});
   CENA.arrastao=()=>new Promise(r=>{passa();if(!el.classList.contains("passa"))return r();const f=ev=>{if(ev.animationName==="arpassa"){el.removeEventListener("animationend",f);r()}};el.addEventListener("animationend",f);setTimeout(r,36000)});

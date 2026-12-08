@@ -71,3 +71,7 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - Títulos dos cards em negrito, o resto do texto normal. Texto sempre dentro do card.
 - Foto do evento: se há nome próprio (cantor, banda, DJ), use a foto de perfil do artista no Instagram. Se é programação de rotina (karaokê, rodízio, cinema etc.), use a logo do local. Em `build.py`: mapa `LOCAL` (prefixo do id → arquivo em `ev/`) e `CRED` (crédito da foto).
 - Nos resultados de busca, os resultados vêm primeiro, logo abaixo dos filtros escolhidos.
+
+## Botões de vidro e saudação da home
+- Botões (`.btn`, `.ibtn`, `.chip`) são transparentes estilo vidro (bloco no fim do CSS, `:root .btn…`). Só brilham ao tocar/clicar: `:active` e a classe `.brilha`, posta por um `pointerdown` por 600 ms.
+- Home: `#ola` no topo (foto ou iniciais, primeiro nome, "Eaí, que rolê vamos hoje?"); `renderOla()` roda em `renderHome`, `renderPerfil` e `go("inicio")`. Toque abre o perfil.
