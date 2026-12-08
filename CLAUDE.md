@@ -80,3 +80,4 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - Sol grande do computador: o solzinho de boné e a frase "Buscar Rolê" se revezam a cada 9 s (`cvez1`/`cvez2`), e um solzinho pequeno (`.o-sol` com `img/sol.webp`) orbita o botão em pé.
 - Modo viagem: verde mais escuro (`--bg:#082014`). Os cards dos roteiros (`.rotb .item`, `.opt`, abas não escolhidas) são de vidro (fundo desfocado) com borda fina amarela brilhante.
 - Celular: o Buscar rolê da barra tem 64 px e fica 16 px acima da barra, na frente da faixa do modo viagem.
+- Modo viagem: o quiz da Noite paraense (`.nq`, `.nqb`, `.ans`) também é de vidro com texto claro. A aba escolhida da barra não tem fundo: só ícone amarelo com brilho e bolinha embaixo.
