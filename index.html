@@ -646,6 +646,23 @@ h3{font-size:18px;margin-top:30px}
 :root.fundo:not(.tema-manha):not(.tema-tarde):not(.viagem) #ceu .c-luaorb{opacity:1}
 :root.fundo:not(.tema-manha):not(.tema-tarde):not(.viagem) #ceu .c-lua{opacity:0;transform:translateY(-40px)}
 @media(prefers-reduced-motion:reduce){#ceu .c-luaorb,#ceu .c-luaorb b{animation:none}.slgo::before{animation:none}}
+
+/* Buscar rolê = sol 3D: miolo laranja com ondas girando, raios amarelos arredondados, brilho pulsando e três astros em órbita (lua cheia, minguante, meio sol da tarde). */
+.slgo{background:transparent;border:0;box-shadow:0 0 34px 8px #ffa80044,0 0 70px 18px #ff8a001f;animation:sbrilho 4.5s ease-in-out infinite}
+.slgo:hover{background:transparent}
+.slgo::before{content:"";position:absolute;inset:-26px;z-index:-1;border:0;border-radius:0;opacity:1;-webkit-mask:none;mask:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffd84a%22/%3E%3Cstop offset=%221%22 stop-color=%22%23f29a00%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points=%2250.00,4.00 57.22,13.71 67.60,7.50 70.56,19.24 82.53,17.47 80.76,29.44 92.50,32.40 86.29,42.78 96.00,50.00 86.29,57.22 92.50,67.60 80.76,70.56 82.53,82.53 70.56,80.76 67.60,92.50 57.22,86.29 50.00,96.00 42.78,86.29 32.40,92.50 29.44,80.76 17.47,82.53 19.24,70.56 7.50,67.60 13.71,57.22 4.00,50.00 13.71,42.78 7.50,32.40 19.24,29.44 17.47,17.47 29.44,19.24 32.40,7.50 42.78,13.71%22 fill=%22url%28%23g%29%22 stroke=%22url%28%23g%29%22 stroke-width=%224%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") center/100% 100% no-repeat;filter:drop-shadow(0 0 10px #ffc93c88);animation:cgira 36s linear infinite}
+.slgo::after{content:"";position:absolute;inset:0;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cdefs%3E%3ClinearGradient id=%22b%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffb21f%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%23ff8a00%22/%3E%3Cstop offset=%221%22 stop-color=%22%23d93a00%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22h%22 cx=%22.32%22 cy=%22.24%22 r=%22.5%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.55%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width=%22100%22 height=%22100%22 fill=%22url%28%23b%29%22/%3E%3Cpath d=%22M0 36C20 46 40 34 58 24S90 24 100 34V0H0Z%22 fill=%22%23ffc24a%22 opacity=%22.55%22/%3E%3Cpath d=%22M0 52C24 56 46 44 64 40S92 46 100 52V66C84 62 66 60 48 66S18 74 0 68Z%22 fill=%22%23f26a00%22 opacity=%22.7%22/%3E%3Cpath d=%22M0 78C22 66 44 74 62 78S88 80 100 72V100H0Z%22 fill=%22%23c92c00%22 opacity=%22.75%22/%3E%3Crect width=%22100%22 height=%22100%22 fill=%22url%28%23h%29%22/%3E%3C/svg%3E") center/100% 100% no-repeat;box-shadow:inset 0 -10px 18px #8a1c0066,inset 0 8px 14px #fff3;animation:cgira 60s linear infinite reverse;pointer-events:none}
+.slgo .sl-lupa svg{color:#fff;filter:drop-shadow(0 2px 6px #8a2000aa)}
+.slgo .sl-txt{color:#fff;text-shadow:0 2px 8px #8a2000cc}
+@keyframes sbrilho{0%,100%{box-shadow:0 0 30px 6px #ffa80040,0 0 60px 14px #ff8a001a}50%{box-shadow:0 0 46px 14px #ffb82066,0 0 90px 28px #ff8a0030}}
+.slgo .orbita{inset:-46px;border:1px dashed #f6e7b52e}
+.slgo .orbita i{top:50%;left:50%;width:0;height:0;margin:0;border-radius:0;box-shadow:none;background:none;display:block;transform:rotate(var(--a)) translateY(-121px)}
+.slgo .orbita i::before{content:"";position:absolute;left:-12px;top:-12px;width:24px;height:24px;rotate:calc(-1 * var(--a));animation:corb 16s linear infinite reverse}
+.slgo .o-cheia{--a:0deg}.slgo .o-lua{--a:120deg;animation:none}.slgo .o-sol{--a:240deg;display:block}
+.slgo .o-cheia::before{border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffdf0,#fff1c0 55%,#e9d58f);box-shadow:0 0 14px 3px #fff1c299}
+.slgo .o-lua::before{border-radius:50%;box-shadow:inset -8px 4px 0 0 #f6e7b5,0 0 10px 1px #f6e7b555}
+.slgo .o-sol::before{top:-6px;height:12px;border-radius:12px 12px 0 0;background:linear-gradient(#ffd24a,#ff7a00);box-shadow:0 0 14px 3px #ff9a0088}
+@media(prefers-reduced-motion:reduce){.slgo,.slgo::before,.slgo::after,.slgo .orbita,.slgo .orbita i::before{animation:none}}
 /* Noite como um rio: ondas, boto-cor-de-rosa pulando e Iara na pedra (SVG flat próprio). Arrastão do Pavulagem passa na frente de tempos em tempos. */
 #ceu .c-rio{left:0;right:0;bottom:0;height:120px;overflow:hidden}
 #ceu .c-rio span{position:absolute;left:-120px;right:-120px;bottom:0;height:100%;background-repeat:repeat-x;background-position:0 100%;animation:rioonda 9s linear infinite}
@@ -939,7 +956,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
         <div id="turbox"></div>
         <h3>Destaques de hoje <small id="hcount"></small></h3>
         <div class="hero" id="hero"></div><i class="hsol" aria-hidden="true"></i>
-        <button type="button" class="slgo" data-go="buscar" aria-label="Buscar rolê"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="sl-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span class="sl-txt" aria-hidden="true">Buscar<br>rolê</span></button>
+        <button type="button" class="slgo" data-go="buscar" aria-label="Buscar rolê"><span class="orbita" aria-hidden="true"><i class="o-cheia"></i><i class="o-lua"></i><i class="o-sol"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="sl-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span class="sl-txt" aria-hidden="true">Buscar<br>rolê</span></button>
         <div class="dots" id="dots"></div>
         <h3 id="ltitle">Próximos rolês</h3>
         <div class="chips row" id="days" style="margin-bottom:12px"></div>
