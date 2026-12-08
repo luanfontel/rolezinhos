@@ -540,12 +540,9 @@ h3{font-size:18px;margin-top:30px}
 #ceu .c-estrelas::before{content:"";position:absolute;inset:0;background-image:radial-gradient(2px 2px at 30% 40%,#fff 95%,#0000),radial-gradient(1.6px 1.6px at 72% 14%,#fff 95%,#0000),radial-gradient(2px 2px at 90% 84%,#fff8d6 95%,#0000);background-size:420px 380px;animation:cpisca 3.2s ease-in-out infinite alternate}
 #ceu .c-lua{top:var(--ct);right:26px;width:46px;height:46px;border-radius:50%;box-shadow:inset -13px 7px 0 0 #f6e7b5;transform:translateY(-40px)}
 :root:not(.tema-manha):not(.tema-tarde) #ceu .c-estrelas,:root:not(.tema-manha):not(.tema-tarde) #ceu .c-lua{opacity:1;transform:none}
-#ceu .c-sol{top:var(--ct);right:18px;width:64px;height:64px;border-radius:50%;background:#ffc83d;box-shadow:0 0 0 12px #ffc83d2e,0 0 0 28px #ffc83d14;transform:translateY(calc(100vh - var(--ct)))}
-#ceu .c-raios{top:calc(var(--ct) - 23px);right:-5px;width:110px;height:110px;border-radius:50%;background:repeating-conic-gradient(#ffc83d 0 7deg,#0000 7deg 30deg);-webkit-mask:radial-gradient(circle,#0000 44px,#000 45px 55px,#0000 56px);mask:radial-gradient(circle,#0000 44px,#000 45px 55px,#0000 56px);transform:scale(.6)}
-#ceu .c-raios::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:cgira 40s linear infinite}
-#ceu .c-raios{background:none}#ceu .c-raios::after{background:repeating-conic-gradient(#ffc83d 0 7deg,#0000 7deg 30deg)}
-.tema-manha #ceu .c-sol{opacity:1;transform:none;transition-duration:.8s,var(--t)}
-.tema-manha #ceu .c-raios{opacity:1;transform:none;transition-duration:.8s;transition-delay:calc(var(--t) - .5s)}
+/* Sol e raios do céu removidos (mantidos no HTML mas ocultos via CSS) */
+#ceu .c-sol,#ceu .c-raios{display:none}
+.tema-manha #ceu .c-sol,.tema-manha #ceu .c-raios{display:none}
 #ceu .c-poente{top:0;left:0;right:0;height:340px;background:linear-gradient(180deg,#ffd9b0,#ffd9b000)}
 #ceu .c-soltarde{top:calc(var(--ct) - 10px);right:-34px;width:140px;height:140px;border-radius:50%;background:#ffa24c;box-shadow:0 0 0 16px #ffa24c30,0 0 0 38px #ffa24c17;transform:translateY(60vh)}
 .tema-tarde #ceu .c-poente,.tema-tarde #ceu .c-soltarde{opacity:1;transform:none}
@@ -563,7 +560,7 @@ h3{font-size:18px;margin-top:30px}
 .brilhos i:nth-child(2){bottom:12%;left:0;width:9px;height:9px;animation-delay:.9s;background:#fff}
 .brilhos i:nth-child(3){top:26%;left:-4%;width:7px;height:7px;animation-delay:1.7s}
 @keyframes cbrilho{0%,100%{opacity:0;transform:scale(.3) rotate(0)}45%{opacity:1;transform:scale(1) rotate(45deg)}}
-.nav .go .orb{box-shadow:0 0 0 2px #ffd34d88,0 0 22px -2px #ffd34daa}.nav .go .orb svg{filter:drop-shadow(0 0 5px #ffe27acc)}
+.nav .go .orb{box-shadow:0 0 0 1px #ffd34d66,0 0 12px -2px #ffd34d88}.nav .go .orb svg{filter:drop-shadow(0 0 3px #ffe27a88)}
 .nav .go .brilhos{inset:auto;top:-6px;left:50%;width:64px;height:60px;margin-left:-32px}
 .slgo .sl-lupa,.slgo .sl-txt{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
 .slgo .sl-lupa svg{color:#ffd34d;width:62px;height:62px;filter:drop-shadow(0 0 10px #ffd34daa)}
@@ -579,10 +576,11 @@ h3{font-size:18px;margin-top:30px}
 .nav .go .orbita{inset:auto;top:-6px;left:50%;width:56px;height:56px;margin-left:-28px}
 .nav .go .o-sol{top:-6px;width:11px;height:11px;margin-left:-5.5px}
 .nav .go .o-lua{bottom:-5px;width:10px;height:10px;margin-left:-5px;box-shadow:inset -3px 2px 0 0 #f6e7b5}
-.slgo{box-shadow:0 0 0 2px #ffd34d66,0 0 38px -4px #ffd34d99,0 16px 34px -14px #000a}
-.slgo::before{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid #ffd34d;opacity:0;animation:chalo 2.6s ease-out infinite;pointer-events:none}
-.slgo::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffd34d33,#0000 60%);pointer-events:none}
-@keyframes chalo{0%{opacity:.75;transform:scale(.92)}100%{opacity:0;transform:scale(1.3)}}
+/* Botão Buscar rolê: brilho suave */
+.slgo{box-shadow:0 0 0 1px #ffd34d44,0 0 20px -4px #ffd34d66,0 8px 16px -8px #0008}
+.slgo::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #ffd34d;opacity:0;animation:chalo 3s ease-out infinite;pointer-events:none}
+.slgo::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffd34d1a,#0000 65%);pointer-events:none}
+@keyframes chalo{0%{opacity:.4;transform:scale(.94)}100%{opacity:0;transform:scale(1.25)}}
 .portal{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:hidden;transition:opacity .4s ease}
 .portal i{position:absolute;left:var(--x);top:var(--y);width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);border-radius:50%;transform:scale(0);animation:cportal .52s cubic-bezier(.65,0,.3,1) forwards}
 .portal i:nth-child(1){background:#ffd34d}
@@ -664,16 +662,16 @@ h3{font-size:18px;margin-top:30px}
 @keyframes mtasa{0%,80%,100%{transform:none}88%{transform:rotate(-30deg)}}
 @keyframes mtsusto{0%{transform:none}20%{transform:translateY(-20px) rotate(-6deg)}35%{transform:translateY(0) rotate(4deg)}50%{transform:translateX(-3px) rotate(-3deg)}65%{transform:translateX(3px)}80%{transform:translateX(-2px)}100%{transform:none}}
 /* Buscar rolê = o sol (o site é de noite por padrão). Lua orbitando o site quando a pessoa rola bem pra baixo. */
-.slgo{background:#ffc93c;color:#4a2a00;border-color:var(--bg);box-shadow:0 0 0 8px #ffc93c33,0 0 0 18px #ffc93c17,0 0 60px 12px #ffc93c66}
+.slgo{background:#ffc93c;color:#4a2a00;border-color:var(--bg);box-shadow:0 0 0 4px #ffc93c22,0 0 0 12px #ffc93c12,0 0 30px 6px #ffc93c44}
 .slgo:hover{background:#ffd65c;transform:scale(1.05)}
 .slgo::after{inset:16px;background:#ffd968;border-radius:50%}
-.slgo::before{inset:-34px;border:0;border-radius:50%;opacity:.95;background:repeating-conic-gradient(#ffc93c 0 6deg,#0000 6deg 30deg);-webkit-mask:radial-gradient(circle,#0000 86px,#000 87px 104px,#0000 105px);mask:radial-gradient(circle,#0000 86px,#000 87px 104px,#0000 105px);animation:cgira 36s linear infinite}
+.slgo::before{inset:-28px;border:0;border-radius:50%;opacity:.6;background:repeating-conic-gradient(#ffc93c 0 6deg,#0000 6deg 30deg);-webkit-mask:radial-gradient(circle,#0000 70px,#000 71px 88px,#0000 89px);mask:radial-gradient(circle,#0000 70px,#000 71px 88px,#0000 89px);animation:cgira 40s linear infinite}
 .slgo .sl-lupa,.slgo .sl-txt{z-index:1}
 .slgo .sl-lupa svg{color:#5a3300;filter:none}
 .slgo .sl-txt{color:#4a2a00}
 .slgo .o-sol,.nav .go .o-sol{display:none}
-.slgo .orbita{inset:-48px;border-color:#f6e7b544}
-.nav .go .orb{background:#ffc93c;color:#5a3300;box-shadow:0 0 0 4px #ffc93c33,0 0 24px 4px #ffc93c88}
+.slgo .orbita{inset:-40px;border-color:#f6e7b533}
+.nav .go .orb{background:#ffc93c;color:#5a3300;box-shadow:0 0 0 2px #ffc93c22,0 0 14px 2px #ffc93c66}
 .nav .go .orb svg{filter:none}
 #ceu .c-luaorb{left:50%;top:50%;width:0;height:0;opacity:0;transition:opacity 1.6s ease;animation:luax 48s ease-in-out infinite alternate}
 #ceu .c-luaorb b{position:absolute;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;box-shadow:inset -22px 11px 0 0 #f6e7b5;animation:luay 48s ease-in-out infinite alternate;animation-delay:-12s}
@@ -913,7 +911,7 @@ h3{font-size:18px;margin-top:30px}
 }
 @media(prefers-reduced-motion:reduce){#ceu .cs *{animation:none!important}:root.cena-bar #ceu .bh-homem{opacity:1}}
 
-/* Início no desktop: 2 eventos por vez (esquerda e direita) e o sol do botão Buscar rolê brilhando atrás deles. */
+/* Início no desktop: 2 eventos por vez (esquerda e direita). Sol do fundo removido. */
 .hsol{display:none}
 @media(min-width:900px){
 #s-inicio .hero{gap:28px;position:relative;z-index:1}
@@ -923,14 +921,7 @@ h3{font-size:18px;margin-top:30px}
 #s-inicio .hero .big strong{font-size:clamp(22px,2.2vw,30px)}
 #s-inicio .hero .big>.art::after{content:"";position:absolute;inset:0;background:linear-gradient(15deg,#120a1cf2 12%,#120a1ca6 42%,transparent 72%)}
 #s-inicio .hero .big .meta{z-index:1;text-shadow:0 2px 10px #000b}
-.hsol{display:block;order:-4;position:relative;height:0;z-index:0;pointer-events:none}
-.hsol::before,.hsol::after{content:"";position:absolute;left:50%;top:-75px;border-radius:50%;translate:-50% -50%}
-.hsol::before{width:min(1300px,120vw);aspect-ratio:1;background:repeating-conic-gradient(#ffd34d2e 0 5deg,transparent 5deg 15deg);-webkit-mask-image:radial-gradient(closest-side,#000 8%,#0008 45%,transparent 100%);mask-image:radial-gradient(closest-side,#000 8%,#0008 45%,transparent 100%);animation:hsolgira 90s linear infinite}
-.hsol::after{width:760px;aspect-ratio:1;background:radial-gradient(closest-side,#ffd34d88,#ffb3003a 45%,transparent 75%);animation:hsolpulsa 5s ease-in-out infinite alternate}
-@keyframes hsolgira{to{rotate:360deg}}
-@keyframes hsolpulsa{to{opacity:.6;scale:1.08}}
 }
-@media(prefers-reduced-motion:reduce){.hsol::before,.hsol::after{animation:none}}
 
 /* Desktop: paisagens mais altas pra aparecerem no vão entre os eventos e a busca. */
 @media(min-width:900px){
