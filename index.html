@@ -560,7 +560,7 @@ h3{font-size:18px;margin-top:30px}
 @keyframes centra{from{opacity:0;transform:scale(.97)}}
 @media(prefers-reduced-motion:reduce){.brilhos i,.slgo::before,.orbita,.o-lua{animation:none}.slgo .sl-lupa{animation:none;opacity:0}.slgo .sl-txt{animation:none;opacity:1}}
 /* Modo viagem: identidade amazônica (verde-mata, vermelho-guaraná, dourado e creme; olhos de guaraná e faixa em zigue-zague). SVG e CSS próprios, só transform/opacity animados. */
-:root.viagem:not(#_){color-scheme:dark;--page:#0d2c1c;--bg:#123a26;--card:#1a4a31;--soft:#215a3c;--line:#2d6647;--ink:#fbf3dc;--mute:#d3caa6;--hi:#f2b705;--acai:#c8102e;--tucupi:#f2b705;--sh:0 12px 28px -14px #000c}
+:root.viagem:not(#_){color-scheme:dark;--page:#05170d;--bg:#082014;--card:#0e2d1d;--soft:#153b27;--line:#21503a;--ink:#fbf3dc;--mute:#d3caa6;--hi:#f2b705;--acai:#c8102e;--tucupi:#f2b705;--sh:0 12px 28px -14px #000c}
 :root.viagem:not(#_) #ceu i:not(.v){opacity:0;transition-duration:.8s}
 #ceu .v{opacity:0;transition:opacity 1.2s ease}
 :root.viagem:not(#_) #ceu .v{opacity:1}
@@ -585,7 +585,7 @@ h3{font-size:18px;margin-top:30px}
 @media(max-width:899px){#ceu .v-lado{--w:80px;--h:224px}:root.viagem:not(#_) #ceu .v-lado{opacity:.5}#ceu .v-olho{display:none}}
 :root.viagem:not(#_) h2,:root.viagem:not(#_) h3{color:#f2b705}
 :root.viagem:not(#_) h3 small,:root.viagem:not(#_) h2 small{color:var(--mute)}
-:root.viagem:not(#_) .nav{background:#1f5a32;color:#fbf3dc;border-color:#0d2c1c}
+:root.viagem:not(#_) .nav{background:#0f3520;color:#fbf3dc;border-color:#0d2c1c}
 :root.viagem:not(#_) .nav button{color:#f3ead2}
 :root.viagem:not(#_) .nav button.on{background:#c8102e;color:#ffd34d}
 :root.viagem:not(#_) .nav button.on::after{background:#ffd34d}
@@ -603,7 +603,12 @@ h3{font-size:18px;margin-top:30px}
 :root.viagem:not(#_) .travel .tour{box-shadow:0 0 0 3px #f2b705,0 12px 26px -14px #000}
 :root.viagem:not(#_) .travel .hero .big.tour{box-shadow:0 0 0 4px #f2b705,0 14px 30px -14px #000}
 :root.viagem:not(#_) .travel .infop{background:var(--soft)}
-:root.viagem:not(#_) .tcard{background:#1f5a32}
+:root.viagem:not(#_) .tcard{background:#0f3520}
+/* Modo viagem: roteiros paraenses de vidro (fundo desfocado) com borda fina amarela brilhante */
+:root.viagem:not(#_) :is(.rotb .item,.rotb .opt,.rotb .quiz,.tur .rtabs button:not(.on)){background:linear-gradient(180deg,#ffffff14,#ffffff05),color-mix(in srgb,var(--card) 38%,transparent);-webkit-backdrop-filter:blur(12px) saturate(1.25);backdrop-filter:blur(12px) saturate(1.25);border:1px solid #f2b705d9;box-shadow:0 0 0 .5px #ffd34d55,0 0 14px -3px #f2b705aa,inset 0 0 16px -8px #ffd34d88,inset 0 1px 0 #ffffff26}
+:root.viagem:not(#_) :is(.rotint,.rs,.rotb .note){color:var(--mute)}
+:root .nav .go{z-index:2}
+:root.viagem:not(#_) .rotb .item:hover{box-shadow:0 0 0 1px #ffd34d,0 0 20px -2px #f2b705cc,inset 0 0 18px -8px #ffd34daa,inset 0 1px 0 #ffffff33}
 @media(prefers-reduced-motion:reduce){#ceu .v,#ceu .v::before,#ceu .v::after,:root.viagem:not(#_) .nav::after{animation:none!important}}
 /* Matinta Pereira: passeia pela tela, olha botões e rolês e às vezes se assusta. Só transform/opacity. */
 #matinta{position:fixed;left:0;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:72px;height:94px;z-index:4;pointer-events:none;transition-property:transform;transition-timing-function:linear}
@@ -936,15 +941,15 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 }
 /* Celular: sem a logo no topo; o solzinho da logo vira o botão Buscar rolê da barra */
 @media(max-width:899px){#s-inicio .brand{display:none}}
-:root .nav .go .orb{width:54px;height:54px;border-radius:50%;background:#ffc93c;box-shadow:0 0 0 3px #ffc93c22,0 0 18px 4px #ffc93c55;animation:auram 10s ease-in-out infinite!important;overflow:visible;animation:none;position:relative}
+:root .nav .go .orb{width:64px;height:64px;border-radius:50%;background:#ffc93c;box-shadow:0 0 0 3px #ffc93c22,0 0 18px 4px #ffc93c55;animation:auram 10s ease-in-out infinite!important;overflow:visible;animation:none;position:relative}
 :root .nav .go .orb::before{display:none}
 :root .nav .go .orb::after{content:"";display:block;position:absolute;inset:5px;border-radius:50%;background:#ffd968;animation:none;pointer-events:none}
-:root .nav .go .solz{position:relative;z-index:1;width:38px;height:auto;display:block;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
+:root .nav .go .solz{position:relative;z-index:1;width:46px;height:auto;display:block;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
 :root .nav .go .orb svg{display:none}
-:root .nav .go{gap:9px}
+:root .nav .go{gap:7px;transform:translateY(-16px)!important}
 /* órbita e brilhos centrados no sol (centro do sol = 27px abaixo do topo do botão) */
-:root .nav .go .orbita{inset:auto;top:-9px;left:50%;width:72px;height:72px;margin-left:-36px}
-:root .nav .go .brilhos{inset:auto;top:-5px;left:50%;width:64px;height:64px;margin-left:-32px}
+:root .nav .go .orbita{inset:auto;top:-10px;left:50%;width:84px;height:84px;margin-left:-42px}
+:root .nav .go .brilhos{inset:auto;top:-4px;left:50%;width:72px;height:72px;margin-left:-36px}
 :root .nav .go .o-lua{bottom:-5px}
 :root .nav .go:active .orb{transform:scale(.93)}
 .slgo .sl-lupa{display:none!important}

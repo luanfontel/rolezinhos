@@ -78,3 +78,5 @@ App de rolês, eventos e lugares de Belém e região. Um único HTML, sem framew
 - Celular: a logo do topo fica escondida (`#s-inicio .brand`). O botão Buscar rolê é um sol amarelo (sem raios: aura que alterna de dourado-sol pra azul-noite a cada 10 s, `aurag`/`auram`) com o solzinho de boné (`img/sol.webp`, recortado da logo, no cache do `fonte/sw.js`) dentro: na barra do celular (`.nav .go .orb`) e no sol grande do computador (`.slgo .solz-g`, sem lupa nem texto).
 - Computador, tema escuro: o menu de cima usa `img/logo-h-branca.webp` (sol original + letras brancas), sem a caixa branca. Nos temas claros continua a logo preta.
 - Sol grande do computador: o solzinho de boné e a frase "Buscar Rolê" se revezam a cada 9 s (`cvez1`/`cvez2`), e um solzinho pequeno (`.o-sol` com `img/sol.webp`) orbita o botão em pé.
+- Modo viagem: verde mais escuro (`--bg:#082014`). Os cards dos roteiros (`.rotb .item`, `.opt`, abas não escolhidas) são de vidro (fundo desfocado) com borda fina amarela brilhante.
+- Celular: o Buscar rolê da barra tem 64 px e fica 16 px acima da barra, na frente da faixa do modo viagem.
