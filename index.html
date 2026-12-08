@@ -926,6 +926,14 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 :root :is(.btn,.ibtn,.chip).brilha::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,#0000 30%,#fff6 50%,#0000 70%) -150% 0/250% 100% no-repeat;animation:glbr .55s ease-out}
 :root :is(.btn,.ibtn,.chip){position:relative;overflow:hidden}
 :root .chips.row{padding-block:12px;margin-top:-12px}
+@media(min-width:900px){
+:root .nav{background:color-mix(in srgb,var(--card) 72%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+:root .nav button:not(.go){position:relative;overflow:hidden;border-radius:999px;padding:10px 20px;color:var(--ink);background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 10%,transparent),color-mix(in srgb,var(--ink) 3%,transparent));border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 16%,transparent);transition:box-shadow .25s,background .25s,transform .12s,border-color .25s}
+:root .nav button:not(.go):hover{background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 14%,transparent),color-mix(in srgb,var(--ink) 5%,transparent));border-color:color-mix(in srgb,var(--ink) 40%,transparent)}
+:root .nav button.on:not(.go){background:color-mix(in srgb,var(--ink) 92%,transparent);color:var(--bg);border-color:transparent}
+:root .nav button:not(.go):is(:active,.brilha){transform:scale(.97);border-color:color-mix(in srgb,#fff 70%,transparent);box-shadow:inset 0 1px 0 #fffa,inset 0 0 14px color-mix(in srgb,#fff 22%,transparent),0 0 0 1px color-mix(in srgb,#fff 35%,transparent),0 0 22px color-mix(in srgb,var(--hi) 70%,transparent),0 0 44px -8px color-mix(in srgb,var(--hi) 60%,transparent)}
+:root .nav button:not(.go).brilha::after{content:"";display:block;position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,#0000 30%,#fff6 50%,#0000 70%) -150% 0/250% 100% no-repeat;animation:glbr .55s ease-out}
+}
 @keyframes glbr{to{background-position:150% 0}}
 @media(prefers-reduced-motion:reduce){:root :is(.btn,.ibtn,.chip).brilha::after{animation:none;display:none}}
 /* ===== Saudação da home: foto à esquerda, nome e pergunta embaixo ===== */
@@ -1153,7 +1161,7 @@ const tick=()=>{const d=new Date();$("hoje").textContent=d.toLocaleDateString("p
 
 const heroPor=()=>matchMedia("(min-width:900px)").matches?2:1;
 const heroPasso=h=>heroPor()===2?h.clientWidth+(parseFloat(getComputedStyle(h).columnGap)||0):h.firstElementChild.offsetWidth+(parseFloat(getComputedStyle(h).columnGap)||0);
-document.addEventListener("pointerdown",ev=>{const b=ev.target.closest&&ev.target.closest(".btn,.ibtn,.chip");if(!b||b.disabled)return;b.classList.remove("brilha");void b.offsetWidth;b.classList.add("brilha");clearTimeout(b._gl);b._gl=setTimeout(()=>b.classList.remove("brilha"),600)},{passive:true});
+document.addEventListener("pointerdown",ev=>{const b=ev.target.closest&&ev.target.closest(".btn,.ibtn,.chip,.nav button:not(.go)");if(!b||b.disabled)return;b.classList.remove("brilha");void b.offsetWidth;b.classList.add("brilha");clearTimeout(b._gl);b._gl=setTimeout(()=>b.classList.remove("brilha"),600)},{passive:true});
 function renderOla(){const o=$("ola");if(!o)return;const P=ST.profile,n=P?(P.nome1||(P.nome||"").split(" ")[0]||P.user||""):"";
   o.innerHTML=(P?av("me"):`<span class="av" style="--c:#176ff2">🙂</span>`)+`<span class="ot"><b>${n?esc(n):"Olá!"}</b><small>Eaí, que rolê vamos hoje?</small></span>`}
 function renderHome(){renderOla();
