@@ -1,6 +1,6 @@
-/* Service worker do Rolê Belém. O build.py troca ede2e93bd0 por um hash do index.html. */
-const V = "rolezinhos-ede2e93bd0";
-const SHELL = ["./", "index.html", "agenda.json", "locais.json", "manifest.webmanifest", "icons/icon-192.png", "img/logo-h.webp", "img/sol.webp"];
+/* Service worker do Rolê Belém. O build.py troca 5edf4dd8b0 por um hash do index.html. */
+const V = "rolezinhos-5edf4dd8b0";
+const SHELL = ["./", "index.html", "agenda.json", "locais.json", "manifest.webmanifest", "icons/icon-192.png", "img/logo-h.webp", "img/logo-h-branca.webp", "img/sol.webp"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
