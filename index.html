@@ -936,16 +936,21 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 }
 /* Celular: sem a logo no topo; o solzinho da logo vira o botão Buscar rolê da barra */
 @media(max-width:899px){#s-inicio .brand{display:none}}
-:root .nav .go .orb{width:54px;height:54px;border-radius:50%;background:#ffc93c;box-shadow:0 0 0 3px #ffc93c22,0 0 18px 4px #ffc93c55;overflow:visible;animation:none;position:relative}
-:root .nav .go .orb::before{content:"";position:absolute;inset:-9px;border-radius:50%;pointer-events:none;background:repeating-conic-gradient(#ffc93c 0 10deg,#0000 10deg 30deg);-webkit-mask:radial-gradient(circle,#0000 29px,#000 30px 35px,#0000 36px);mask:radial-gradient(circle,#0000 29px,#000 30px 35px,#0000 36px);opacity:.85;animation:cgira 40s linear infinite}
+:root .nav .go .orb{width:54px;height:54px;border-radius:50%;background:#ffc93c;box-shadow:0 0 0 3px #ffc93c22,0 0 18px 4px #ffc93c55;animation:auram 10s ease-in-out infinite!important;overflow:visible;animation:none;position:relative}
+:root .nav .go .orb::before{display:none}
 :root .nav .go .orb::after{content:"";display:block;position:absolute;inset:5px;border-radius:50%;background:#ffd968;animation:none;pointer-events:none}
 :root .nav .go .solz{position:relative;z-index:1;width:38px;height:auto;display:block;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
 :root .nav .go .orb svg{display:none}
 :root .nav .go{gap:9px}
 :root .nav .go:active .orb{transform:scale(.93)}
 .slgo .sl-lupa,.slgo .sl-txt{display:none!important}
+/* Sem raios: aura que vai do sol (dourado) à noite (azul-lua) e volta */
+.slgo::before{display:none!important}
+.slgo,:root .slgo{animation:aurag 10s ease-in-out infinite}
+@keyframes aurag{0%,100%{box-shadow:0 0 0 6px #ffc93c33,0 0 0 18px #ffc93c14,0 0 46px 14px #ffb93c88,0 0 100px 26px #ff9f1c44}50%{box-shadow:0 0 0 6px #b8d4ff40,0 0 0 18px #9cc4ff1c,0 0 46px 14px #6fa8ffaa,0 0 100px 26px #4f6ff066}}
+@keyframes auram{0%,100%{box-shadow:0 0 0 3px #ffc93c33,0 0 16px 5px #ffb93c99,0 0 36px 10px #ff9f1c44}50%{box-shadow:0 0 0 3px #b8d4ff44,0 0 16px 5px #6fa8ffbb,0 0 36px 10px #4f6ff066}}
 .slgo .solz-g{position:relative;z-index:1;width:92px;height:auto;animation:solbal 3.2s ease-in-out infinite;transform-origin:50% 60%}
-@media(prefers-reduced-motion:reduce){:root .nav .go .orb::before,.slgo .solz-g{animation:none}}
+@media(prefers-reduced-motion:reduce){:root .nav .go .orb,.slgo,.slgo .solz-g{animation:none!important}}
 @keyframes solbal{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){:root .nav .go .solz{animation:none}}
 @keyframes glbr{to{background-position:150% 0}}
