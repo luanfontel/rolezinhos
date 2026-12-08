@@ -483,9 +483,10 @@ body{background:var(--bg)}
 #s-inicio .hero .big strong{font-size:34px;line-height:1.1}
 #s-inicio .hero .big .sub{font-size:16px}
 #s-inicio .hero .big .sub{font-size:14px}
-.slgo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:relative;z-index:2;width:150px;height:150px;margin:-75px auto 0;border-radius:50%;background:#111;color:#fff;font:800 15px/1.15 Montserrat,sans-serif;text-align:center;border:6px solid var(--bg);box-shadow:0 16px 34px -14px #000a;transition:transform .15s,background .15s}
+.slgo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:relative;z-index:2;width:150px;height:150px;margin:-75px auto 0;border-radius:50%;background:#ffc93c;color:#4a2a00;font:800 15px/1.15 Montserrat,sans-serif;text-align:center;border:0;box-shadow:0 0 0 8px #ffc93c33,0 0 0 18px #ffc93c17,0 0 60px 12px #ffc93c66;transition:transform .15s,background .15s}
 .slgo svg{width:30px;height:30px}
-.slgo:hover{transform:scale(1.05);background:var(--hi)}
+.slgo:hover{transform:scale(1.05);background:#ffd65c}
+.slgo::after{content:"";position:absolute;inset:16px;border-radius:50%;background:#ffd968;pointer-events:none}
 #s-inicio .top{margin-top:26px}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 28px;align-items:end}
 .top .brand{display:none}
