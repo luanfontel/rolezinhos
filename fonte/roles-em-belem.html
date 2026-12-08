@@ -72,7 +72,7 @@ h3 small{font:500 13px Montserrat;color:var(--mute)}
 .gcard .heart{position:absolute;right:6px;top:6px;background:#fffffff0;width:34px;height:34px}
 .empty{text-align:center;padding:36px 10px;color:var(--mute)}
 .empty b{display:block;font:600 16px Montserrat;color:var(--ink);margin-bottom:6px}
-.nav{position:absolute;left:0;right:0;bottom:0;height:86px;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;padding:0 4px 12px;z-index:3}
+.nav{position:absolute;left:0;right:0;bottom:0;height:86px;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.3fr) repeat(2,minmax(0,1fr));align-items:end;padding:0 4px 12px;z-index:3}
 .nav button{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:700;color:var(--mute);position:relative;white-space:nowrap}
 .nav button svg{width:24px;height:24px}
 .nav button.on{color:var(--ink)}
@@ -734,6 +734,8 @@ h3{font-size:18px;margin-top:30px}
 @media(max-width:899px){#curupira{bottom:calc(200px + env(safe-area-inset-bottom,0px));width:60px;height:88px}#curuluz{width:460px;height:460px;left:-200px;bottom:-30px}}
 #mapov{position:absolute;inset:0;z-index:5;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 #mapov[hidden]{display:none}
+#mapov.tab{bottom:86px;z-index:2}#mapov.tab .mp-x{display:none}
+@media(min-width:900px){#mapov.tab{top:76px;bottom:0;padding-top:0}}
 .mp-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}.mp-top h2{margin:0;font-size:18px;flex:1}
 .mp-x{border-radius:12px;padding:9px 14px;background:var(--soft);font-weight:700;font-size:14px}
 .mp-flt{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:0 16px 8px;font-size:12px;color:var(--mute)}
@@ -971,6 +973,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
     </div>
     <nav class="nav">
       <button data-go="inicio" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Início</button>
+      <button data-go="mapa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Mapa</button>
       <button data-go="buscar" class="go"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="#ffe27a40"/><path d="M7.7 9.3a3.8 3.8 0 0 1 2.4-2.6" stroke="#fff" stroke-width="1.8"/><path d="m20 20-4-4"/></svg></span><span>Buscar rolê</span></button>
       <button data-go="explorar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Explorar</button>
       <button data-go="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg><span class="lbm">Meu perfil</span><span class="lbd">Perfil</span></button>
@@ -1643,7 +1646,7 @@ let _lf=null;
 function loadLeaflet(){if(window.L)return Promise.resolve();if(_lf)return _lf;
   return _lf=new Promise((ok,no)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";c.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";c.crossOrigin="anonymous";document.head.appendChild(c);
     const s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="anonymous";s.onload=ok;s.onerror=()=>{_lf=null;no(new Error("leaflet"))};document.head.appendChild(s)})}
-function mapaClose(){if(MP.watch!=null&&navigator.geolocation)navigator.geolocation.clearWatch(MP.watch);MP.watch=null;if(MP.map){MP.map.remove();MP.map=null;MP.layer=null;MP.me=null;MP.circ=null}MP.pos=null;MP.ok=false;$("mapov").hidden=true;$("mapov").innerHTML=""}
+function mapaClose(){if(MP.watch!=null&&navigator.geolocation)navigator.geolocation.clearWatch(MP.watch);MP.watch=null;if(MP.map){MP.map.remove();MP.map=null;MP.layer=null;MP.me=null;MP.circ=null}MP.pos=null;MP.ok=false;$("mapov").hidden=true;$("mapov").classList.remove("tab");$("mapov").innerHTML=""}
 function mapaOpen(){const o=$("mapov");o.hidden=false;MP.erro="";MP.pos=null;MP.ok=false;
   o.innerHTML=`<div class="mp-top"><h2>📍 Rolês perto de você</h2><button type="button" class="mp-x" data-mapfecha>Fechar</button></div>
   <div class="mp-flt" id="mp-r"></div><div class="mp-flt" id="mp-d"></div><div id="mp-msg"></div>
@@ -1678,11 +1681,11 @@ function mapaDraw(){const o=$("mapov");if(!o||o.hidden)return;
     (sem.length?`<p class="note" style="margin-top:12px">${sem.length} ${sem.length===1?"rolê ainda não tem":"rolês ainda não têm"} o local confirmado no mapa e ${sem.length===1?"fica":"ficam"} só na agenda.</p>`:"")+
     `<p class="note" style="margin-top:8px">Sua localização é usada só agora, neste aparelho: não é salva nem enviada. Distâncias em linha reta.</p>`}
 document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("[data-mapa],[data-mapfecha],[data-mapraio],[data-mapdia],[data-maptenta]");if(!t)return;
-  if(t.hasAttribute("data-mapa"))return mapaOpen();if(t.hasAttribute("data-mapfecha"))return mapaClose();
+  if(t.hasAttribute("data-mapa"))return go("mapa");if(t.hasAttribute("data-mapfecha"))return mapaClose();
   if(t.hasAttribute("data-maptenta")){MP.erro="";MP.fit=true;mapaStart();return mapaDraw()}
   if(t.dataset.mapraio){MP.raio=+t.dataset.mapraio;MP.fit=true;return mapaDraw()}
   if(t.dataset.mapdia){MP.dias=+t.dataset.mapdia;return mapaDraw()}});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("mapov").hidden&&$("sheet").hidden)mapaClose()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("mapov").hidden&&!$("mapov").classList.contains("tab")&&$("sheet").hidden)mapaClose()});
 function renderPerfil(){
   const P=ST.profile,b=$("perfil");
   if(!P||editing==="perfil"){
@@ -1709,6 +1712,8 @@ function renderAll(){renderHome();renderSearch();renderFav();renderPerfil()}
 
 function portal(btn){if(document.querySelector(".portal"))return;const r=btn.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)),p=document.createElement("div");p.className="portal";p.style.cssText=`--x:${x}px;--y:${y}px;--d:${Math.ceil(2*R)+4}px`;p.innerHTML="<i></i><i></i><i></i><b></b>";document.body.appendChild(p);vibra();setTimeout(()=>{go("buscar");const sc=$("s-buscar");sc.classList.remove("entra");void sc.offsetWidth;sc.classList.add("entra");p.classList.add("sai")},680);setTimeout(()=>p.remove(),1150)}
 function go(s){
+  if(s==="mapa"){tab=s;editing=false;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("on",b.dataset.go===s));$("mapov").classList.add("tab");if($("mapov").hidden)mapaOpen();return}
+  if(!$("mapov").hidden)mapaClose();
   tab=s;editing=false;
   for(const k of ["inicio","buscar","explorar","perfil","saudade"])$("s-"+k).hidden=k!==s;
   document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("on",b.dataset.go===s));
