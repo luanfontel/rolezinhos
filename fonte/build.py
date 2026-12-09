@@ -1,4 +1,4 @@
-﻿import json,re,os,sys,shutil
+import json,re,os,sys,shutil
 # Uso (na raiz do repositório):  python3 fonte/build.py
 HERE=os.path.dirname(os.path.abspath(__file__)); W=HERE; OUT=os.path.dirname(HERE)
 src=open(os.path.join(W,'roles-em-belem.html'),encoding='utf8').read()
@@ -40,7 +40,41 @@ static=('(()=>{fetch("agenda.json",{cache:"no-cache"}).then(r=>r.json()).then(A=
  'const L=(A.eventos||[]).map(o=>{const{id,...d}=o;return toEv({id:String(id),data:()=>d})}).filter(e=>e.t&&e.off>=0&&e.off<=60).sort((a,c)=>a.off-c.off||(parseInt(a.hora)||99)-(parseInt(c.hora)||99));'
  'if(L.length){setEV(L);REAL=true;META=A.meta||null}renderHome();renderFav();renderStatus();if(tab==="buscar")renderSearch()}).catch(e=>console.error(e))})();\n')
 src=src.replace(b,static+b)
-head='<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rolê Belém · Região Metropolitana de Belém</title><meta name="description" content="Rolês, eventos e lugares em Belém do Pará."><meta http-equiv="Content-Security-Policy" content="object-src \'none\'; base-uri \'none\'; form-action \'self\'; upgrade-insecure-requests"><script>if(location.protocol==="http:"&&/(^|\\.)rolebelem\\.com$|\\.github\\.io$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e1628"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolê Belém"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:dark}body{margin:0;background:#0e1628}</style></head><body>\n'
+# ---- SEO: título, descrição, canonical, Open Graph, JSON-LD (só eventos reais da agenda; nada inventado) ----
+import datetime,html as _h
+SITE='https://rolebelem.com/'
+TITULO='Rolê Belém: shows, festas e rolês em Belém do Pará'
+DESC='Agenda de rolês, shows, festas e lugares em Belém, Mosqueiro, Ananindeua e região. Veja o que fazer hoje, com preços e fotos.'
+assert len(TITULO)<=60 and 100<=len(DESC)<=160,(len(TITULO),len(DESC))
+_hoje=datetime.date.today().isoformat()
+_cid={}
+for l in _L:
+    _cid[l['nome'].strip().lower()]=l.get('cidade') or 'Belém'
+def _ld_evento(e):
+    m=re.match(r'\s*(\d{1,2})\s*h\s*(\d{2})?',str(e.get('hora') or ''))
+    ini=e['data']+('T%02d:%s:00-03:00'%(int(m.group(1)),m.group(2) or '00') if m else '')
+    o={'@type':'Event','name':e['t'],'startDate':ini,'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode',
+       'location':{'@type':'Place','name':e.get('lugar') or 'Belém','address':{'@type':'PostalAddress','addressLocality':_cid.get((e.get('lugar') or '').strip().lower(),'Belém'),'addressRegion':'PA','addressCountry':'BR'}}}
+    if e.get('d'): o['description']=e['d'][:300]
+    if e.get('img'): o['image']=SITE+e['img']
+    if re.search(r'gratuit|gr[aá]tis|entrada livre',str(e.get('preco') or ''),re.I): o['isAccessibleForFree']=True
+    return o
+_prox=sorted([e for e in ev if str(e.get('data') or '')>=_hoje and e.get('t')],key=lambda e:(e['data'],str(e.get('hora') or '')))[:40]
+LD=json.dumps({'@context':'https://schema.org','@graph':[
+ {'@type':'WebSite','@id':SITE+'#site','url':SITE,'name':'Rolê Belém','inLanguage':'pt-BR','description':DESC},
+ {'@type':'Organization','@id':SITE+'#org','name':'Rolê Belém','url':SITE,'logo':SITE+'icons/icon-512.png','sameAs':['https://www.instagram.com/role.belem/']}]+[_ld_evento(e) for e in _prox]},
+ ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+NOSCRIPT='<noscript><h2>Rolê Belém: o que rola em Belém do Pará</h2><p>'+_h.escape(DESC)+'</p><ul>'+''.join('<li>%s, %s%s, %s</li>'%(_h.escape(e['t']),e['data'][8:10]+'/'+e['data'][5:7],(' às '+_h.escape(str(e['hora']))) if e.get('hora') else '',_h.escape(e.get('lugar') or 'Belém')) for e in _prox)+'</ul><p>Ative o JavaScript para usar o app completo.</p></noscript>\n'
+FONT='https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap'
+# a cópia do <head> que veio do artifact (charset, title, fontes) sai do corpo: o head novo cuida disso
+src=re.sub(r'\A(?:<meta charset="utf-8">\s*|<title>[^<]*</title>\s*|<link rel="preconnect"[^>]*>\s*|<link href="https://fonts\.googleapis\.com[^>]*>\s*)+','',src)
+src=src.replace('<img src="${esc(p[0])}" alt="${esc(e.lugar)}" loading="lazy">','<img src="${esc(p[0])}" alt="${esc(e.lugar)}" loading="lazy" decoding="async">')
+head=('<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>'+TITULO+'</title><meta name="description" content="'+_h.escape(DESC,quote=True)+'">'
+ '<link rel="canonical" href="'+SITE+'"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Rolê Belém"><meta property="og:title" content="'+TITULO+'"><meta property="og:description" content="'+_h.escape(DESC,quote=True)+'"><meta property="og:url" content="'+SITE+'"><meta property="og:image" content="'+SITE+'icons/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Rolê Belém"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+TITULO+'"><meta name="twitter:description" content="'+_h.escape(DESC,quote=True)+'"><meta name="twitter:image" content="'+SITE+'icons/og.jpg">'
+ '<script type="application/ld+json">'+LD+'</script>'
+ '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" href="img/logo-h.webp" as="image"><link rel="stylesheet" href="'+FONT+'" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="'+FONT+'"></noscript>'
+ )
+head+='<meta http-equiv="Content-Security-Policy" content="object-src \'none\'; base-uri \'none\'; form-action \'self\'; upgrade-insecure-requests"><script>if(location.protocol==="http:"&&/(^|\\.)rolebelem\\.com$|\\.github\\.io$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e1628"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rolê Belém"><meta name="apple-mobile-web-app-status-bar-style" content="default"><style>:root{color-scheme:dark}body{margin:0;background:#0e1628}</style></head><body>\n'
 tail='\n<script type="application/json" id="agenda">'+data+'</script>\n</body></html>\n'
 # agenda script must exist before app script runs: put it at the top of body instead
 # PWA: registra o service worker e mostra o convite "Instalar". Só no site (não vai pro artifact do claude.ai).
@@ -77,8 +111,19 @@ document.getElementById("pwa-x").onclick=()=>{box.hidden=true;try{localStorage.s
 })();
 </script>
 '''
-html=head+src+'\n'+PWA+'</body></html>\n'
+html=head+NOSCRIPT+src+'\n'+PWA+'</body></html>\n'
+# compactação: CSS e JS inline minificados (só no site; o artifact continua com o fonte legível)
+sys.path.insert(0,os.environ.get('PYLIB',r'E:\claude-temp\pylib'))
+try:
+    import rjsmin,rcssmin
+    html=re.sub(r'(<style>)(.*?)(</style>)',lambda m:m.group(1)+rcssmin.cssmin(m.group(2))+m.group(3),html,flags=re.S)
+    html=re.sub(r'(<script>)(.*?)(</script>)',lambda m:m.group(1)+rjsmin.jsmin(m.group(2))+m.group(3),html,flags=re.S)
+    html=re.sub(r'\n[ \t]+(?=<)','\n',html)
+except ImportError:
+    print('AVISO: rjsmin/rcssmin ausentes, html sem minificar (pip install rjsmin rcssmin)')
 os.makedirs(OUT,exist_ok=True)
+open(os.path.join(OUT,'robots.txt'),'w',encoding='utf8',newline='\n').write('User-agent: *\nAllow: /\n\nSitemap: '+SITE+'sitemap.xml\n')
+open(os.path.join(OUT,'sitemap.xml'),'w',encoding='utf8',newline='\n').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>\n'%(SITE,p,_hoje,c,pr) for p,c,pr in [('','daily','1.0'),('privacidade.html','yearly','0.3'),('termos.html','yearly','0.3')])+'</urlset>\n')
 open(os.path.join(OUT,'index.html'),'w',encoding='utf8').write(html)
 # img/ e ev/ ficam direto na raiz do repositório (fotos novas vão lá)
 shutil.copy(os.path.join(W,'locais.json'),os.path.join(OUT,'locais.json'))
