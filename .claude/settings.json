@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git pull)",
+      "Bash(python agente/publicar.py:*)",
+      "Bash(python3 agente/publicar.py:*)",
+      "Bash(mkdir -p agente/saida/*)",
+      "Bash(cp agente/prontos/* agente/saida/*)",
+      "PowerShell(git pull)",
+      "PowerShell(python agente/publicar.py:*)",
+      "PowerShell(New-Item -ItemType Directory -Force agente\\saida\\*)",
+      "PowerShell(copy agente\\prontos\\* agente\\saida\\*)",
+      "Read(agente/prontos/**)",
+      "Read(agente/LEIAME.md)"
+    ]
+  }
+}
