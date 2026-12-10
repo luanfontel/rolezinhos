@@ -1,6 +1,6 @@
 {
   "atualizadoEm": "2026-12-07",
-  "total": 791,
+  "total": 778,
   "locais": [
     {
       "id": "loc01",
@@ -8432,52 +8432,6 @@
       "correcoes": []
     },
     {
-      "id": "loc157",
-      "nome": "Casa das primas Ananindeua",
-      "descricao": "Cabaré em Ananindeua. Nota 5,0 no Google Maps (1 avaliações).",
-      "cidade": "Ananindeua",
-      "bairro": null,
-      "endereco": "Estr. do Curuçambá",
-      "latitude": -1.34668,
-      "longitude": -48.37964,
-      "categoria_principal": "Casa de eventos",
-      "categorias_secundarias": [
-        "Cabaré"
-      ],
-      "tipos_de_role": [
-        "Festas",
-        "Shows",
-        "Música ao vivo"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.34668%2C-48.37964",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"casa de show balada em Ananindeua\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "privado",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
       "id": "loc158",
       "nome": "Parque Cultural Vila Maguary Zona Norte",
       "descricao": "Parque municipal em Ananindeua. Nota 4,8 no Google Maps (1.740 avaliações).",
@@ -8812,51 +8766,6 @@
       "instagram_url": null,
       "site_url": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.36171%2C-48.40907",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"centro cultural em Ananindeua\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc166",
-      "nome": "arca cultural esportiva do estado do pará",
-      "descricao": "Centro cultural em Ananindeua. Sem avaliações no Google Maps.",
-      "cidade": "Ananindeua",
-      "bairro": null,
-      "endereco": "R. Cidade de Macapá",
-      "latitude": -1.37125,
-      "longitude": -48.39243,
-      "categoria_principal": "Espaço cultural",
-      "categorias_secundarias": [
-        "Centro cultural"
-      ],
-      "tipos_de_role": [
-        "Cultura",
-        "Passeio"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.37125%2C-48.39243",
       "telefone": null,
       "fonte_de_dados": [
         {
@@ -10945,51 +10854,6 @@
       "correcoes": []
     },
     {
-      "id": "loc213",
-      "nome": "MONTELO PRODUÇÃO E GESTÃO CULTURAL",
-      "descricao": "Centro cultural em Marituba. Sem avaliações no Google Maps.",
-      "cidade": "Marituba",
-      "bairro": null,
-      "endereco": "Tv. Felipe Soares",
-      "latitude": -1.37135,
-      "longitude": -48.30828,
-      "categoria_principal": "Espaço cultural",
-      "categorias_secundarias": [
-        "Centro cultural"
-      ],
-      "tipos_de_role": [
-        "Cultura",
-        "Passeio"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.37135%2C-48.30828",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"centro cultural em Marituba\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
       "id": "loc214",
       "nome": "Alex Bar",
       "descricao": "Bar em Benevides. Nota 4,9 no Google Maps (18 avaliações).",
@@ -12808,52 +12672,6 @@
       "correcoes": []
     },
     {
-      "id": "loc255",
-      "nome": "Espaço Donna Salete",
-      "descricao": "Local para eventos em Benevides. Nota 4,4 no Google Maps (9 avaliações).",
-      "cidade": "Benevides",
-      "bairro": null,
-      "endereco": "",
-      "latitude": -1.36591,
-      "longitude": -48.26584,
-      "categoria_principal": "Casa de eventos",
-      "categorias_secundarias": [
-        "Local para eventos"
-      ],
-      "tipos_de_role": [
-        "Festas",
-        "Shows",
-        "Música ao vivo"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.36591%2C-48.26584",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"casa de show balada em Benevides\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "privado",
-      "uso": "aluguel",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
       "id": "loc256",
       "nome": "Club Barcelona",
       "descricao": "Club em Benevides. Nota 4,2 no Google Maps (59 avaliações).",
@@ -12964,96 +12782,6 @@
       "instagram_url": null,
       "site_url": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.31182%2C-48.30391",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"centro cultural em Benevides\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc259",
-      "nome": "SECULT - Secretaria de Cultura de Benevides",
-      "descricao": "Organização artística em Benevides. Sem avaliações no Google Maps.",
-      "cidade": "Benevides",
-      "bairro": null,
-      "endereco": "Av. Joaquim Pereira de Queirós, 2 - 128",
-      "latitude": -1.36337,
-      "longitude": -48.25061,
-      "categoria_principal": "Espaço cultural",
-      "categorias_secundarias": [
-        "Organização artística"
-      ],
-      "tipos_de_role": [
-        "Cultura",
-        "Passeio"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.36337%2C-48.25061",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"centro cultural em Benevides\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc260",
-      "nome": "Katumarã \"Estímulos Neuropsipedagogico e Cultura Paraense\"",
-      "descricao": "Centro cultural em Benevides. Sem avaliações no Google Maps.",
-      "cidade": "Benevides",
-      "bairro": null,
-      "endereco": "Ramal da Bacabeira - Av. Camilo Pinto, número 270",
-      "latitude": -1.3252,
-      "longitude": -48.31728,
-      "categoria_principal": "Espaço cultural",
-      "categorias_secundarias": [
-        "Centro cultural"
-      ],
-      "tipos_de_role": [
-        "Cultura",
-        "Passeio"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.3252%2C-48.31728",
       "telefone": null,
       "fonte_de_dados": [
         {
@@ -14205,97 +13933,6 @@
       "correcoes": []
     },
     {
-      "id": "loc287",
-      "nome": "Sitio da Noca",
-      "descricao": "Local para eventos em Santa Bárbara do Pará. Sem avaliações no Google Maps.",
-      "cidade": "Santa Bárbara do Pará",
-      "bairro": null,
-      "endereco": "R. Francisco Maia",
-      "latitude": -1.23399,
-      "longitude": -48.29519,
-      "categoria_principal": "Casa de eventos",
-      "categorias_secundarias": [
-        "Local para eventos"
-      ],
-      "tipos_de_role": [
-        "Festas",
-        "Shows",
-        "Música ao vivo"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.23399%2C-48.29519",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"casa de show balada em Santa Bárbara do Pará\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "privado",
-      "uso": "aluguel",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc288",
-      "nome": "Biblioteca Pública Municipal Prof Jorge Eron Baia de Souza",
-      "descricao": "Biblioteca em Santa Bárbara do Pará. Nota 5,0 no Google Maps (1 avaliações).",
-      "cidade": "Santa Bárbara do Pará",
-      "bairro": null,
-      "endereco": "Av. Raimundo Vera Cruz, 472B",
-      "latitude": -1.22355,
-      "longitude": -48.29859,
-      "categoria_principal": "Espaço cultural",
-      "categorias_secundarias": [
-        "Biblioteca"
-      ],
-      "tipos_de_role": [
-        "Cultura",
-        "Passeio"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.22355%2C-48.29859",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"centro cultural em Santa Bárbara do Pará\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
       "id": "loc289",
       "nome": "Faro distribuidora e conveniência",
       "descricao": "Bar em Santa Izabel do Pará. Nota 4,5 no Google Maps (31 avaliações).",
@@ -14856,52 +14493,6 @@
       "instagram_url": null,
       "site_url": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.30766%2C-48.16232",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"trilha ecoturismo em Santa Izabel do Pará\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc302",
-      "nome": "Vila Cupuaçu",
-      "descricao": "Trilha de Caminhada em Santa Izabel do Pará. Nota 4,6 no Google Maps (21 avaliações).",
-      "cidade": "Santa Izabel do Pará",
-      "bairro": null,
-      "endereco": "MQ9Q+QP",
-      "latitude": -1.32753,
-      "longitude": -48.20857,
-      "categoria_principal": "Parque público",
-      "categorias_secundarias": [
-        "Trilha de Caminhada"
-      ],
-      "tipos_de_role": [
-        "Natureza",
-        "Caminhada",
-        "Trilha"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.32753%2C-48.20857",
       "telefone": null,
       "fonte_de_dados": [
         {
@@ -17890,52 +17481,6 @@
       "correcoes": []
     },
     {
-      "id": "loc369",
-      "nome": "Espaço Multi Eventos",
-      "descricao": "Casa noturna em Castanhal. Nota 4,8 no Google Maps (11 avaliações).",
-      "cidade": "Castanhal",
-      "bairro": null,
-      "endereco": "",
-      "latitude": -1.2921,
-      "longitude": -47.90654,
-      "categoria_principal": "Casa de eventos",
-      "categorias_secundarias": [
-        "Casa noturna"
-      ],
-      "tipos_de_role": [
-        "Festas",
-        "Shows",
-        "Música ao vivo"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.2921%2C-47.90654",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"casa de show balada em Castanhal\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "privado",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
       "id": "loc370",
       "nome": "Casa De Shows E Eventos Paraíso",
       "descricao": "Casa noturna em Castanhal. Nota 4,6 no Google Maps (30 avaliações).",
@@ -18319,51 +17864,6 @@
       "instagram_url": null,
       "site_url": null,
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.30404%2C-47.9021",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"centro cultural em Castanhal\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "publico",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc379",
-      "nome": "Estação Cultural Ery Holanda",
-      "descricao": "Atração turística em Castanhal. Sem avaliações no Google Maps.",
-      "cidade": "Castanhal",
-      "bairro": null,
-      "endereco": "Av. Barão do Rio Branco",
-      "latitude": -1.2995,
-      "longitude": -47.98754,
-      "categoria_principal": "Espaço cultural",
-      "categorias_secundarias": [
-        "Atração turística"
-      ],
-      "tipos_de_role": [
-        "Cultura",
-        "Passeio"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.2995%2C-47.98754",
       "telefone": null,
       "fonte_de_dados": [
         {
@@ -19531,52 +19031,6 @@
       "data_da_ultima_verificacao": "2026-12-03",
       "acesso": "privado",
       "uso": "aluguel",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "instagram oficial",
-        "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc406",
-      "nome": "Canecão - Casa de Shows",
-      "descricao": "Casa noturna em Mosqueiro. Nota 5,0 no Google Maps (1 avaliações).",
-      "cidade": "Mosqueiro",
-      "bairro": null,
-      "endereco": "Av. Camilo Salgado, 201",
-      "latitude": -1.14122,
-      "longitude": -48.45672,
-      "categoria_principal": "Casa de eventos",
-      "categorias_secundarias": [
-        "Casa noturna"
-      ],
-      "tipos_de_role": [
-        "Festas",
-        "Shows",
-        "Música ao vivo"
-      ],
-      "instagram_url": null,
-      "site_url": null,
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-1.14122%2C-48.45672",
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/endereço/coordenadas/nota",
-          "origem": "Google Maps (busca \"casa de show balada em Mosqueiro Belém\"), consultado em 03/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Lista automática do Google Maps, sem conferência do app. Horário, funcionamento e preço: confirme antes de ir.",
-      "data_da_ultima_verificacao": "2026-12-03",
-      "acesso": "privado",
-      "uso": "visita",
       "pl_id": null,
       "unidade_de": null,
       "relacionados": [],
@@ -26268,45 +25722,6 @@
       },
       "pendencias": [
         "horário e valores"
-      ],
-      "correcoes": []
-    },
-    {
-      "id": "loc550",
-      "nome": "ROLÊ Entretenimento",
-      "descricao": "Produtora de eventos ou grupo musical de Belém, perfil enviado pelo dono do app.",
-      "cidade": "Belém",
-      "bairro": null,
-      "endereco": null,
-      "latitude": null,
-      "longitude": null,
-      "categoria_principal": "Produtora de eventos",
-      "categorias_secundarias": [],
-      "tipos_de_role": [],
-      "instagram_url": "https://www.instagram.com/roleentretenimento/",
-      "site_url": null,
-      "google_maps_url": null,
-      "telefone": null,
-      "fonte_de_dados": [
-        {
-          "campo": "nome/instagram_url",
-          "origem": "Perfil enviado pelo dono do app em 04/12/2026"
-        }
-      ],
-      "status_de_verificacao": "social_pending",
-      "aceita_eventos_publicos": null,
-      "possui_programacao_recorrente": null,
-      "entrada_gratuita": null,
-      "observacoes": "Produtora ou perfil sem endereço fixo cadastrado. Os eventos dela levam o nome da produtora.",
-      "data_da_ultima_verificacao": "2026-12-04",
-      "acesso": "privado",
-      "uso": "visita",
-      "pl_id": null,
-      "unidade_de": null,
-      "relacionados": [],
-      "foto": null,
-      "pendencias": [
-        "endereço"
       ],
       "correcoes": []
     },
