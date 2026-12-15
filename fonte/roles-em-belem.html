@@ -1049,7 +1049,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
       <button data-go="mapa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Mapa</button>
       <button data-go="buscar" class="go"><span class="orbita" aria-hidden="true"><i class="o-sol"></i><i class="o-lua"></i></span><span class="brilhos" aria-hidden="true"><i></i><i></i><i></i></span><span class="orb"><img class="solz" src="img/sol.webp" alt="" width="144" height="160"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span>Buscar rolê</span></button>
       <button data-go="explorar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Explorar</button>
-      <button data-go="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg><span class="lbm">Meu perfil</span><span class="lbd">Perfil</span></button>
+      <button data-go="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg><span class="lbm">Ajustes</span><span class="lbd">Perfil</span></button>
     </nav>
     <div class="sheet" id="sheet" hidden></div>
     <div id="paq" role="dialog" aria-modal="true" aria-label="Você saiu de Belém?"></div>
@@ -1201,7 +1201,7 @@ const tick=()=>{const d=new Date();$("hoje").textContent=d.toLocaleDateString("p
 const heroPor=()=>matchMedia("(min-width:900px)").matches?2:1;
 const heroPasso=h=>heroPor()===2?h.clientWidth+(parseFloat(getComputedStyle(h).columnGap)||0):h.firstElementChild.offsetWidth+(parseFloat(getComputedStyle(h).columnGap)||0);
 document.addEventListener("pointerdown",ev=>{const b=ev.target.closest&&ev.target.closest(".btn,.ibtn,.chip,.nav button:not(.go)");if(!b||b.disabled)return;b.classList.remove("brilha");void b.offsetWidth;b.classList.add("brilha");clearTimeout(b._gl);b._gl=setTimeout(()=>b.classList.remove("brilha"),600)},{passive:true});
-function renderOla(){const o=$("ola");if(!o)return;const P=ST.profile,n=P?(P.nome1||(P.nome||"").split(" ")[0]||P.user||""):"";
+function renderOla(){const o=$("ola");if(!o)return;const P=SEM_LOGIN?null:ST.profile,n=P?(P.nome1||(P.nome||"").split(" ")[0]||P.user||""):"";
   o.innerHTML=(P?av("me"):`<span class="av" style="--c:#176ff2">🙂</span>`)+`<span class="ot"><b>${n?esc(n):"Olá!"}</b><small>Eaí, que rolê vamos hoje?</small></span>`}
 function renderHome(){renderOla();
   let hl=(isTur()?turSort(EV.filter(e=>offOf(e)===0)).concat(EV.filter(e=>e.hl)).filter((e,i,a)=>a.indexOf(e)===i):REAL?[...EV.filter(e=>e.hl),...EV.filter(e=>!e.hl)]:EV.filter(e=>e.hl)).slice(0,6);
@@ -1541,6 +1541,7 @@ async function nshare(e){if(!e)return;const txt=shareText(e);
   catch(err){/* a pessoa fechou o menu: nada a fazer */}}
 if(NAT&&NAT.LocalNotifications){try{NAT.LocalNotifications.addListener("localNotificationActionPerformed",a=>{const id=a&&a.notification&&a.notification.extra&&a.notification.extra.ev;if(id!=null&&byId(+id))setTimeout(()=>openEv(+id),300)})}catch(e){}}
 const BAIRROS={"Belém": ["Aeroporto", "Agulha", "Antônio Lemos", "Ariramba", "Aurá", "Barreiro", "Batista Campos", "Baía do Sol", "Benguí", "Bonfim", "Brasília", "Cabanagem", "Campina", "Campina de Icoaraci", "Canudos", "Carananduba", "Caruará", "Castanheira", "Chapéu Virado", "Cidade Velha", "Condor", "Coqueiro", "Cremação", "Cruzeiro", "Curió-Utinga", "Farol", "Fátima", "Guamá", "Guanabara", "Itaiteua", "Jurunas", "Mangueiras", "Mangueirão", "Maracacuera", "Maracajá", "Maracangalha", "Marahú", "Marambaia", "Marco", "Miramar", "Murubira", "Natal do Murubira", "Nazaré", "Paracuri", "Paraíso", "Parque Guajará", "Parque Verde", "Pedreira", "Ponta Grossa", "Porto Arthur", "Praia Grande", "Pratinha", "Reduto", "Sacramenta", "Souza", "Sucurijuquara", "São Brás", "São Clemente", "São Francisco", "São João do Outeiro", "Tapanã", "Telégrafo", "Tenoné", "Terra Firme", "Umarizal", "Una", "Universitário", "Val-de-Cans", "Vila", "Água Boa", "Águas Lindas", "Águas Negras"], "Ananindeua": ["40 Horas", "Atalaia", "Aurá", "Centro", "Cidade Nova", "Coqueiro", "Curuçambá", "Distrito Industrial", "Dom Bosco", "Guanabara", "Heliolândia", "Icuí-Guajará", "Icuí-Laranjeira", "Jaderlândia", "Jiboia Branca", "Júlia Sefer", "Maguari", "PAAR", "Providência", "Águas Brancas", "Águas Lindas"]};
+const SEM_LOGIN=true; /* 14/12/2026: login e perfil desligados por ora (pedido do dono); ponha false para voltar */
 const FB_CONFIG={apiKey:"AIzaSyDCf6-OBmecbxi3NRDLjIK8nYOLpz0x8mA",authDomain:"rolezinhos-1d5b0.firebaseapp.com",projectId:"rolezinhos-1d5b0",storageBucket:"rolezinhos-1d5b0.firebasestorage.app",messagingSenderId:"279622683758",appId:"1:279622683758:web:a84c5b57dd403e822aea7f"}; // projeto Firebase "rolezinhos" (plano Spark). A chave de API web é pública por design; a proteção vem do login e das regras
 let FBA=null,authMode="criar",GPRE=null;
 const fbOn=()=>!!FB_CONFIG&&/^https?:$/.test(location.protocol)&&!/claude\.ai$|claudeusercontent\.com$/.test(location.hostname);
@@ -1703,7 +1704,7 @@ async function saveConta(){const g=id=>$(id)?$(id).value.trim():"",P=ST.profile,
 async function loginEmail(){const F=await fbAuth().catch(()=>null);if(!F){toast("O login ainda não está ativado neste app. Crie o perfil neste aparelho.");return}
   try{const r=await F.A.signInWithEmailAndPassword(F.a,(id=>/^@?[a-z0-9._]{3,24}$/.test(id)?UEMAIL(id.replace(/^@/,"")):id)($("pl-email").value.trim().toLowerCase()),$("pl-senha").value);const u=r.user,parts=(u.displayName||"").split(/\s+/);
     if(!(ST.profile&&ST.profile.uid===u.uid)){if(await cloudPull(u.uid,!!(ST.profile&&ST.profile.uid)).catch(()=>false)){authMode="criar";renderPerfil();toast("Bem-vindo de volta!");return}GPRE={via:"email",uid:u.uid,email:u.email||"",nome1:parts[0]||"",sobrenome:parts.slice(1).join(" ")}}authMode="criar";renderPerfil()}catch(e){aerr(e)}}
-if(ST.profile&&ST.profile.uid&&fbOn())setTimeout(()=>{cloudPull(ST.profile.uid).then(ok=>{if(ok){renderPerfil()}}).catch(()=>{})},1500);
+if(!SEM_LOGIN&&ST.profile&&ST.profile.uid&&fbOn())setTimeout(()=>{cloudPull(ST.profile.uid).then(ok=>{if(ok){renderPerfil()}}).catch(()=>{})},1500);
 // ===== Rolês perto de você: mapa com localização em tempo real (só no aparelho, nada é salvo ou enviado) =====
 const MAPBTN=`<button type="button" class="btn main" data-mapa style="width:100%;margin-top:14px;display:flex;justify-content:center;gap:8px;align-items:center">📍 Buscar rolês próximos de mim</button>`;
 // Coordenadas de lugares de eventos que ainda não têm cadastro com coordenada (OpenStreetMap, conferidas em 06/12/2026)
@@ -1764,9 +1765,9 @@ document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.clos
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("mapov").hidden&&!$("mapov").classList.contains("tab")&&$("sheet").hidden)mapaClose()});
 function renderPerfil(){
   renderOla();
-  const P=ST.profile,b=$("perfil");
+  const P=SEM_LOGIN?null:ST.profile,b=$("perfil");
   if(!P||editing==="perfil"){
-    b.innerHTML=(P?"":paBtn()+MAPBTN+`<div class="field" style="margin:0 0 14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button type="button" class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Ativar minha localização</button></div>`)+contaForm(P);
+    b.innerHTML=(P?"":paBtn()+MAPBTN+`<div class="field" style="margin:0 0 14px"><label for="cidsel">Cidade dos rolês</label><select id="cidsel"><option value="">Todas as cidades</option>${CIDADES.map(c=>`<option${c===(ST.cidade||"")?" selected":""}>${esc(c)}</option>`).join("")}</select><button type="button" class="btn sm" data-geo style="width:100%;margin-top:8px">📍 Ativar minha localização</button></div>`)+(SEM_LOGIN?"":contaForm(P));
     return;
   }
   const mine=Object.entries(ST.rev).filter(([,r])=>r.c);
@@ -1804,7 +1805,8 @@ function openEv(id){
   cur=id;const e=byId(id),p=phOf(e),sh=$("sheet"),R=reviews(e.lugar),my=ST.rev[e.lugar];
   const avg=R.length?R.reduce((a,r)=>a+r.s,0)/R.length:0;
   let mineBlock;
-  if(!ST.profile)mineBlock=`<p class="note">Crie seu perfil para dar estrelas e comentar.</p><button class="btn sm" data-goperfil style="margin-top:8px">Criar perfil</button>`;
+  if(SEM_LOGIN)mineBlock="";
+  else if(!ST.profile)mineBlock=`<p class="note">Crie seu perfil para dar estrelas e comentar.</p><button class="btn sm" data-goperfil style="margin-top:8px">Criar perfil</button>`;
   else{
     const rate=`<div class="rate" role="group" aria-label="Sua nota">${[1,2,3,4,5].map(i=>`<button data-star="${i}" aria-label="${i} estrela${i>1?"s":""}">${my&&i<=my.s?STAR:STAR0}</button>`).join("")}</div>`;
     let com;
@@ -2104,7 +2106,7 @@ $("phone").addEventListener("click",ev=>{
   if(has("rmph")){pendPh=null;return updPrev()}
   if(D.lembrar)return lembrar(byId(+D.lembrar));if(D.avisar)return avisar(byId(+D.avisar));
   if(D.nshare)return nshare(byId(+D.nshare));
-  if(D.checkin){if(!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
+  if(D.checkin){if(!SEM_LOGIN&&!ST.profile){$("sheet").hidden=true;return go("perfil")}const id=+D.checkin;if(!ST.checkins[id]){ST.checkins[id]=Date.now();vibra();save();toast("Check-in feito! Aparece no seu perfil.")}renderPerfil();return openEv(id)}
   if(D.ans){if(t.classList.contains("pick"))return;const k=qlist()[step].k;ans[k]=D.ans;if(k==="vibe"){if(calmo())delete ans.mus;else delete ans.calm}if(k==="int"&&["Treinar","História e cultura"].includes(D.ans))delete ans.sit;const r=t.getBoundingClientRect(),kb=!ev.detail;t.style.setProperty("--x",(kb?r.width/2:ev.clientX-r.left)+"px");t.style.setProperty("--y",(kb?r.height/2:ev.clientY-r.top)+"px");t.closest(".opts")?.classList.add("busy");t.classList.add("pick");vibra();if(k==="tur")tema();pickT=setTimeout(()=>{step++;renderSearch();top()},matchMedia("(prefers-reduced-motion:reduce)").matches?80:440);return}
   if(has("back")){step=Math.max(0,step-1);return renderSearch()}
   if(has("skip")){delete ans[qlist()[step].k];step++;renderSearch();return top()}
@@ -2182,7 +2184,7 @@ const fotoOk=f=>typeof f==="string"&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/
 async function fotoMini(d){const im=new Image();im.src=d;await im.decode();const c=document.createElement("canvas");c.width=c.height=96;c.getContext("2d").drawImage(im,0,0,96,96);for(const q of [.72,.55,.4]){const r=c.toDataURL("image/jpeg",q);if(r.length<=20000)return r}return ""}
 // Quem já tinha foto antes da foto pública: gera a versão pequena e publica uma vez.
 setTimeout(async()=>{try{if(ST.fotoEu&&!ST.fotoMini&&ST.profile&&ST.profile.uid){ST.fotoMini=await fotoMini(ST.fotoEu);save();amPublish()}}catch(e){}},3000);
-function pedeFoto(){const q=$("paq");if(!ST.profile||ST.fotoEu||q.classList.contains("on"))return;ST.fotoPedida=1;save();
+function pedeFoto(){const q=$("paq");if(SEM_LOGIN||!ST.profile||ST.fotoEu||q.classList.contains("on"))return;ST.fotoPedida=1;save();
   q.innerHTML=`<div class="box"><div class="fotoprev">📷</div><h3>Coloque uma foto sua</h3><p>Assim seus amigos te reconhecem. Ela aparece pra quem buscar seu @ no Rolê Belém.</p><label class="btn tur">Escolher minha foto<input type="file" accept="image/*" data-fotoeu hidden></label><button class="btn ghost" data-fotonao>Agora não</button></div>`;
   q.classList.add("on")}
 document.addEventListener("change",async ev=>{const t=ev.target;if(!t||!t.matches||!t.matches("[data-fotoeu]"))return;const d=await fotoQuadrada(t.files&&t.files[0],320);t.value="";if(!d)return;
