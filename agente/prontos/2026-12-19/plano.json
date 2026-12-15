@@ -1,0 +1,620 @@
+{
+ "semana": "2026-12-19",
+ "paginas": [
+  {
+   "dia": "TER E QUA",
+   "data": "15 E 16 DE DEZEMBRO",
+   "cat": [
+    "ROLÊS",
+    "DA SEMANA"
+   ],
+   "itens": [
+    {
+     "id": "ihoje-gravacao-show-ao-vivo-20261215",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/jornada.jpg",
+     "t": "Gravação ao vivo: Jornada 18 Anos",
+     "hora": "TER 17h",
+     "lugar": "Teatro da Usina da Paz",
+     "preco": "Confira o valor",
+     "fonte": "https://www.sympla.com.br/evento/gravacao-show-ao-vivo-jornada-18-anos/3650160"
+    },
+    {
+     "id": "apoena-tercalitrao-20261215",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/apoena-tercalitrao.jpg",
+     "t": "Terça do Litrão com Lucas Castanha",
+     "hora": "TER 18h",
+     "lugar": "Espaço Cultural Apoena, Marco",
+     "preco": "Entrada franca",
+     "fonte": "https://www.instagram.com/espacoculturalapoena/p/Dg7nRVuoWjT/"
+    },
+    {
+     "id": "entrecenas-ambivalentia-20261215",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/entrecenas-ambivalentia.jpg",
+     "t": "Ambivalentia: dualidade entre o divino e o profano",
+     "hora": "TER 19h30",
+     "lugar": "EntreCenas Espaço Cultural",
+     "preco": "R$ 15 a R$ 30",
+     "fonte": "https://paramais.com.br/evento/espetaculo-ambivalentia-leva-dualidade-entre-divino-e-profano-ao-entrecenas/"
+    },
+    {
+     "id": "lago-dos-cisnes-20261215",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/logo_theatro_paz.jpg",
+     "t": "O Lago dos Cisnes",
+     "hora": "TER 20h",
+     "lugar": "Theatro da Paz, Campina",
+     "preco": "R$ 70 a 220",
+     "fonte": "https://paramais.com.br/agenda"
+    },
+    {
+     "id": "caixa-raizes-20261215",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/caixa-raizes.jpg",
+     "t": "Raízes em Movimento: espetáculo circense",
+     "hora": "TER 20h",
+     "lugar": "CAIXA Cultural Belém, Reduto",
+     "preco": "Grátis",
+     "fonte": "https://paramais.com.br/evento/espetaculo-circense-raizes-em-movimento-com-gabrielli-puri-na-caixa-cultural-belem/"
+    },
+    {
+     "id": "studiopub-joaotherocha-20261215",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/studiopub-joaotherocha.jpg",
+     "t": "João The Rocha: stand-up especial de Natal",
+     "hora": "TER 20h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "Ingressos no Sympla",
+     "fonte": "https://paramais.com.br/evento/joao-the-rocha-apresenta-stand-up-especial-de-natal-no-studio-pub/"
+    },
+    {
+     "id": "apoena-tropikais-20261216",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/apoena-tropikais.jpg",
+     "t": "Quartas Tropikais: Layse e os Sinceros",
+     "hora": "QUA 18h",
+     "lugar": "Espaço Cultural Apoena, Marco",
+     "preco": "R$ 20 a R$ 25",
+     "fonte": "https://paramais.com.br/evento/quartas-tropikais-trazem-layse-e-os-sinceros-ao-espaco-cultural-apoena-em-dezembro/"
+    },
+    {
+     "id": "theatro-grinch-20261216",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/theatro-grinch.jpg",
+     "t": "O Natal do Grinch: Festival Sanrosa de Dança",
+     "hora": "QUA 19h30",
+     "lugar": "Theatro da Paz, Campina",
+     "preco": "R$ 50",
+     "fonte": "https://paramais.com.br/evento/festival-sanrosa-de-danca-encena-o-natal-do-grinch-no-theatro-da-paz/"
+    },
+    {
+     "id": "ihoje-abbey-monsters-apresenta-alibi-20261216",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/abbey.jpg",
+     "t": "Abbey Monsters: Álibi de Orfeu, Vinyl Laranja e Junoplast Cave",
+     "hora": "QUA 20h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "R$ 25 a R$ 40",
+     "fonte": "https://www.sympla.com.br/evento/abbey-monsters-apresenta-alibi-de-orfeu-vinyl-laranja-e-junoplast-cave/3674886"
+    },
+    {
+     "id": "casarao-amoramor-20261216",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/casarao-amoramor.jpg",
+     "t": "Eduardo Du Norte: show acústico Amor Amor",
+     "hora": "QUA 20h",
+     "lugar": "Casarão Boulevard, Campina",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/eduardo-du-norte-apresenta-o-show-acustico-amor-amor-no-casarao-boulevard/"
+    }
+   ]
+  },
+  {
+   "dia": "QUA A SEX",
+   "data": "16 A 18 DE DEZEMBRO",
+   "cat": [
+    "ROLÊS",
+    "DA SEMANA"
+   ],
+   "itens": [
+    {
+     "id": "casaapoena-noitenatura-20261216",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/casaapoena-noitenatura.jpg",
+     "t": "Noite Natura Musical: Keila e o Baile da Cremosa",
+     "hora": "QUA 20h",
+     "lugar": "Casa Apoena, Cidade Velha",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/_casaapoena/p/Dg5v9enPoIG/"
+    },
+    {
+     "id": "theatro-cantosdobrasil-20261217",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/theatro-cantosdobrasil.jpg",
+     "t": "Cantos do Brasil: a história de dois uirapurus",
+     "hora": "QUI 16h",
+     "lugar": "Theatro da Paz, Campina",
+     "preco": "R$ 70 a R$ 240",
+     "fonte": "https://paramais.com.br/evento/cantos-do-brasil-leva-ao-theatro-da-paz-a-historia-de-dois-uirapurus/"
+    },
+    {
+     "id": "bb-elascantam-20261217",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/web_50b808fbc5.jpg",
+     "t": "Elas Cantam Elas: anos 70, 80 e 90",
+     "hora": "QUI 20h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "Confira",
+     "fonte": "https://buscabelem.com.br/evento.php?e=elas-cantam-elas-anos-70-80-e-90-no-studio-pub-31"
+    },
+    {
+     "id": "bb-marcelino-20261217",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/web_d28bcfb84b.jpg",
+     "t": "Marcelino à Noite com Nat Esquema",
+     "hora": "QUI 20h",
+     "lugar": "Marcelino Café, Nazaré",
+     "preco": "Grátis, sem couvert",
+     "fonte": "https://buscabelem.com.br/evento.php?e=marcelino-a-noite-com-nat-esquema-50"
+    },
+    {
+     "id": "studiopub-jambooJams-20261217",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/jamboo.jpg",
+     "t": "Jamboo Jams: Disco, Funk & Soul",
+     "hora": "QUI 20h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "R$ 20",
+     "fonte": "https://www.sympla.com.br/evento/jamboo-jams-disco-funk-soul-studiopub-17-12/3668465"
+    },
+    {
+     "id": "ovibe-quinta-20261217",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/ovibe-quinta.jpg",
+     "t": "Quinta do Ôvibe: DJs Mali, Rebelo e Nexx",
+     "hora": "QUI 20h",
+     "lugar": "Ôvibe Party & Hostel, Nazaré",
+     "preco": "Grátis",
+     "fonte": "https://www.instagram.com/_ovibe/p/Dg6V-MlCAw7/"
+    },
+    {
+     "id": "caixa-fafa-20261217",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/caixa-fafa.jpg",
+     "t": "Fafá de Belém na CAIXA Cultural",
+     "hora": "QUI Confira",
+     "lugar": "CAIXA Cultural Belém, Reduto",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/fafa-de-belem-faz-duas-noites-de-show-na-caixa-cultural-belem/"
+    },
+    {
+     "id": "mangajambu-bregoso-20261217",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/mangajambu-bregoso.jpg",
+     "t": "Bregoso: última edição do ano com Xeiro Verde e Sayonara",
+     "hora": "QUI Confira",
+     "lugar": "Manga Jambu, Umarizal",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/robsom.lima/p/Dg8r-E8xuHh/"
+    },
+    {
+     "id": "theatro-oz-20261218",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/theatro-oz.jpg",
+     "t": "Além da Magia: O Primeiro Capítulo de Oz",
+     "hora": "SEX 17h",
+     "lugar": "Theatro da Paz, Campina",
+     "preco": "R$ 90 a R$ 250",
+     "fonte": "https://paramais.com.br/evento/alem-da-magia-o-primeiro-capitulo-de-oz-no-theatro-da-paz/"
+    },
+    {
+     "id": "studiopub-rockfest-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/ig_Dgd6pbut3yi.jpg",
+     "t": "Studio Pub Rock Festival – Celebration Days (dia 1)",
+     "hora": "SEX 19h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "Ingressos no Sympla",
+     "fonte": "https://www.instagram.com/studiopubbelem/p/Dgd6pbut3yi/"
+    }
+   ]
+  },
+  {
+   "dia": "SEX E SÁB",
+   "data": "18 E 19 DE DEZEMBRO",
+   "cat": [
+    "ROLÊS",
+    "DA SEMANA"
+   ],
+   "itens": [
+    {
+     "id": "cafecomarte-nervoso-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/cafecomarte-nervoso.jpg",
+     "t": "Nervoso e Amigos: um reencontro em Belém",
+     "hora": "SEX 19h",
+     "lugar": "Café com Arte, Nazaré",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/nervoso-e-amigos-reune-arsonicas-marcelo-callado-e-benjao-no-cafe-com-arte/"
+    },
+    {
+     "id": "illusion-lorran-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/lorran.jpg",
+     "t": "Baile do Lorran no Illusion Club",
+     "hora": "SEX 22h",
+     "lugar": "Illusion Club",
+     "preco": "Confira",
+     "fonte": "https://shotgun.live/en/events/a-barreira-vai-virar-baile-pulse-club-95"
+    },
+    {
+     "id": "caixa-fafa-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/caixa-fafa.jpg",
+     "t": "Fafá de Belém na CAIXA Cultural",
+     "hora": "SEX Confira",
+     "lugar": "CAIXA Cultural Belém, Reduto",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/fafa-de-belem-faz-duas-noites-de-show-na-caixa-cultural-belem/"
+    },
+    {
+     "id": "blackpub-10anos-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/blackpub-10anos.jpg",
+     "t": "Festival 10 Anos do Black Pub: Rock 90 & 2000",
+     "hora": "SEX Confira",
+     "lugar": "Black Pub",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/festival-10-anos-do-black-pub-tem-tres-dias-de-rock-com-dois-palcos/"
+    },
+    {
+     "id": "biruta-aguiadezeus-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/biruta-aguiadezeus.jpg",
+     "t": "Águia de Zeus lança o show O Voo Eletrizante",
+     "hora": "SEX Confira",
+     "lugar": "Biruta Kabana, Cidade Velha",
+     "preco": "R$ 10",
+     "fonte": "https://paramais.com.br/evento/aguia-de-zeus-lanca-o-show-o-voo-eletrizante-no-acai-biruta/"
+    },
+    {
+     "id": "apoena-botonatal-20261218",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/apoena-botonatal.jpg",
+     "t": "Baile do Boto de Natal com Jorginho Gomez",
+     "hora": "SEX Confira",
+     "lugar": "Espaço Cultural Apoena, Marco",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/jorginho_gomez/p/Dg7vvRbBGjY/"
+    },
+    {
+     "id": "samaritano-20261219",
+     "cat": "manha",
+     "score": 3,
+     "foto": "ev/samaritano.jpg",
+     "t": "1ª Corrida e Caminhada do Samaritano",
+     "hora": "SÁB 6h",
+     "lugar": "Paróquia Jesus Bom Samaritano",
+     "preco": "R$ 50 a R$ 100",
+     "fonte": "https://eventos.correnterunning.com.br/evento/1-corrida-e-caminhada-do-samaritano-5752"
+    },
+    {
+     "id": "tekoa-pequenoschefs-20261219",
+     "cat": "oficina",
+     "score": 3,
+     "foto": "ev/tekoa-pequenoschefs.jpg",
+     "t": "Pequenos Chefs: biscoitos e brownies natalinos",
+     "hora": "SÁB 9h30",
+     "lugar": "Tekoá, Parque de Bioeconomia e Inovação da Amazônia",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/pequenos-chefs-oficina-de-biscoitos-e-brownies-natalinos-para-criancas/"
+    },
+    {
+     "id": "hitlegends-academy-20261219",
+     "cat": "geek",
+     "score": 3,
+     "foto": "ev/hit.jpg",
+     "t": "Hit Legends Academy: aprenda Pokémon TCG",
+     "hora": "SÁB 10h",
+     "lugar": "Hit Legends TCG, Nazaré",
+     "preco": "R$ 30",
+     "fonte": "https://www.instagram.com/hitlegendsbelem/"
+    },
+    {
+     "id": "feitico-feiranatal-20261219",
+     "cat": "feira",
+     "score": 3,
+     "foto": "ev/feitico-feiranatal.jpg",
+     "t": "Feira de Natal do Feitiço na Vila Container",
+     "hora": "SÁB 10h",
+     "lugar": "Vila Container",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/feiticobistroecafe/p/Dg8qdmugL7W/"
+    }
+   ]
+  },
+  {
+   "dia": "SÁBADO",
+   "data": "19 DE DEZEMBRO",
+   "cat": [
+    "ROLÊS",
+    "DA SEMANA"
+   ],
+   "itens": [
+    {
+     "id": "seen-sunset-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/ig_DggQez9DRTW.jpg",
+     "t": "Sunset SEEN",
+     "hora": "SÁB 17h",
+     "lugar": "SEEN Belém, Campina",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/p/DggQez9DRTW/"
+    },
+    {
+     "id": "ihoje-noite-mistica-20261219",
+     "cat": "cultura",
+     "score": 3,
+     "foto": "ev/noitemistica.jpg",
+     "t": "Noite Mística",
+     "hora": "SÁB 18h",
+     "lugar": "Travessa Mauriti, 2890",
+     "preco": "Confira",
+     "fonte": "https://rolebom.com/pt-br/belem/events/noite-mistica"
+    },
+    {
+     "id": "studiopub-rockfest-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/ig_Dgd6pbut3yi.jpg",
+     "t": "Studio Pub Rock Festival – Celebration Days (dia 2)",
+     "hora": "SÁB 19h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "Ingressos no Sympla",
+     "fonte": "https://www.instagram.com/studiopubbelem/p/Dgd6pbut3yi/"
+    },
+    {
+     "id": "rotam-nightrunner-20261219",
+     "cat": "manha",
+     "score": 3,
+     "foto": "ev/rotam-nightrunner.jpg",
+     "t": "Rotam Night Runner 2026",
+     "hora": "SÁB 19h",
+     "lugar": "Batalhão da ROTAM",
+     "preco": "Confira",
+     "fonte": "https://paramais.com.br/evento/rotam-night-runner-2026-corrida-de-rua-noturna-de-7-km-em-belem/"
+    },
+    {
+     "id": "casaapoena-rockdoido-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/casaapoena-rockdoido.jpg",
+     "t": "Rock Doido com Sandrinha Eletrizante e DJ Nat Esquema",
+     "hora": "SÁB 20h",
+     "lugar": "Casa Apoena, Cidade Velha",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/_casaapoena/p/Dg8Ad75hzZW/"
+    },
+    {
+     "id": "ihoje-i-love-pagode-11-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/ilove.jpg",
+     "t": "I Love Pagode 11 anos com Chininha",
+     "hora": "SÁB 21h",
+     "lugar": "Biruta Kabana, Cidade Velha",
+     "preco": "Ingressos no Sympla",
+     "fonte": "https://www.instagram.com/carabaooficial_/p/DgdNO-4JYJ9/"
+    },
+    {
+     "id": "balacool-6anos-20261219",
+     "cat": "festival",
+     "score": 3,
+     "foto": "ev/bal6.jpg",
+     "t": "Balacool 6 anos",
+     "hora": "SÁB 22h",
+     "lugar": "Balacool Bar, Campina",
+     "preco": "Confira o valor",
+     "fonte": "https://paramais.com.br/evento/festa-de-6-anos-do-balacoolbar/"
+    },
+    {
+     "id": "bb-surfclub-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/web_5a272579e9.jpg",
+     "t": "Surf Club 008: Rush",
+     "hora": "SÁB 22h",
+     "lugar": "Café com Arte, Nazaré",
+     "preco": "A partir de R$ 23",
+     "fonte": "https://buscabelem.com.br/evento.php?e=surf-club-008-rush-no-cafe-com-arte-32"
+    },
+    {
+     "id": "corujaogeek-joano-20261219",
+     "cat": "geek",
+     "score": 3,
+     "foto": "ev/ig_DgYPWmusMAX.jpg",
+     "t": "3º Corujão Geek: Edição de Natal",
+     "hora": "SÁB 22h",
+     "lugar": "Pérola Recepções, Batista Campos",
+     "preco": "Ingressos na Sympla",
+     "fonte": "https://www.instagram.com/corujao.geek/p/DgqoCKvs1_S/"
+    },
+    {
+     "id": "illusion-poppin-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/poppin.jpg",
+     "t": "What’s poppin? no Illusion Club",
+     "hora": "SÁB 22h",
+     "lugar": "Illusion Club",
+     "preco": "Confira",
+     "fonte": "https://ihoje.com/events/what-s-poppin-illusion-club-Bmn7fm582I2Y"
+    }
+   ]
+  },
+  {
+   "dia": "SÁB E DOM",
+   "data": "19 E 20 DE DEZEMBRO",
+   "cat": [
+    "ROLÊS",
+    "DA SEMANA"
+   ],
+   "itens": [
+    {
+     "id": "liv-cruj-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/cruj.jpg",
+     "t": "Cruj & Vraah {pop.pop.pop} 2026",
+     "hora": "SÁB 22h30",
+     "lugar": "Liv Club",
+     "preco": "Confira",
+     "fonte": "https://ihoje.com/events/cruj-vraah-pop-pop-pop-2026-Bmn7fm54BASn"
+    },
+    {
+     "id": "ovibe-resenhajulliana-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/julliana_franco.jpg",
+     "t": "Resenha da Julliana",
+     "hora": "SÁB Confira",
+     "lugar": "Ôvibe Party & Hostel, Nazaré",
+     "preco": "Ingressos antecipados",
+     "fonte": "https://www.instagram.com/p/Dgc02BeROn3/"
+    },
+    {
+     "id": "mangajambu-mangarock-20261219",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/mangajambu-mangarock.jpg",
+     "t": "Pré-Réveillon Manga Rock: Markinho Duran, Zona Rural e Aline Alves",
+     "hora": "SÁB Confira",
+     "lugar": "Manga Jambu, Umarizal",
+     "preco": "Confira",
+     "fonte": "https://www.instagram.com/markinhoduran/reel/Dg7x1TgRjSz/"
+    },
+    {
+     "id": "the-best-run-20261220",
+     "cat": "manha",
+     "score": 3,
+     "foto": "ev/bestrun.jpg",
+     "t": "The Best Run",
+     "hora": "DOM 6h",
+     "lugar": "Orla de Ananindeua",
+     "preco": "Confira",
+     "fonte": "https://centraldacorrida.com.br/evento/the-best-run"
+    },
+    {
+     "id": "corrente-papainoel-20261220",
+     "cat": "manha",
+     "score": 3,
+     "foto": "ev/web_2f3e6c1c62.jpg",
+     "t": "31ª Corrida do Papai Noel",
+     "hora": "DOM 8h",
+     "lugar": "Praça da República, Campina",
+     "preco": "R$ 50 a R$ 100",
+     "fonte": "https://paramais.com.br/evento/31a-corrida-do-papai-noel-leva-prova-natalina-de-5-km-a-praca-da-republica/"
+    },
+    {
+     "id": "washoku-matsuri-20261220",
+     "cat": "geek",
+     "score": 3,
+     "foto": "ev/washoku.jpg",
+     "t": "Washoku Matsuri: festival de gastronomia japonesa",
+     "hora": "DOM 12h",
+     "lugar": "Associação Pan-Amazônia Nipo-Brasileira",
+     "preco": "R$ 120",
+     "fonte": "https://www.instagram.com/nipobelem.apanb/p/Df8CS-Vx2J0/"
+    },
+    {
+     "id": "markinhoduran-whiteparty-20261220",
+     "cat": "festival",
+     "score": 3,
+     "foto": "ev/markinhoduran-whiteparty.jpg",
+     "t": "Pré-Réveillon White Party com Markinho Duran",
+     "hora": "DOM 14h",
+     "lugar": "A Barca, Condor",
+     "preco": "R$ 100",
+     "fonte": "https://paramais.com.br/evento/markinho-duran-no-pre-reveillon-white-party-a-bordo-da-a-barca/"
+    },
+    {
+     "id": "studiopub-rockfest-20261220",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/ig_Dgd6pbut3yi.jpg",
+     "t": "Studio Pub Rock Festival – Celebration Days (dia 3)",
+     "hora": "DOM 17h",
+     "lugar": "Studio Pub, Batista Campos",
+     "preco": "Ingressos no Sympla",
+     "fonte": "https://www.instagram.com/studiopubbelem/p/Dgd6pbut3yi/"
+    },
+    {
+     "id": "mangajambu-pagodedomanga-20261220",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/pagodemanga.jpg",
+     "t": "Pagode do Mangá: roda de samba do Robinho",
+     "hora": "DOM 17h",
+     "lugar": "Manga Jambu, Umarizal",
+     "preco": "Confira",
+     "fonte": "https://www.sympla.com.br/evento/pagode-do-manga/3683499"
+    },
+    {
+     "id": "illusion-clubinho-20261220",
+     "cat": "musica",
+     "score": 3,
+     "foto": "ev/clubinho.jpg",
+     "t": "Clubinho no Illusion Club",
+     "hora": "DOM 21h",
+     "lugar": "Illusion Club",
+     "preco": "Confira",
+     "fonte": "https://ihoje.com/events/clubinho-illusion-club-Bmn7fm582I2W"
+    }
+   ]
+  }
+ ],
+ "carrossel": [
+  "carrossel-1.jpg",
+  "carrossel-2.jpg",
+  "carrossel-3.jpg",
+  "carrossel-4.jpg",
+  "carrossel-5.jpg",
+  "carrossel-6.jpg",
+  "carrossel-7.jpg"
+ ],
+ "stories": [],
+ "legenda": "O que rola em Belém de 15 a 20/12 🎉\nSão 50 rolês de terça a domingo. Arrasta pro lado ➡️ e escolhe o seu. Salva e manda pra galera!\n\nTodos os eventos, mapa e filtros em rolebelem.com\n\n#belem #para #rolebelem #agendabelem #fimdesemana",
+ "status": "pendente",
+ "aprovado": true,
+ "avisos": [],
+ "aprovado_em": "2026-12-15 15:02"
+}
