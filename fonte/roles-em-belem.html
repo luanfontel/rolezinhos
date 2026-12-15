@@ -987,9 +987,9 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
 <div class="stage">
   <div class="aside">
     <h1>Rolê Belém</h1>
-    <p>Tudo que está rolando na cidade, com busca guiada, avaliações dos amigos e convites para chamar a galera.</p>
-    <p>Crie seu perfil, dê estrelas aos lugares que você foi e indique rolês direto no chat. Quem não é de Belém monta um roteiro no Buscar rolê.</p>
-    <small>Protótipo navegável. Eventos, amigos e alguns lugares são exemplos; os dados ficam só neste navegador.</small>
+    <p>Tudo que está rolando na cidade, com busca guiada e mapa dos rolês perto de você.</p>
+    <p>Sem cadastro e sem login: abra e use. Quem não é de Belém monta um roteiro no Buscar rolê.</p>
+    <small>Protótipo navegável. Os dados ficam só neste navegador.</small>
     <small>Fotos: Wikimedia Commons, com crédito em cada rolê.</small>
   </div>
   <div class="phone" id="phone">
@@ -997,7 +997,7 @@ label.av.lg{position:relative;cursor:pointer;overflow:visible}
     <div class="screens" id="scroller">
       <section class="screen" id="s-inicio">
         <p class="igtop">siga <a href="https://www.instagram.com/role.belem/" target="_blank" rel="noopener noreferrer">@role.belem</a> no Instagram</p>
-        <button type="button" class="ola" id="ola" data-go="perfil" aria-label="Abrir meu perfil"></button>
+        <button type="button" class="ola" id="ola" data-go="perfil" aria-label="Abrir ajustes"></button>
         <header class="top">
           <h2 class="brand"><img src="img/logo-h.webp" alt="Rolê Belém" width="1200" height="245"></h2>
           <div class="trow">
@@ -2279,7 +2279,7 @@ async function paDesenha(){const D=ST.pa,H=innerWidth>=900,W=H?1600:1080,A=H?113
     selo(W-185,1395,86)
   }
   const box=$("pacert");if(!box)return;const url=c.toDataURL("image/png");
-  box.innerHTML=`<img class="cert${H?"":" cv"}" src="${url}" alt="Certificado de paraense de ${esc(nome)}"><div class="acoes"><button class="btn main" data-pasalva>Salvar certificado</button><button class="btn" data-go="perfil">Ver meu perfil</button></div>`;
+  box.innerHTML=`<img class="cert${H?"":" cv"}" src="${url}" alt="Certificado de paraense de ${esc(nome)}"><div class="acoes"><button class="btn main" data-pasalva>Salvar certificado</button><button class="btn" data-go="inicio">Voltar ao início</button></div>`;
   box.dataset.url=url;D.cert=1;save()}
 async function paSalva(){const url=$("pacert").dataset.url;if(!url)return;const nomeArq="certificado-paraense.png";
   try{const bl=await (await fetch(url)).blob(),fl=new File([bl],nomeArq,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[fl]})){await navigator.share({files:[fl],title:"Sou paraense de coração!"});return}}catch(e){if(e&&e.name==="AbortError")return}
